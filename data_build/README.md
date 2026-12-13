@@ -1,7 +1,7 @@
 # 数据构建与索引（data_build）
 
-本目录是「WTO 争端报告—官方一页摘要」配对数据集的**构建脚本、索引与统计报告**。
-原始数据（约 1.4 GB 的 PDF 与抽取文本）**不随代码仓库提交**，按本文档的说明可完整重建。
+本目录是「WTO 争端报告—官方一页摘要」配对数据集的**构建脚本、索引、统计报告与文本数据**。
+数据集**抽取文本（约 841 MB / 1,435 个 TXT）已随仓库提供**，位于 [`raw/`](raw/README.md)；原始 PDF（约 612 MB）体积较大**不随仓库提交**，可按本文档的说明重建。
 
 ## 1. 数据集概况
 
@@ -15,6 +15,7 @@
 | 报告规模 | 专家组报告文本合计 **261,638,785 字符**（平均 93.4 万，最长 458.8 万） |
 | 摘要规模 | 官方摘要合计 **1,078,899 字符**（平均 3,853） |
 | 文件量 | 280 份 panel PDF（491.7 MB）+ 156 份 AB PDF（113.4 MB）+ 1,152 个文本文件（837.4 MB） |
+| 随仓库提交 | **仅文本**：`raw/` 下 1,435 个 TXT（840.9 MB）= `dataset/text` 1,152 + `dataset/summaries` 280 + `source/worldtradelaw_fallback` 3；PDF 未提交 |
 | 核验 | `metadata/validation_report.json`：status = pass，0 errors，3 warnings（版式差异） |
 
 ## 2. 目录内容
@@ -32,28 +33,35 @@ data_build/
 │   ├── wto_report_summary_pairs.jsonl          280 条主索引（机器可读）
 │   ├── wto_report_summary_pairs_dedup.jsonl    267 条去重索引（每份摘要唯一）
 │   └── wto_report_summary_pairs.csv            280 条 CSV（Excel 查看）
-└── metadata/
-    ├── 上游数据集说明.md            上游数据集的完整 README（字段说明、配对规则、使用建议）
-    ├── validation_report.json       完整性核验报告
-    ├── ab_supplement_report.json    AB 报告补齐记录
-    └── input_length_report.csv      280 条全文 token 估算（最长约 167 万 token，均超 262k 上限）
+├── metadata/
+│   ├── 上游数据集说明.md            上游数据集的完整 README（字段说明、配对规则、使用建议）
+│   ├── validation_report.json       完整性核验报告
+│   ├── ab_supplement_report.json    AB 报告补齐记录
+│   └── input_length_report.csv      280 条全文 token 估算（最长约 167 万 token，均超 262k 上限）
+└── raw/                             随仓库提供的文本数据（约 841 MB，详见 raw/README.md）
+    ├── dataset/text/                1,152 个 TXT（837.4 MB）：*_report / *_ab / *_full / *_summary / *_pair
+    ├── dataset/summaries/           280 个官方摘要 TXT（1.1 MB）
+    └── source/worldtradelaw_fallback/  3 个扫描版可搜索兜底文本（2.4 MB）
 ```
 
 ## 3. 原始数据放置与复现
 
-原始数据（`reports/`、`reports_ab/`、`summaries/`、`text/`）约 1.4 GB，未随仓库提交。
+原始数据分两部分：
 
-**方式 A（推荐给助教/组员）**：将上游工作区直接放到本目录下：
+- **随仓库提供（仅文本，约 841 MB）**：`raw/` 下已包含 `dataset/text/`（1,152 个 TXT）、`dataset/summaries/`（280 个 TXT）与 `source/worldtradelaw_fallback/`（3 个 TXT），各文件类型见 [`raw/README.md`](raw/README.md)；
+- **未随仓库提供（PDF，约 612 MB）**：`dataset/reports/`（280 份 panel PDF）、`dataset/reports_ab/`（156 份 AB PDF）、`source/`（官方摘要合订本 PDF 与 2 个网页快照）。
+
+**方式 A（补齐 PDF）**：把上游工作区里的 PDF 按下列结构放进 `raw/`，即可得到完整工作区：
 
 ```
 data_build/raw/
 ├── source/       dispu_settl_1995_2025_e.pdf（官方摘要合订本）+ panel.html / ab.html
-├── dataset/      280 份 panel PDF、156 份 AB PDF、summaries/、text/
+├── dataset/      reports/（280 份 panel PDF）、reports_ab/（156 份 AB PDF）、summaries/、text/
 └── scripts/      与这里 scripts/ 相同（或用本目录的副本）
 ```
 
-索引中的 `report_file` / `summary_text_file` / `full_text_file` 是**相对上游工作区根目录**的路径，
-把 `data_build/raw/` 当作工作区根目录即可直接使用。
+> ⚠ 索引中的 `report_file` / `summary_text_file` / `full_text_file` 保存的是**上游工作区的绝对路径**（`C:\Users\...`）。
+> 在本仓库中使用时，请把 `data_build/raw/` 当作上游工作区根目录、按文件名拼接本地路径（示例见 [`raw/README.md`](raw/README.md)）。
 
 **方式 B（从零重建，需联网，约 1–2 小时，下载约 600 MB）**：
 
