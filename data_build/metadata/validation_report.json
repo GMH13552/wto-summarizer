@@ -1,0 +1,21 @@
+{
+  "records": 280,
+  "unique_cases": 224,
+  "unique_summary_pages": 267,
+  "unique_report_files": 280,
+  "stage_counts": {
+    "Original": 233,
+    "Article 21.5": 44,
+    "Article 25": 3
+  },
+  "total_report_pdf_bytes": 515598749,
+  "total_report_chars": 261638785,
+  "total_summary_chars": 1078899,
+  "errors": [],
+  "warnings": [
+    "WTO-0065: summary headings not found",
+    "WTO-0182: summary headings not found",
+    "WTO-0211: report symbol/title marker not found in extracted text"
+  ],
+  "status": "pass"
+}

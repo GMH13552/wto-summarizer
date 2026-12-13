@@ -1,0 +1,9 @@
+torch>=2.1
+transformers>=4.40
+peft>=0.10
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+pypdf>=4.0
+rouge-score>=0.1.2
+numpy>=1.24

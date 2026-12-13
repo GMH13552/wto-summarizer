@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>WTO 争端报告摘要 · 生成平台</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#fff; --line:#e4e7ec; --ink:#111827; --sub:#6b7280;
+  --accent:#0b5fff; --accent-soft:#eaf1ff; --ok:#0f7b5f; --ok-soft:#e7f5ef;
+  --mono:ui-monospace,SFMono-Regular,Consolas,monospace;
+  --serif:Georgia,"Times New Roman","Songti SC",serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+header{position:sticky;top:0;z-index:20;background:#0c1a2b;color:#fff;
+  display:flex;align-items:center;gap:14px;padding:0 20px;height:56px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:650}
+.logo .mark{width:26px;height:26px;border-radius:6px;background:linear-gradient(135deg,#3b82f6,#0b5fff);
+  display:grid;place-items:center;font:600 11px/1 var(--mono)}
+.logo small{color:#94a3b8;font-weight:400;font-size:12px;margin-left:6px}
+.spacer{flex:1}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;
+  background:rgba(255,255,255,.08);color:#cfe0f5;font-size:12px}
+.dot{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2)}
+.wrap{display:grid;grid-template-columns:392px 1fr;height:calc(100vh - 88px)}
+.disc{background:#fff7e8;border-bottom:1px solid #f3d9a8;color:#8a5a00;font-size:12px;
+  padding:6px 20px;text-align:center;line-height:1.5}
+aside{background:#fff;border-right:1px solid var(--line);overflow:auto;padding:18px 18px 40px}
+main{overflow:auto;padding:20px 26px 60px}
+.seg{display:flex;background:#f1f3f6;border-radius:9px;padding:3px;margin-bottom:16px}
+.seg button{flex:1;border:0;background:transparent;padding:7px 6px;border-radius:7px;
+  font:inherit;font-size:12.5px;color:var(--sub);cursor:pointer;transition:.15s}
+.seg button.on{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(16,24,40,.08)}
+label.fld{display:block;font-size:12px;font-weight:600;color:var(--sub);margin:14px 0 6px;
+  text-transform:uppercase;letter-spacing:.4px}
+select,textarea{width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 11px;
+  font:inherit;background:#fff;color:var(--ink);outline:none;transition:.15s}
+select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(11,95,255,.1)}
+textarea{min-height:130px;resize:vertical;font-size:13px;line-height:1.65}
+.drop{border:1.5px dashed #c7cdd8;border-radius:10px;padding:16px 14px;text-align:center;
+  color:var(--sub);font-size:12.5px;cursor:pointer;transition:.18s;background:#fcfdff}
+.drop:hover,.drop.over{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.drop b{display:block;color:var(--ink);font-size:13px;margin-bottom:3px}
+.row{display:flex;gap:8px;margin-top:12px}
+.btn{flex:1;border:0;border-radius:9px;padding:11px 14px;font:inherit;font-weight:600;cursor:pointer;
+  transition:.16s}
+.btn.primary{background:var(--accent);color:#fff;box-shadow:0 1px 2px rgba(11,95,255,.3)}
+.btn.primary:hover{background:#0a52e0}
+.btn.primary:disabled{background:#b9c6dd;cursor:not-allowed;box-shadow:none}
+.btn.ghost{background:#f1f3f6;color:var(--ink)}
+.hint{font-size:11.5px;color:#9aa4b2;margin-top:8px;line-height:1.55}
+.docs{margin-top:6px}
+.doc{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:9px 11px;margin-bottom:7px;font:inherit;cursor:pointer;transition:.15s}
+.doc:hover{border-color:var(--accent);background:var(--accent-soft)}
+.doc b{display:block;font-size:12.5px;font-weight:600}
+.doc span{font-size:11.5px;color:var(--sub)}
+.doc .stg{float:right;font:600 10px/1.6 var(--mono);padding:1px 6px;border-radius:5px;
+  background:#eef2ff;color:#3730a3}
+.head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.head h1{margin:0;font-size:19px;font-weight:650}
+.head p{margin:0;color:var(--sub);font-size:12.5px}
+.empty{border:1px dashed #d3d9e3;border-radius:12px;padding:56px 24px;text-align:center;
+  color:#8b95a5;background:#fff}
+.empty b{display:block;font-size:15px;color:#4b5563;margin-bottom:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:14px;
+  box-shadow:0 1px 2px rgba(16,24,40,.04);overflow:hidden}
+.card-h{display:flex;align-items:center;gap:10px;padding:11px 16px;border-bottom:1px solid #eef1f5;
+  background:#fbfcfe;font-weight:600;font-size:13px}
+.card-h .hint{font-weight:400;margin:0}
+.card-b{padding:15px 18px}
+.gen{font-family:var(--serif);font-size:14.5px;line-height:1.8;white-space:pre-wrap;
+  word-break:break-word}
+.gold{font-family:var(--serif);font-size:13px;line-height:1.75;white-space:pre-wrap;color:#3f4756;
+  background:#fbfcfe;border-left:3px solid #dbe3ef;padding:10px 14px;border-radius:0 8px 8px 0;
+  max-height:420px;overflow:auto}
+details{border-top:1px solid #eef1f5}
+details summary{cursor:pointer;padding:9px 16px;font-size:12.5px;color:var(--sub);font-weight:600}
+.src{font-family:var(--mono);font-size:11.5px;line-height:1.7;white-space:pre-wrap;color:#4b5563;
+  max-height:320px;overflow:auto;background:#fafbfd;border-radius:8px;padding:12px;margin:0}
+.badges{display:flex;gap:6px;margin-left:auto}
+.b{padding:2px 8px;border-radius:6px;font:600 11px/1.7 var(--mono);background:#f1f3f6;color:#475467}
+.b.r1{background:var(--accent-soft);color:#0b47b8}
+.tag{font:600 10.5px/1.6 var(--mono);padding:1px 7px;border-radius:5px;background:#eef2ff;color:#3730a3}
+.tag.m{background:#e7f5ef;color:#0f7b5f}
+.spin{width:14px;height:14px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;
+  border-radius:50%;animation:sp .7s linear infinite;display:inline-block;vertical-align:-2px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.toast{position:fixed;right:20px;bottom:20px;background:#111827;color:#fff;padding:11px 16px;
+  border-radius:9px;font-size:13px;opacity:0;transform:translateY(8px);transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:none}
+.stat{display:flex;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.stat div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 14px;min-width:104px}
+.stat b{display:block;font-size:16px;font-weight:650}
+.stat span{font-size:11.5px;color:var(--sub)}
+table.tr{width:100%;border-collapse:collapse;font-size:12px}
+table.tr th,table.tr td{text-align:left;padding:6px 8px;border-bottom:1px solid #eef1f5;vertical-align:top}
+table.tr th{color:var(--sub);font-weight:600;white-space:nowrap}
+table.tr td.num{font-family:var(--mono);text-align:right;white-space:nowrap}
+.docview{white-space:pre-wrap;word-break:break-word;font-family:var(--mono);font-size:11.5px;
+  line-height:1.75;color:#3b4252;background:#fcfdff;border-radius:8px;padding:14px;
+  max-height:640px;overflow:auto;margin:0}
+.docview mark{background:#fff3bf;color:#5a4500;border-radius:2px;box-shadow:0 0 0 1px #f5e6a8}
+.legend{display:flex;gap:14px;font-size:11.5px;color:var(--sub);margin-bottom:8px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:12px;height:12px;background:#fff3bf;border:1px solid #f5e6a8;border-radius:3px;display:inline-block}
+.warn{background:#fdf3e3;border:1px solid #f3d9a8;color:#8a5a00;border-radius:9px;
+  padding:9px 13px;font-size:12.5px;margin-bottom:12px}
+.err{background:#fdecec;border:1px solid #f5c2c2;color:#8a1f1f;border-radius:10px;
+  padding:14px 16px;font-size:13px}
+.err b{display:block;margin-bottom:6px}
+.err code{background:rgba(0,0,0,.05);padding:1px 5px;border-radius:4px;font-size:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.col-h{font-size:11.5px;font-weight:650;color:var(--sub);margin-bottom:7px;
+  text-transform:uppercase;letter-spacing:.3px}
+iframe.case{width:100%;height:calc(100vh - 120px);border:1px solid var(--line);border-radius:12px;
+  background:#fff}
+@media(max-width:980px){.wrap{grid-template-columns:1fr;height:auto}aside{border-right:0;
+  border-bottom:1px solid var(--line)}main{padding:16px}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><div class="mark">WTO</div>争端报告摘要生成
+    <small>BART-large-cnn + LoRA</small></div>
+  <div class="spacer"></div>
+  <span class="chip"><span class="dot" id="dot"></span><span id="dev">连接中…</span></span>
+</header>
+
+<div class="disc">⚠ 技术输出仅供参考，不构成法律意见；正式使用前请对摘要内容与条款引用进行人工审核。</div>
+
+<div class="wrap">
+  <aside>
+    <div class="seg">
+      <button id="tab-doc" class="on" onclick="setMode('doc')">完整文书</button>
+      <button id="tab-ev" onclick="setMode('ev')">逐条评测</button>
+      <button id="tab-case" onclick="setMode('case')">完整案例</button>
+    </div>
+
+    <!-- 完整文书 -->
+    <div id="panel-doc">
+      <label class="fld">默认样本（完整文书）</label>
+      <div class="docs" id="docList">加载中…</div>
+
+      <label class="fld">或上传自己的文书</label>
+      <div class="drop" id="drop" onclick="document.getElementById('file').click()">
+        <b>拖拽 PDF / DOCX / TXT</b>
+        系统会自动抽文本、切章、逐块生成
+      </div>
+      <input type="file" id="file" accept=".pdf,.docx,.txt,.md" hidden>
+      <div class="hint" id="ustat">支持官方 WTO 报告 PDF</div>
+      <div class="row">
+        <button class="btn primary" id="runText" onclick="runPasted()">生成（粘贴文本）</button>
+      </div>
+      <textarea id="rtext" style="margin-top:8px;min-height:80px"
+        placeholder="也可直接粘贴报告正文……"></textarea>
+    </div>
+
+    <!-- 逐条评测 -->
+    <div id="panel-ev" style="display:none">
+      <label class="fld">模块标签</label>
+      <select id="tag">
+        <option value="[FINDING] ">[FINDING] 裁定要点（摘要第 2 节）</option>
+        <option value="[MEASURE] ">[MEASURE] 措施与产品（摘要第 1 节）</option>
+      </select>
+      <label class="fld">基线对比</label>
+      <div style="display:flex;align-items:flex-start;gap:8px;font-size:12.5px">
+        <input type="checkbox" id="cmpBase" checked style="margin-top:3px">
+        <div>同时运行<b>零样本 BART（未微调基线）</b>并对比 ROUGE
+          <div class="hint" style="margin-top:2px">基线不加载 LoRA；首次运行会多花几秒加载基线模型</div></div>
+      </div>
+      <label class="fld">测试集样本（带参考摘要）</label>
+      <div class="docs" id="evList">加载中…</div>
+      <div class="hint">这一栏的输入是已抽取的证据段，用于对照 ROUGE；默认样本请看「完整文书」。</div>
+    </div>
+
+    <!-- 完整案例 -->
+    <div id="panel-case" style="display:none">
+      <label class="fld">案例研究</label>
+      <div class="hint">基于你最近一次在「完整文书」页运行的结果自动生成：原文结构 → 抽取证据 → 模型生成 → 官方摘要对照。</div>
+      <div class="hint" id="caseSrc">当前案例：还没有运行结果</div>
+      <div class="row">
+        <button class="btn primary" onclick="renderCase()">刷新本次案例页</button>
+      </div>
+      <div class="row">
+        <button class="btn ghost" onclick="openStaticCase()">预生成示例案例（WTO-0001）</button>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="head"><h1 id="mtitle">完整文书摘要</h1>
+      <p id="msub">左侧选一份完整文书，或上传自己的 PDF</p></div>
+    <div id="result">
+      <div class="empty"><b>选一份完整文书试试</b>
+        默认样本是 8 份 WTO 报告的完整原文（7 万–21 万字符），系统会自动切章并逐块生成。</div>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+let MODE='doc', DOCS=[], EVS=[], R_TEXT='', R_NAME='', LAST_DOC=null;
+const VIEWS={doc:null, ev:null, case:null};   // 每个页面上一次的结果，切回来时恢复
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const pct=n=>(n*100).toFixed(1);
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');
+  clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2600);}
+
+/* 统一往结果区写内容：当前 tab 立刻显示，其它 tab 只更新缓存 */
+function paint(mode, title, sub, html){
+  VIEWS[mode]={title:title, sub:sub, html:html};
+  if(MODE!==mode) return;
+  $('mtitle').textContent=title;
+  $('msub').textContent=sub;
+  $('result').innerHTML=html;
+}
+function restoreView(m){
+  const v=VIEWS[m];
+  $('mtitle').textContent=v.title;
+  $('msub').textContent=v.sub;
+  $('result').innerHTML=v.html;
+}
+
+function setMode(m){
+  if(m===MODE) return;                        // 点当前标签不清空已有结果
+  VIEWS[MODE]={title:$('mtitle').textContent, sub:$('msub').textContent,
+               html:$('result').innerHTML};   // 离开前保存本页
+  MODE=m;
+  ['doc','ev','case'].forEach(k=>{
+    $('tab-'+k).classList.toggle('on',k===m);
+    $('panel-'+k).style.display=k===m?'':'none';
+  });
+  if(VIEWS[m]){ restoreView(m); return; }     // 切回来：恢复上次内容
+  if(m==='case'){ renderCase(); return; }     // 第一次进入：按最近一次运行结果生成
+  $('mtitle').textContent = m==='doc'?'完整文书摘要':'逐条评测';
+  $('msub').textContent = m==='doc'
+    ?'左侧选一份完整文书，或上传自己的 PDF'
+    :'输入是已抽取的证据段，用于对照 ROUGE';
+  $('result').innerHTML='<div class="empty"><b>'+(m==='doc'?'选一份完整文书试试':'选一条测试样本')+
+    '</b>'+(m==='doc'?'默认样本是完整原文，系统自动切章并逐块生成。':'这一栏用带参考摘要的样本看 ROUGE。')+'</div>';
+}
+
+/* ---------- 初始化 ---------- */
+(async()=>{
+  try{
+    const h=await (await fetch('/api/health')).json();
+    $('dev').textContent=(h.gpu||h.device)+(h.adapter?' · LoRA':'');
+  }catch(e){ $('dev').textContent='服务未连接'; }
+  try{
+    DOCS=await (await fetch('/api/samples')).json();
+    $('docList').innerHTML='';
+    DOCS.forEach(d=>{
+      const b=document.createElement('button');
+      b.className='doc';
+      b.innerHTML=`<span class="stg">${esc(d.stage)}</span><b>${esc(d.id)} ·
+        ${esc((d.case||'').slice(0,30))}</b>
+        <span>${d.chars.toLocaleString()} 字符 · ≈${d.tok_est.toLocaleString()} token</span>`;
+      b.onclick=()=>runDoc(d.id);
+      $('docList').appendChild(b);
+    });
+  }catch(e){ $('docList').textContent='加载失败'; }
+  try{
+    EVS=await (await fetch('/api/testsamples')).json();
+    $('evList').innerHTML='';
+    EVS.forEach((s,i)=>{
+      const b=document.createElement('button');
+      b.className='doc';
+      b.innerHTML=`<span class="stg">${s.module==='MEASURE'?'M':'F'}</span>
+        <b>${esc(s.id)} · ${esc((s.case||'').slice(0,28))}</b>
+        <span>${esc(s.article||s.heading||'').slice(0,40)}</span>`;
+      b.onclick=()=>runOne(i);
+      $('evList').appendChild(b);
+    });
+  }catch(e){ $('evList').textContent='加载失败'; }
+})();
+
+/* ---------- 完整文书 ---------- */
+async function runDoc(id){
+  $('mtitle').textContent='生成中…';
+  $('msub').textContent='对完整原文跑管线：切章 → 定位 claim 块 → 逐块生成';
+  $('result').innerHTML='<div class="empty"><b>正在处理完整文书…</b>通常 5–15 秒</div>';
+  try{
+    const r=await fetch('/api/summarize_doc',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({id})});
+    const d=await r.json();
+    if(d.error){showErr(d);return;}
+    renderDoc(d);
+  }catch(e){toast('失败：'+e.message);}
+}
+
+$('file').addEventListener('change',e=>{ if(e.target.files.length) uploadDoc(e.target.files[0]); });
+const drop=$('drop');
+['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over');}));
+['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over');}));
+drop.addEventListener('drop',e=>{ if(e.dataTransfer.files.length) uploadDoc(e.dataTransfer.files[0]); });
+
+async function uploadDoc(f){
+  $('ustat').textContent='解析中：'+f.name+'…';
+  const fd=new FormData(); fd.append('file',f);
+  try{
+    const r=await fetch('/api/extract',{method:'POST',body:fd});
+    const d=await r.json();
+    if(d.error){$('ustat').textContent='失败：'+d.error;return;}
+    R_TEXT=d.text; R_NAME=d.name;
+    // 解析出的正文同步填进粘贴框，切换标签后仍可手动重新生成
+    if(d.text.length<400000) $('rtext').value=d.text;
+    $('ustat').innerHTML='已解析 <b>'+esc(d.name)+'</b> · '+d.chars.toLocaleString()+' 字符，开始生成…';
+    runPasted(true);
+  }catch(e){$('ustat').textContent='上传失败：'+e.message;}
+}
+
+async function runPasted(fromUpload){
+  const t=fromUpload?R_TEXT:$('rtext').value.trim();
+  if(!t||t.length<500){toast('正文太短（至少 500 字符）');return;}
+  $('mtitle').textContent='生成中…';
+  $('result').innerHTML='<div class="empty"><b>正在切章并逐块生成…</b></div>';
+  try{
+    const r=await fetch('/api/summarize',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({text:t})});
+    const d=await r.json();
+    if(d.error){showErr(d);return;}
+    renderDoc(d);
+  }catch(e){toast('失败：'+e.message);}
+}
+
+function renderDocText(d){
+  const t = d.text_clean || '';
+  const spans = (d.spans || []).slice().sort((a,b)=>a.start-b.start);
+  let out='', cur=0;
+  for(const s of spans){
+    if(s.start < cur || s.start >= t.length) continue;
+    const end = Math.min(s.end, t.length);
+    out += esc(t.slice(cur, s.start));
+    out += '<mark title="'+esc(s.label||'')+'">'+esc(t.slice(s.start, end))+'</mark>';
+    cur = end;
+  }
+  out += esc(t.slice(cur));
+  return out;
+}
+
+function showErr(d){
+  const html=`<div class="err"><b>${esc(d.error||'处理失败')}</b>
+    ${d.hint?`<div>${esc(d.hint)}</div>`:''}
+    ${(d.sections&&d.sections.length)?`<div style="margin-top:8px">识别到的章节：
+      ${d.sections.map(s=>'<code>'+esc(s)+'</code>').join(' ')}</div>`:''}
+    <div style="margin-top:8px">需要完整报告正文（含 <code>FINDINGS</code> /
+      <code>ANALYSIS</code> / <code>CONCLUSIONS</code> 章节），不是封面、目录或摘要页。</div>
+  </div>`;
+  paint('doc','处理失败','检查输入后重试',html);
+}
+
+function renderDoc(d){
+  LAST_DOC=d;                 // 供「完整案例」页使用
+  VIEWS.case=null;            // 结果变了，案例页需要重建
+  const blocks=d.blocks.map(b=>`<div class="card">
+    <div class="card-h"><span class="tag ${b.kind==='measure'?'m':''}">${b.kind.toUpperCase()}</span>
+      ${esc(b.heading).slice(0,96)}
+      ${(b.articles&&b.articles.length)?`<span class="hint">${esc(b.articles.join(' · ')).slice(0,70)}</span>`:''}
+    </div>
+    <div class="card-b"><div class="gen">${esc(b.text)}</div></div></div>`).join('');
+  const trace=(d.trace||[]).map(t=>`<tr><td>${esc(t.heading).slice(0,64)}</td>
+    <td class="num">${t.block_chars.toLocaleString()}</td><td class="num">${t.paras}</td>
+    <td class="num">${t.input_chars.toLocaleString()}</td>
+    <td>${esc((t.articles||[]).join(' · ')).slice(0,54)}</td></tr>`).join('');
+  const r=d.rouge;
+  const html=
+   (d.fallback?`<div class="warn">⚠ ${esc(d.fallback)}——结果仅供参考</div>`:'')+
+   `<div class="stat">
+      <div><b>${d.doc_chars.toLocaleString()}</b><span>原文字符</span></div>
+      <div><b>${d.n_blocks}</b><span>生成块数</span></div>
+      <div><b>${d.elapsed}s</b><span>耗时</span></div>
+      ${r?`<div><b>${pct(r.r1)}</b><span>ROUGE-1 vs 官方</span></div>
+          <div><b>${pct(r.rl)}</b><span>ROUGE-L</span></div>`:''}
+    </div>
+    <div class="${d.gold?'two':''}">
+      <div class="card"><div class="card-h">模型生成的摘要</div>
+        <div class="card-b"><div class="gen">${esc(d.summary)}</div></div></div>
+      ${d.gold?`<div class="card"><div class="card-h">官方一页摘要
+        <span class="badges"><span class="b r1">R1 ${pct(r.r1)}</span>
+        <span class="b">R2 ${pct(r.r2)}</span><span class="b">RL ${pct(r.rl)}</span></span></div>
+        <div class="card-b"><div class="gold">${esc(d.gold)}</div></div></div>`:''}
+    </div>
+    ${blocks}
+    ${d.text_clean?`<details class="card"><summary>原文全文（${d.text_clean.length.toLocaleString()} 字符，高亮 = 被抽中送进模型的段落）</summary>
+      <div class="card-b">
+        <div class="legend"><span><i></i> 送入模型的证据段</span>
+          <span>共 ${(d.spans||[]).length} 段高亮</span></div>
+        <pre class="docview">${renderDocText(d)}</pre>
+      </div></details>`:''}
+    <details class="card"><summary>抽取过程（章节 / claim 块 / 送入模型的量）</summary>
+      <div class="card-b">
+        <p class="hint">识别章节：${(d.sections||[]).map(esc).join(' / ')}</p>
+        <table class="tr"><thead><tr><th>claim 块</th><th>原文大小</th><th>段数</th>
+          <th>送入模型</th><th>涉及条款</th></tr></thead><tbody>${trace}</tbody></table>
+      </div></details>`;
+  paint('doc', d.case||d.title||'完整文书摘要',
+        `${d.n_blocks} 块 · ${d.elapsed}s · 原文 ${d.doc_chars.toLocaleString()} 字符`, html);
+}
+
+/* ---------- 逐条评测 ---------- */
+async function runOne(i){
+  const s=EVS[i];
+  if(!s) return;
+  $('tag').value=s.module==='MEASURE'?'[MEASURE] ':'[FINDING] ';
+  $('mtitle').textContent='逐条评测 · '+s.id;
+  $('msub').textContent=(s.case||'')+' · '+(s.article||s.heading||'');
+  $('result').innerHTML='<div class="empty"><b>生成中…</b></div>';
+  try{
+    const r=await fetch('/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({tag:$('tag').value,
+        items:[{id:s.id,text:s.input,target:s.target}],beams:4,max_new:256,
+        compare_base:$('cmpBase').checked})});
+    const d=await r.json();
+    if(d.error){toast(d.error);return;}
+    const it=d.items[0], ro=it.rouge||{}, rb=it.rouge_base;
+    const cmp=(d.baseline&&rb);
+    const dlt=(a,b)=>((a||0)-(b||0))>=0?'+'+pct((a||0)-(b||0)):pct((a||0)-(b||0));
+    const html=
+      `<div class="stat">
+        ${cmp?`<div><b>${pct(ro.r1||0)}</b><span>ROUGE-1（LoRA）</span></div>
+               <div><b>${pct(rb.r1||0)}</b><span>ROUGE-1（基线）</span></div>`:
+              `<div><b>${pct(ro.r1||0)}</b><span>ROUGE-1</span></div>
+               <div><b>${pct(ro.r2||0)}</b><span>ROUGE-2</span></div>
+               <div><b>${pct(ro.rl||0)}</b><span>ROUGE-L</span></div>`}
+        <div><b>${d.elapsed}s</b><span>耗时</span></div></div>`+
+      (cmp?`<div class="card"><div class="card-h">基线 vs 微调（同一条样本，ROUGE 越高越好）</div>
+        <div class="card-b"><table class="tr">
+          <thead><tr><th>指标</th><th>基线：零样本 BART</th><th>改进：BART + LoRA</th><th>提升</th></tr></thead>
+          <tbody>
+            <tr><td>ROUGE-1</td><td class="num">${pct(rb.r1||0)}</td><td class="num"><b>${pct(ro.r1||0)}</b></td><td class="num">${dlt(ro.r1,rb.r1)}</td></tr>
+            <tr><td>ROUGE-2</td><td class="num">${pct(rb.r2||0)}</td><td class="num"><b>${pct(ro.r2||0)}</b></td><td class="num">${dlt(ro.r2,rb.r2)}</td></tr>
+            <tr><td>ROUGE-L</td><td class="num">${pct(rb.rl||0)}</td><td class="num"><b>${pct(ro.rl||0)}</b></td><td class="num">${dlt(ro.rl,rb.rl)}</td></tr>
+          </tbody></table></div></div>
+        <div class="two">
+          <div class="card"><div class="card-h">基线 · 零样本 BART（未微调）</div>
+            <div class="card-b"><div class="gen">${esc(it.pred_base||'')}</div></div></div>
+          <div class="card"><div class="card-h">改进 · BART + LoRA</div>
+            <div class="card-b"><div class="gen">${esc(it.pred)}</div></div></div>
+        </div>`:
+       `<div class="card"><div class="card-h">模型生成</div>
+          <div class="card-b"><div class="gen">${esc(it.pred)}</div></div></div>`)+
+      `<div class="card"><div class="card-h">参考摘要</div>
+        <div class="card-b"><div class="gold">${esc(it.target||'')}</div></div></div>
+      <details class="card"><summary>模型输入（${it.input.split(/\s+/).length} 词）</summary>
+        <div class="card-b"><pre class="src">${esc(it.input)}</pre></div></details>`;
+    paint('ev','逐条评测 · '+s.id,(s.case||'')+' · '+(s.article||s.heading||''),html);
+  }catch(e){toast('失败：'+e.message);}
+}
+
+/* ---------- 完整案例 ---------- */
+function renderCase(){
+  const d=LAST_DOC;
+  if(!d){
+    $('caseSrc').textContent='当前案例：还没有运行结果';
+    paint('case','完整案例','原文 → 抽取 → 生成 → 官方摘要对照',
+      '<div class="empty"><b>还没有可展示的案例</b>'+
+      '先到「完整文书」页选一份内置文书或上传自己的 PDF，生成摘要后再回到这里；'+
+      '案例页会基于你最近一次运行的结果自动生成。</div>');
+    return;
+  }
+  const sizes=(d.section_sizes&&d.section_sizes.length)
+    ? d.section_sizes
+    : (d.sections||[]).map(n=>({name:n, chars:null}));
+  const secRows=sizes.map(s=>`<tr><td>${esc(s.name)}</td>
+    <td class="num">${s.chars!=null?s.chars.toLocaleString():'—'}</td></tr>`).join('');
+  const blocks=(d.blocks||[]).map(b=>{
+    const ev=(b.input||'').trim();
+    const shown=ev.slice(0,1600);
+    const more=ev.length>shown.length
+      ? `\n\n…（证据共 ${ev.length.toLocaleString()} 字符，此处截断展示）` : '';
+    const evHtml=ev?esc(shown)+more:'（本次运行没有记录到模型输入）';
+    return `<div class="card">
+      <div class="card-h"><span class="tag ${b.kind==='measure'?'m':''}">${b.kind.toUpperCase()}</span>
+        ${esc(b.heading).slice(0,96)}
+        ${(b.articles&&b.articles.length)?`<span class="hint">${esc(b.articles.join(' · ')).slice(0,70)}</span>`:''}
+      </div>
+      <div class="card-b"><div class="two">
+        <div><div class="col-h">① 送进模型的证据</div>
+          <pre class="src" style="max-height:260px">${evHtml}</pre></div>
+        <div><div class="col-h">② 模型生成</div><div class="gen">${esc(b.text)}</div></div>
+      </div></div></div>`;
+  }).join('');
+  const r=d.rouge;
+  const html=
+    (d.fallback?`<div class="warn">⚠ ${esc(d.fallback)}——结果仅供参考</div>`:'')+
+    `<div class="stat">
+       <div><b>${d.doc_chars.toLocaleString()}</b><span>原文字符</span></div>
+       <div><b>${(d.sections||[]).length}</b><span>识别章节</span></div>
+       <div><b>${d.n_blocks}</b><span>生成块数</span></div>
+       ${d.elapsed?`<div><b>${d.elapsed}s</b><span>耗时</span></div>`:''}
+       ${r?`<div><b>${pct(r.r1)}</b><span>ROUGE-1 vs 官方</span></div>
+            <div><b>${pct(r.rl)}</b><span>ROUGE-L</span></div>`:''}
+     </div>
+     <div class="card"><div class="card-h">① 从原文识别到的章节</div>
+       <div class="card-b"><table class="tr"><thead><tr><th>章节</th><th>字符数</th></tr></thead>
+       <tbody>${secRows}</tbody></table></div></div>
+     <div class="card"><div class="card-h">② 逐块：抽取证据 → 模型生成
+       <span class="hint">左列是真正送进模型的内容，右列是模型输出的 bullet</span></div></div>
+     ${blocks}
+     <div class="card"><div class="card-h">③ 拼装后的摘要${r?`<span class="badges">
+        <span class="b r1">R1 ${pct(r.r1)}</span><span class="b">R2 ${pct(r.r2)}</span>
+        <span class="b">RL ${pct(r.rl)}</span></span>`:''}</div>
+       <div class="card-b"><div class="gen">${esc(d.summary||'')}</div></div></div>
+     ${d.gold?`<div class="card"><div class="card-h">④ 官方一页摘要</div>
+        <div class="card-b"><div class="gold">${esc(d.gold)}</div></div></div>`:''}`;
+  $('caseSrc').textContent='当前案例：'+(d.case||d.title||'上传的文书')+
+    ' · 原文 '+d.doc_chars.toLocaleString()+' 字符 · '+d.n_blocks+' 块';
+  paint('case','完整案例 · '+String(d.case||d.title||'上传的文书').slice(0,60),
+    `${d.doc_chars.toLocaleString()} 字符 · ${d.n_blocks} 块 · 基于最近一次运行结果`, html);
+}
+
+function openStaticCase(){
+  $('caseSrc').textContent='当前案例：预生成示例 WTO-0001（与上方运行结果无关）';
+  paint('case','完整案例 · 预生成示例',
+    'WTO-0001 · DS2 US – Gasoline（静态演示页，与当前选中的文书无关）',
+    '<iframe class="case" src="/casestudy"></iframe>');
+}
+</script>
+</body>
+</html>

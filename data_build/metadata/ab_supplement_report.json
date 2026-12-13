@@ -1,0 +1,13 @@
+{
+  "ab_status_counts": {
+    "ok": 156,
+    "not_applicable": 124
+  },
+  "records": 280,
+  "ab_ok": 156,
+  "ab_not_applicable": 124,
+  "scanned_ab_patched": [
+    "WTO-0007",
+    "WTO-0008"
+  ]
+}

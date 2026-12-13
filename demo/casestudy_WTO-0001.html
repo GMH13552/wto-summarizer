@@ -1,0 +1,385 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>案例研究 · WTO-0001</title>
+<style>
+:root{--line:#e4e7ec;--sub:#6b7280;--accent:#0b5fff;--bg:#f6f7f9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#111827;
+ font:14px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{background:#0c1a2b;color:#fff;padding:16px 26px}
+header h1{margin:0;font-size:18px;font-weight:650}
+header p{margin:4px 0 0;font-size:12.5px;color:#9db2c9}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 24px 60px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:18px}
+.st{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 14px}
+.st b{display:block;font-size:17px;font-weight:650}
+.st span{font-size:11.5px;color:var(--sub)}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:16px;overflow:hidden}
+.card-h{padding:11px 16px;background:#fbfcfe;border-bottom:1px solid #eef1f5;
+ font-weight:650;font-size:13.5px;display:flex;gap:10px;align-items:center}
+.card-h .hint{font-weight:400;color:var(--sub);font-size:12px}
+.card-b{padding:14px 18px}
+pre{white-space:pre-wrap;word-break:break-word;font-family:ui-monospace,Consolas,monospace;
+ font-size:11.5px;line-height:1.7;color:#374151;background:#fafbfd;border-radius:8px;
+ padding:12px;max-height:340px;overflow:auto;margin:0}
+.gen{font-family:Georgia,"Times New Roman",serif;font-size:14px;line-height:1.8;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid #eef1f5}
+th{color:var(--sub);font-weight:600;white-space:nowrap}
+td.num{font-family:ui-monospace,monospace;text-align:right;white-space:nowrap}
+.blk{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:14px;overflow:hidden}
+.blk-h{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#f8fafc;
+ border-bottom:1px solid #eef1f5}
+.blk-t{font-weight:650;font-size:13px}
+.arts{margin-left:auto;font:600 11px/1.6 ui-monospace,monospace;color:#3730a3;
+ background:#eef2ff;padding:2px 8px;border-radius:5px}
+.tag{font:600 10.5px/1.6 ui-monospace,monospace;padding:2px 7px;border-radius:5px;
+ background:#e7f5ef;color:#0f7b5f}
+.blk-b{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.col{padding:12px 14px}
+.col.ev{border-right:1px solid #eef1f5;background:#fcfdff}
+.col-h{font-size:11.5px;font-weight:650;color:var(--sub);margin-bottom:7px;
+ text-transform:uppercase;letter-spacing:.3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.side h4{margin:0 0 8px;font-size:12px;color:var(--sub);text-transform:uppercase;letter-spacing:.4px}
+.goldbox{font-family:Georgia,serif;font-size:13px;line-height:1.75;white-space:pre-wrap;
+ background:#fbfcfe;border-left:3px solid #dbe3ef;padding:11px 14px;border-radius:0 8px 8px 0}
+@media(max-width:900px){.blk-b,.two{grid-template-columns:1fr}}
+</style></head><body>
+<header>
+  <h1>案例研究：WTO-0001 · DS2 US – Gasoline</h1>
+  <p>完整文书 → 自动切章 → 逐 claim 块生成 → 拼装摘要 ｜ 官方 PDF 原文 265,466 字符</p>
+</header>
+<div class="wrap">
+
+<div class="stats">
+  <div class="st"><b>265,466</b><span>原文字符数</span></div>
+  <div class="st"><b>66,366</b><span>原文 token（估算）</span></div>
+  <div class="st"><b>8</b><span>识别章节数</span></div>
+  <div class="st"><b>5</b><span>生成 bullet 数</span></div>
+  <div class="st"><b>55.3</b><span>与官方摘要 ROUGE-1</span></div>
+  <div class="st"><b>26.0</b><span>ROUGE-L</span></div>
+</div>
+
+<div class="card"><div class="card-h">① 系统从原文里识别到的章节
+  <span class="hint">（罗马/阿拉伯双编号体系 + 目录密度法去 TOC）</span></div>
+  <div class="card-b"><table><thead><tr><th>章节</th><th>字符数</th><th>≈token</th></tr></thead>
+  <tbody><tr><td>INTRODUCTION</td><td class='num'>3,736</td><td class='num'>934</td></tr><tr><td>FACTUAL ASPECTS</td><td class='num'>11,737</td><td class='num'>2,934</td></tr><tr><td>MAIN ARGUMENTS</td><td class='num'>95,357</td><td class='num'>23,839</td></tr><tr><td>SUBMISSIONS BY INTERESTED THIRD PARTIES</td><td class='num'>12,938</td><td class='num'>3,234</td></tr><tr><td>INTERIM REVIEW</td><td class='num'>2,510</td><td class='num'>627</td></tr><tr><td>FINDINGS</td><td class='num'>53,489</td><td class='num'>13,372</td></tr><tr><td>CONCLUDING REMARKS</td><td class='num'>654</td><td class='num'>163</td></tr><tr><td>CONCLUSIONS</td><td class='num'>77,307</td><td class='num'>19,326</td></tr></tbody></table></div></div>
+
+<div class="card"><div class="card-h">② 逐 claim 块抽取与生成
+  <span class="hint">左：实际送进模型的证据（截断展示）｜ 右：模型输出</span></div>
+  <div class="card-b">
+    <table><thead><tr><th>claim 块</th><th>原文大小</th><th>段数</th><th>送入模型</th>
+      <th>涉及条款</th></tr></thead><tbody><tr><td>B. Article III</td><td class='num'>16,597</td><td class='num'>13</td><td class='num'>4,432</td><td>GATT Art. III:4, DSU Art. 3.2, DSU Art. 31, GATT Art. 31</td></tr><tr><td>C. Article I:1</td><td class='num'>2,609</td><td class='num'>4</td><td class='num'>3,070</td><td>GATT Art. I:1, GATT Art. III:4</td></tr><tr><td>D. Article XX(b)</td><td class='num'>17,447</td><td class='num'>10</td><td class='num'>4,646</td><td>GATT Art. III:4, GATT Art. III:4.36, GATT Art. III:4.37</td></tr><tr><td>E. Article XX(d)</td><td class='num'>3,793</td><td class='num'>3</td><td class='num'>3,768</td><td>GATT Art. III:4</td></tr><tr><td>F. Article XX(g)</td><td class='num'>8,667</td><td class='num'>5</td><td class='num'>4,904</td><td>GATT Art. III:4</td></tr></tbody></table>
+  </div>
+</div>
+
+
+        <div class="blk">
+          <div class="blk-h">
+            <span class="tag">CLAIM BLOCK</span>
+            <span class="blk-t">B. Article III</span>
+            <span class="arts">GATT Art. III:4 · DSU Art. 3.2 · DSU Art. 31</span>
+          </div>
+          <div class="blk-b">
+            <div class="col ev">
+              <div class="col-h">① 抽取出的证据（送进模型的 1,108 token）</div>
+              <pre>GATT Art. III:4; DSU Art. 3.2; DSU Art. 31
+B. Article III
+FACTUAL ASPECTS A: The Clean Air Act 2.1 The Clean Air Act (&quot;CAA&quot;), originally enacted in 1963, aims at preventing and controlling air pollution in the United States. In a 1990 amendment to the CAA1, Congress directed the Environmental Protection Agency (&quot;EPA&quot;) to promulgate new regulations on the composition and emissions effects of gasoline in order to improve air quality in the most polluted areas of the country by reducing vehicle emissions of toxic air pollutants and ozone-forming volatile organic compounds. These new regulations apply to US refiners, blenders and importers.
+Article III:4
+6.5 The Panel proceeded to examine the claim that the Gasoline Rule violates Article III:4 of
+the General Agreement, which states:
+The products of the territory of any contracting party imported into the territory of
+any other contracting party shall be accorded treatment no less favourable than
+that accorded to like products of national origin in respect of all laws, regulations
+and requirements affecting their internal sale, offering for sale, purchase,
+transportation, distribution or use. The Panel noted that under this provision the complainants are required to show the existence of:
+(a) a law, regulation or requirement affecting the internal sale, offering for sale, purchase,
+transportation, distribution or use of an imported product; and (b) treatment accorded in respect
+of the law, regulation or requirement that is less favourable to the imported product than to the
+like product of national origin.
+6.11 The Panel then examined the US argument that the requirements of Article III:4 are met because imported gasoline is treated similarly to gasoline from similarly situated domestic parties — domestic refiners with limited 1990 operations and blenders. According to the United States, the difference in treatment between imported and domestic gasoline was justified because importers, like domestic refiners with limited 1990 operations and blenders, could not reliably establish their 1990 gasoline quality, lacked consistent sources and quality of gasoline, or had the flexibility to meet a statutory baseline since they were not constrained by refinery equipment and crude supplies. The Panel observed that the distinction in the Gasoline Rule between refiners on the one hand, and importers and blenders on the other, which affected the treatment of imported gasoline with respect to domestic gasoline, was related to certain differences in the characteristics of refiners, blenders and importers, and the nature of </pre>
+            </div>
+            <div class="col gn">
+              <div class="col-h">② 模型生成的 bullet（101 token）</div>
+              <div class="gen">GATT Art. III:4 (national treatment): The Appellate Body upheld the Panel’s finding that the Gasoline Rule violated Art. 3:4, which requires that all laws, regulations and requirements affecting the internal sale, offering for sale, purchase, purchase purchase, transportation, distribution or use of imported products be less favourable to the imported product than to the like product of national origin.</div>
+            </div>
+          </div>
+        </div>
+        <div class="blk">
+          <div class="blk-h">
+            <span class="tag">CLAIM BLOCK</span>
+            <span class="blk-t">C. Article I:1</span>
+            <span class="arts">GATT Art. I:1 · GATT Art. III:4</span>
+          </div>
+          <div class="blk-b">
+            <div class="col ev">
+              <div class="col-h">① 抽取出的证据（送进模型的 767 token）</div>
+              <pre>GATT Art. I:1; GATT Art. III:4
+C. Article I:1
+FACTUAL ASPECTS A: The Clean Air Act 2.1 The Clean Air Act (&quot;CAA&quot;), originally enacted in 1963, aims at preventing and controlling air pollution in the United States. In a 1990 amendment to the CAA1, Congress directed the Environmental Protection Agency (&quot;EPA&quot;) to promulgate new regulations on the composition and emissions effects of gasoline in order to improve air quality in the most polluted areas of the country by reducing vehicle emissions of toxic air pollutants and ozone-forming volatile organic compounds. These new regulations apply to US refiners, blenders and importers.
+C: Article I:1
+6.18 The Panel proceeded to examine the claim of Venezuela and Brazil that the Gasoline Rule
+violated the most-favoured-nation provision of Article I:1 by permitting an importer to use
+secondary evidence to establish an individual baseline, provided that in 1990 it imported at least
+75 percent of the production from an affiliated foreign refinery. Venezuela and Brazil claimed
+that the rule targeted a small number of countries, and that the different treatment was based on
+criteria (ownership and proportion of product purchased) that had no link to the product, as
+required under Article I:1.
+4.3 (adopted on
+prospect of its reintroduction.33 In the present case, the Panel’s terms of reference were established after the 75 percent rule had ceased to have any effect, and the rule had not been specifically mentioned in the terms of reference. The Panel further noted that there was no indication by the parties that the 75 percent rule was a measure that, although currently not in force, was likely to be renewed. Finally, the Panel considered that its findings on treatment under the baseline establishment methods under Articles III:4 and XX (b), (d) and (g) would in any case have made unnecessary the examination of the 75 percent rule under Article I:1. The Panel did not therefore proceed to examine this aspect of the Gasoline Rule under Article I:1 of the General Agreement.
+Such disregard by the Appellate Body would, it was further stated, create difficulties for third parties who would have to make up their minds to become third participants or not on the basis of the issues raised on appeal as set out in the Notice of Appeal and the Appellant&#x27;s Submission. The United States itself had not
+raised the clean air issue and the applicability of the TBT Agreement in its appeal, and the United States was the only Appellant in AB-1996-1. We find the UnitedStates&#x27; submissionson thispreliminary question persuasive. The arguments rai</pre>
+            </div>
+            <div class="col gn">
+              <div class="col-h">② 模型生成的 bullet（83 token）</div>
+              <div class="gen">GATT Art. I:1 (most-favoured-nation treatment): The Appellate Body upheld the Panel&#x27;s finding that the Gasoline Rule violated Art. 1:1 by permitting an importer to use secondary evidence to establish an individual baseline, provided that in 1990 it imported at least 75 percent of the production from an affiliated foreign refinery.</div>
+            </div>
+          </div>
+        </div>
+        <div class="blk">
+          <div class="blk-h">
+            <span class="tag">CLAIM BLOCK</span>
+            <span class="blk-t">D. Article XX(b)</span>
+            <span class="arts">GATT Art. III:4 · GATT Art. III:4.36 · GATT Art. III:4.37</span>
+          </div>
+          <div class="blk-b">
+            <div class="col ev">
+              <div class="col-h">① 抽取出的证据（送进模型的 1,150 token）</div>
+              <pre>GATT Art. III:4; GATT Art. III:4.36; GATT Art. III:4.37
+D. Article XX(b)
+FACTUAL ASPECTS A: The Clean Air Act 2.1 The Clean Air Act (&quot;CAA&quot;), originally enacted in 1963, aims at preventing and controlling air pollution in the United States. In a 1990 amendment to the CAA1, Congress directed the Environmental Protection Agency (&quot;EPA&quot;) to promulgate new regulations on the composition and emissions effects of gasoline in order to improve air quality in the most polluted areas of the country by reducing vehicle emissions of toxic air pollutants and ozone-forming volatile organic compounds. These new regulations apply to US refiners, blenders and importers.
+D: Article XX(b)
+6.20 The Panel proceeded to examine whether the aspect of the baseline establishment methods
+found inconsistent with Article III:4 could, as argued by the United States, be justified under
+paragraph (b) of Article XX. The relevant parts of Article XX were as follows:
+Subject to the requirement that such measures are not applied in a manner which
+would constitute a means of arbitrary or unjustifiable discrimination between
+countries where the same conditions prevail, or a disguised restriction on
+international trade, nothing in this Agreement shall be construed to prevent the
+adoption or enforcement by any contracting party of measures:
+(b) necessary to protect human, animal or plant life or health;
+6.28 Third, the Panel did not accept that the United States had demonstrated that there was no other measure consistent, or less inconsistent, with Article III:4 reasonably available to enforce compliance with foreign refiner baselines, or importer baselines based thereon. The imposition of penalties on importers was in the Panel’s view an effective enforcement mechanism used by the
+United States in other settings. In the view of the Panel, the United States had reasonably available to it data for, and measures of, verification and assessment which were consistent or less inconsistent with Article III:4. For instance, although foreign data may be formally less subject to complete control by US authorities, this did not amount to establishing that foreign data could not in any circumstances be sufficiently reliable to serve US purposes. This, however, was the practical effect of the application of the Gasoline Rule. In the Panel&#x27;s view, the United States had not demonstrated that data available from foreign refiners was inherently less susceptible to established techniques of checking, verification, assessment and enforcement than data for other trade in goods subject to US regulation. The nature </pre>
+            </div>
+            <div class="col gn">
+              <div class="col-h">② 模型生成的 bullet（94 token）</div>
+              <div class="gen">GATT Art. III:4 and Art. XX(b): The Appellate Body upheld the Panel’s finding that the United States had failed to demonstrate that the Gasoline Rule was inconsistent with GATT Arts. III and XX. The Panel found that the baseline establishment methods used by the US government were inconsistent with Art. XV(b) because they were not “reasonably available” to the US authorities.</div>
+            </div>
+          </div>
+        </div>
+        <div class="blk">
+          <div class="blk-h">
+            <span class="tag">CLAIM BLOCK</span>
+            <span class="blk-t">E. Article XX(d)</span>
+            <span class="arts">GATT Art. III:4</span>
+          </div>
+          <div class="blk-b">
+            <div class="col ev">
+              <div class="col-h">① 抽取出的证据（送进模型的 942 token）</div>
+              <pre>GATT Art. III:4
+E. Article XX(d)
+FACTUAL ASPECTS A: The Clean Air Act 2.1 The Clean Air Act (&quot;CAA&quot;), originally enacted in 1963, aims at preventing and controlling air pollution in the United States. In a 1990 amendment to the CAA1, Congress directed the Environmental Protection Agency (&quot;EPA&quot;) to promulgate new regulations on the composition and emissions effects of gasoline in order to improve air quality in the most polluted areas of the country by reducing vehicle emissions of toxic air pollutants and ozone-forming volatile organic compounds. These new regulations apply to US refiners, blenders and importers.
+E: Article XX(d)
+6.30 The Panel proceeded to examine whether the aspect of the baseline establishment methods
+found inconsistent with Article III:4 could, as argued by the United States, be justified under
+paragraph (d) of Article XX. The relevant parts of Article XX were as follows:
+Subject to the requirement that such measures are not applied in a manner which
+would constitute a means of arbitrary or unjustifiable discrimination between
+countries where the same conditions prevail, or a disguised restriction on
+international trade, nothing in this Agreement shall be construed to prevent the
+adoption or enforcement by any contracting party of measures:
+(d) necessary to secure compliance with laws or regulations which are not
+inconsistent with the provisions of this Agreement, including those relating
+to customs enforcement, the enforcement of monopolies operated under
+paragraph 4 of Article II and Article XVII, the protection of patents, trade
+marks and copyrights, and the prevention of deceptive practices;
+6.33 The Panel observed that, assuming that a system of baselines by itself were consistent with Article III:4, the US scheme might constitute, for the purposes of Article XX(d), a law or regulation “not inconsistent” with the General Agreement. However, the Panel found that maintenance of discrimination between imported and domestic gasoline contrary to Article III:4 under the baseline establishment methods did not “secure compliance” with the baseline system. These methods were not an enforcement mechanism. They were simply rules for determining the individual baselines. As such, they were not the type of measures with which Article XX(d) was concerned.38 2. Other conditions 6.34 The Panel observed that, in view of its finding that the less favourable treatment of imported gasoline under the baseline establishment methods accorded to importers did not “secure compliance” with the underlying baseline establishment rules, it did not need to co</pre>
+            </div>
+            <div class="col gn">
+              <div class="col-h">② 模型生成的 bullet（102 token）</div>
+              <div class="gen">GATT Art. III:4 (baseline establishment rules): The Appellate Body upheld the Panel’s finding that the baseline establishment rules were inconsistent with Art. 3:4 because they were not “necessary” to secure compliance and met the conditions in the introductory clause to Art. XX(d) as they did not apply in a manner which would constitute a means of arbitrary or unjustifiable discrimination between countries.</div>
+            </div>
+          </div>
+        </div>
+        <div class="blk">
+          <div class="blk-h">
+            <span class="tag">CLAIM BLOCK</span>
+            <span class="blk-t">F. Article XX(g)</span>
+            <span class="arts">GATT Art. III:4</span>
+          </div>
+          <div class="blk-b">
+            <div class="col ev">
+              <div class="col-h">① 抽取出的证据（送进模型的 1,150 token）</div>
+              <pre>GATT Art. III:4
+F. Article XX(g)
+FACTUAL ASPECTS A: The Clean Air Act 2.1 The Clean Air Act (&quot;CAA&quot;), originally enacted in 1963, aims at preventing and controlling air pollution in the United States. In a 1990 amendment to the CAA1, Congress directed the Environmental Protection Agency (&quot;EPA&quot;) to promulgate new regulations on the composition and emissions effects of gasoline in order to improve air quality in the most polluted areas of the country by reducing vehicle emissions of toxic air pollutants and ozone-forming volatile organic compounds. These new regulations apply to US refiners, blenders and importers.
+F: Article XX(g)
+6.35 The Panel proceeded to examine whether the part of the Gasoline Rule found inconsistent
+with Article III:4 could, as argued by the United States, be justified under paragraph (g) of
+Article XX. The relevant parts of Article XX were as follows:
+Subject to the requirement that such measures are not applied in a manner which
+would constitute a means of arbitrary or unjustifiable discrimination between
+countries where the same conditions prevail, or a disguised restriction on
+international trade, nothing in this Agreement shall be construed to prevent the
+adoption or enforcement by any contracting party of measures:
+38&quot;European Economic Community - Regulation on Imports of Parts and Components&quot;, BISD 37S/132, paras: 5.12 - 5.18
+(adopted on 16 May 1990).
+6.39 The Panel noted that the words “related to” did not in isolation provide precise guidance as to the required link between the measures and the conservation objective. However, the Panel agreed with the interpretation of this term in the report of the 1987 Herring and Salmon case, where the panel stated that as the preamble of Article XX indicates, the purpose of including Article XX:(g) in the General Agreement was not to widen the scope for measures serving trade policy purposes but merely to ensure that the commitments under the General Agreement do not hinder the pursuit of policies aimed at the conservation of exhaustive natural resources. The Panel concluded for these reasons that, while a trade measure did not have to be necessary or essential to the conservation of an exhaustible natural resource, it had to be primarily aimed at the conservation of an exhaustible natural resource to be considered as &quot;relating to&quot; conservation within the meaning of Article XX:(g).40 (emphasis added) For the same reasons, the Herring and Salmon panel decided that the terms &quot;in conjunction with&quot; in Article XX:(g) had to be interpreted in a way that ensures that the scope of possible acti</pre>
+            </div>
+            <div class="col gn">
+              <div class="col-h">② 模型生成的 bullet（78 token）</div>
+              <div class="gen">GATT Art. III:4 and Art. XX(g): The Appellate Body upheld the Panel’s finding that the part of the Gasoline Rule that was found inconsistent with Art. 3:4 could, as argued by the United States, be justified under paragraph (g) because it was primarily aimed at the conservation of an exhaustible natural resource.</div>
+            </div>
+          </div>
+        </div>
+
+<div class="two">
+  <div class="card side"><div class="card-h">③ 最终拼装的摘要</div>
+    <div class="card-b"><div class="gen">1. MEASURE AND PRODUCT AT ISSUE
+Measure at issue: The Clean Air Act (CAA), originally enacted in 1963, which aims at preventing and controlling air pollution in the United States. • Product at issue : The composition and emissions effects of gasoline in order to improve air quality in the most polluted areas of the country.
+
+2. SUMMARY OF KEY PANEL/AB FINDINGS
+• GATT Art. III:4 (national treatment): The Appellate Body upheld the Panel’s finding that the Gasoline Rule violated Art. 3:4, which requires that all laws, regulations and requirements affecting the internal sale, offering for sale, purchase, purchase purchase, transportation, distribution or use of imported products be less favourable to the imported product than to the like product of national origin.
+• GATT Art. I:1 (most-favoured-nation treatment): The Appellate Body upheld the Panel&#x27;s finding that the Gasoline Rule violated Art. 1:1 by permitting an importer to use secondary evidence to establish an individual baseline, provided that in 1990 it imported at least 75 percent of the production from an affiliated foreign refinery.
+• GATT Art. III:4 and Art. XX(b): The Appellate Body upheld the Panel’s finding that the United States had failed to demonstrate that the Gasoline Rule was inconsistent with GATT Arts. III and XX. The Panel found that the baseline establishment methods used by the US government were inconsistent with Art. XV(b) because they were not “reasonably available” to the US authorities.
+• GATT Art. III:4 (baseline establishment rules): The Appellate Body upheld the Panel’s finding that the baseline establishment rules were inconsistent with Art. 3:4 because they were not “necessary” to secure compliance and met the conditions in the introductory clause to Art. XX(d) as they did not apply in a manner which would constitute a means of arbitrary or unjustifiable discrimination between countries.
+• GATT Art. III:4 and Art. XX(g): The Appellate Body upheld the Panel’s finding that the part of the Gasoline Rule that was found inconsistent with Art. 3:4 could, as argued by the United States, be justified under paragraph (g) because it was primarily aimed at the conservation of an exhaustible natural resource.</div></div></div>
+  <div class="card side"><div class="card-h">④ 官方一页摘要（参考）
+    <span class="hint">ROUGE-1 55.3 / R2 20.8 / RL 26.0</span></div>
+    <div class="card-b"><div class="goldbox">US – GASOLINE 1
+(DS2)
+PARTIES AGREEMENT TIMELINE OF THE DISPUTE
+Complainants Brazil,
+Venezuela
+GATT Arts. III and XX
+Establishment of Panel 10 April 1995 (Venezuela)
+31 May 1995 (Brazil)
+Circulation of Panel Report 29 January 1996
+Respondent United States
+Circulation of AB Report 29 April 1996
+Adoption 20 May 1996
+1. MEASURE AND PRODUCT AT ISSUE
+• Measure at issue: The “Gasoline Rule” under the US Clean Air Act that set out the rules for establishing baseline figures
+for gasoline sold on the US market (different methods for domestic and imported gasoline), with the purpose of regulating the
+composition and emission effects of gasoline to prevent air pollution.
+• Product at issue: Imported gasoline and domestic gasoline.
+2. SUMMARY OF KEY PANEL/AB FINDINGS
+• GATT Art. III:4 (national treatment – domestic laws and regulations): The Panel found that the measure treated imported
+gasoline “less favourably” than domestic gasoline in violation of Art. III:4, as imported gasoline effectively experienced less
+favourable sales conditions than those afforded to domestic gasoline. In particular, under the regulation, importers had to adapt
+to an average standard, i.e. “statutory baseline”, that had no connection to the particular gasoline imported, while refiners of
+domestic gasoline had only to meet a standard linked to their own product in 1990, i.e. individual refinery baseline.
+• GATT Art. XX(g) (general exceptions – exhaustible natural resources): In respect of the US defence under Art. XX(g),
+the Appellate Body modified the Panel&#x27;s reasoning and found that the measure was “related to” (i.e. “primarily aimed at”) the
+“conservation of exhaustible natural resources” and thus fell within the scope of Art. XX(g). However, the measure was still not
+justified by Art. XX because the discriminatory aspect of the measure constituted “unjustifiable discrimination” and a “disguised
+restriction on international trade” under the chapeau of Art. XX.
+3. OTHER ISSUES 2
+• GATT Art. III:1 (national treatment – general principles): The Panel considered it unnecessary to examine the consistency
+of the Gasoline Rule with Art. III:1, given that a finding of violation of Art III:4 (i.e. more specific provision than Art. III:1) had
+already been made.
+• Appeal of an issue (Appellate Body working procedures): The Appellate Body held that participants can appeal an issue
+only through the filing of a Notice of Appeal and an “appellant&#x27;s” submission, but not through an “appellee&#x27;s” submission.
+• VCLT (general rule of interpretation): The Appellate Body stated that the general rule of interpretation under VCLT Art. 31
+has attained the status of a rule of customary or general international law and thus forms part of the “customary rules of
+interpretation of public international law” which the Appellate Body has been directed, by DSU Art. 3(2), to apply in seeking to
+clarify the provisions of the General Agreement and the other “covered agreements” of the “WTO Agreement”. It also said that
+one of the corollaries of the “general rule of interpretation” in VCLT Art. 31 is that “interpretation must give meaning and effect
+to all the terms of a treaty” and an interpreter may not adopt a reading that would result in reducing whole clauses or paragraphs
+of a treaty to redundancy or inutility.
+1 United States – Standards for Reformulated and Conventional Gasoline
+2 Other issues addressed: ceased measure; terms of reference.
+</div></div></div>
+</div>
+
+<div class="card"><div class="card-h">⑤ 原始文书开头（PDF 抽取后的纯文本）
+  <span class="hint">前 6000 字符，此处略去其余 259,466 字符</span></div>
+  <div class="card-b"><pre>[PANEL / COMPLIANCE REPORT]
+
+RESTRICTED
+WORLD TRADE WT/DS2/R
+29 January 1996
+ORGANIZATION (96-0326)
+United States -
+Standards for Reformulated
+and Conventional Gasoline
+Report of the Panel
+Table of Contents
+I. INTRODUCTION . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+II. FACTUAL ASPECTS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+A. The Clean Air Act . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+B. EPA&#x27;s Gasoline Rule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1. Establishment of Baselines . . . . . . . . . . . . . . . . . . . . . . . . 3
+2. Reformulated Gasoline . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3. Conventional Gasoline (or &quot;Anti-Dumping Rules&quot;) . . . . . . . . 4
+C. The May 1994 Proposal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+III. MAIN ARGUMENTS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+A. General . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+B. The General Agreement on Tariffs and Trade . . . . . . . . . . . . . . . . 6
+1. Article I - General Most-Favoured-Nation Treatment . . . . . . . 6
+2. Article III - National Treatment on Internal Taxation
+and Regulation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+a) Article III:4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+b) Article III:1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+3. Article XX - General Exceptions . . . . . . . . . . . . . . . . . . . . 15
+4. Article XX(b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+a) &quot;Protection of Human, Animal and Plant Life
+or Health&quot; . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+b) &quot;Necessary&quot; . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+5. Article XX(d) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+6. Article XX(g) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+a) &quot;Related to the conservation of exhaustible natural
+resources...&quot; . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+b) &quot;... made effective in conjunction with restrictions
+on domestic production or consumption&quot; . . . . . . . . . . 23
+7. Preamble to Article XX . . . . . . . . . . . . . . . . . . . . . . . . . . 23
+8. Article XXIII - Nullification and Impairment . . . . . . . . . . . . 25
+ii
+C. Agreement on Technical Barriers to Trade . . . . . . . . . . . . . . . . . . 25
+1. Article 2 - Preparation, Adoption and Application of Technical
+Regulations by Central Government Bodies . . . . . . . . . . . . . 25
+a) Whether or Not the Gasoline Rule is a Technical
+Regulation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+b) Article 2.1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+c) Article 2.2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+2. Article 12 - Special and Differential Treatment of Developing
+Country Members . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+IV. SUBMISSIONS BY INTERESTED THIRD PARTIES . . . . . . . . . . . . . . . 28
+A. The European Communities . . . . . . . . . . . . . . . . . . . . . . . . . . . 28
+B. Norway . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+V. INTERIM REVIEW . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+VI. FINDINGS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+A. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+B. Article III . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+1. Article III:4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+2. Article III:1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+C. Article I:1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
+D. Article XX(b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+1. Policy goal of protecting human, animal or plant life or health 38
+2. Necessity of the inconsistent measure . . . . . . . . . . . . . . . . . 39
+E. Article XX(d) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+1. Securing compliance with consistent laws or regulations . . . . . 43
+2. Other conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+F. Article XX(g) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+1. Policy goal of conserving an exhaustible natural resource . . . . 44
+iii
+2. Measure &quot;related to&quot; the conservation of an exhaustible natural
+resource; and made effective &quot;in conjunction&quot; with restrictions
+on domestic production or consumption . . . . . . . . . . . . . . . . 45
+G. Article XXIII:1(b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+H. Applicability of the Agreement on Technical Barriers to Trade . . . . 46
+VII. CONCLUDING REMARKS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+VIII. CONCLUSIONS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+I. INTRODUCTION
+1.1 On 23 January 1995, the United States received a request from Venezuela to hold
+consultations under Article XXII:1 of the General Agreement on Tariffs and Trade 1994 (&quot;General
+Agreement&quot;), Article 14.1 of the Agreement on Technical Barriers to Trade (&quot;TBT Agreement&quot;)
+and Article 4 of the Understanding on Rules and Procedures Governing the Settlement of Disputes
+(&quot;DSU&quot;), on the rule issued by the Environmental Protection Agency on 15 December 1993,
+entitled &quot;Regulation of Fuels and Fuel Additives - Standards for Reformulated and Conventional
+Gasoline&quot; (WT/DS2/1). The consultations between Venezuela and the United States took place on
+24 February 1995. As they did not result in a satisfactory solution of the matter, Venezuela, in a
+communication dated 25 March 1995, requested the Dispute Settlement Body (&quot;DSB&quot;) to establi</pre></div></div>
+
+</div></body></html>

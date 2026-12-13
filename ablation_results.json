@@ -1,0 +1,1838 @@
+{
+ "meta": {
+  "limit": 100,
+  "beams": 4,
+  "device": "cuda",
+  "torch": "2.14.1+cu126",
+  "datetime": "2026-12-13 15:47:10"
+ },
+ "table": {
+  "main": {
+   "r1": 0.4196498800309802,
+   "r2": 0.2049360724969497,
+   "rl": 0.30029196764277893
+  },
+  "no_tag": {
+   "r1": 0.4078136130342119,
+   "r2": 0.1906322842425216,
+   "rl": 0.2887487857234662
+  },
+  "trunc512": {
+   "r1": 0.41116850854815035,
+   "r2": 0.1996073607403131,
+   "rl": 0.29607656316462455
+  },
+  "base": {
+   "r1": 0.2915354427446108,
+   "r2": 0.09327496891773741,
+   "rl": 0.19086639316155984
+  }
+ },
+ "avg_len": {
+  "main": null,
+  "no_tag": 58.65,
+  "trunc512": 55.01
+ },
+ "items": [
+  {
+   "id": "WTO-0002",
+   "case": "DS8, 10, 11 Japan – Alcoholic Beverages II",
+   "module": "MEASURE",
+   "target": "• Measure at issue: Japanese Liquor Tax Law that established a system of internal taxes applicable to all liquors at different tax rates depending on which category they fell within. The tax law at issue taxed shochu at a lower rate than the other products. • Product at issue: Vodka and other alcoholic beverages such as liqueurs, gin, genever, rum, whisky and brandy, and domestic shochu.",
+   "pred_no_tag": "• Measure at issue: Japanese Liquor Tax Law (Shuzeiho), Law No.6 of 1953 as amended (internal taxes) • Product at issue : Liquors involved in the present disputes (shochu, whisky/brandy, spirits and liqueurs)",
+   "rouge_no_tag": {
+    "r1": 0.4583333333333333,
+    "r2": 0.19148936170212766,
+    "rl": 0.3333333333333333
+   },
+   "pred_trunc512": "• Measure at issue: Japanese Liquor Tax Law (Shuzeiho), Law No.6 of 1953 as amended (internal taxes): The measure at issue was the system of internal taxes applicable to all liquors, which are defined as domestically produced or imported beverages having an alcohol content of not less than one degree and which are intended for consumption in Japan.",
+   "rouge_trunc512": {
+    "r1": 0.4590163934426229,
+    "r2": 0.23333333333333334,
+    "rl": 0.2950819672131148
+   }
+  },
+  {
+   "id": "WTO-0002",
+   "case": "DS8, 10, 11 Japan – Alcoholic Beverages II",
+   "module": "FINDING",
+   "target": "GATT Art. III:2 (national treatment – taxes and charges), first sentence (like products): The Appellate Body upheld the Panel's finding that vodka was taxed in excess of shochu, in violation of Art. III:2, first sentence, accepting the Panel's interpretation that Art. III:2, first sentence requires an examination of the conformity of an internal tax measures by determining two elements: (i) whether the taxed imported and domestic products are like; and (ii) whether the taxes applied to the imported products are in excess of those applied to the like domestic products.",
+   "pred_no_tag": "GATT Art. III:2 (protection of domestic production): The Appellate Body upheld the Panel's finding that the Japanese Liquor Tax Law (Shuzeiho) violated Art. 3.8 of the DSU, as it was inconsistent with the first sentence of Art. II:2, the “coverage” clause of the GATT’s second sentence, which requires the consideration of the protective aspect of a measure in examining its application to a broader category of products that are not “like products” as contemplated by the first clause.",
+   "rouge_no_tag": {
+    "r1": 0.5536723163841809,
+    "r2": 0.19428571428571426,
+    "rl": 0.3615819209039548
+   },
+   "pred_trunc512": "GATT Art. III:2, first sentence (discriminatory treatment): The Appellate Body upheld the Panel's finding that the Japanese Liquor Tax Law (Shuzeiho), Law No.6 of 1953 as amended, was inconsistent with Art. 3:2 because it applied taxes “in excess of” those applied to “like domestic products”, which the Panel considered to be “directly competitive or substitutable”.",
+   "rouge_trunc512": {
+    "r1": 0.47058823529411764,
+    "r2": 0.2913907284768212,
+    "rl": 0.3790849673202614
+   }
+  },
+  {
+   "id": "WTO-0002",
+   "case": "DS8, 10, 11 Japan – Alcoholic Beverages II",
+   "module": "FINDING",
+   "target": "GATT Art. III:2 (national treatment – taxes and charge), second sentence (directly competitive or substitutable products): The Appellate Body upheld the Panel's finding that shochu and whisky, brandy, rum, gin, genever, and liqueurs were not similarly taxed so as to afford protection to domestic production, in violation of Art. III:2, second sentence. Modifying some of the Panel's reasoning, the Appellate Body clarified three separate issues that must be addressed to determine whether a certain measure is inconsistent with Art. III:2, second sentence: (i) whether imported and domestic products are directly competitive or substitutable products; (ii) whether the directly competitive or substitutable imported and domestic products are not similarly taxed; and (iii) whether the dissimilar taxation of the directly competitive or substitutable imported and domestic products is applied so as to afford protection to domestic production.",
+   "pred_no_tag": "GATT Art. III:2, second sentence (national protection – domestic production): The Appellate Body upheld the Panel's finding that the Japanese Liquor Tax Law (Shuzeiho) was inconsistent with Art. 3.8, as it was not “in excess of” those applied to imported products in excess of “like domestic products”.",
+   "rouge_no_tag": {
+    "r1": 0.3723404255319149,
+    "r2": 0.20430107526881722,
+    "rl": 0.2765957446808511
+   },
+   "pred_trunc512": "GATT Art. III:1 (national protection): The Appellate Body upheld the Panel’s finding that the Japanese Liquor Tax Law (Shuzeiho) was inconsistent with Art. 3:1, as it ran counter to the first sentence of Art. 2, which states that a national measure operates “so as to afford protection to domestic production” and thus runs counter to Art. 1.",
+   "rouge_trunc512": {
+    "r1": 0.39195979899497485,
+    "r2": 0.20304568527918784,
+    "rl": 0.3015075376884422
+   }
+  },
+  {
+   "id": "WTO-0002",
+   "case": "DS8, 10, 11 Japan – Alcoholic Beverages II",
+   "module": "FINDING",
+   "target": "GATT Art. III:1 (national treatment – general principles): The Appellate Body agreed with the Panel that Art. III:1, as a provision containing general principles, informs the rest of Art. III, and further elaborated that, because of the textual differences in the two sentences, Art. III:1 informs the first and second sentences of Art. III:2 in different ways.",
+   "pred_no_tag": "GATT Art. III:2, second sentence (national treatment): The Appellate Body upheld the Panel's finding that the Japanese Liquor Tax Law (Shuzeiho), Law No:6 of 1953 as amended, was inconsistent with Art. 3:2 because it did not distinguish between domestic and foreign directly competitive or substitutable products.",
+   "rouge_no_tag": {
+    "r1": 0.3818181818181818,
+    "r2": 0.14814814814814814,
+    "rl": 0.2909090909090909
+   },
+   "pred_trunc512": "GATT Art. III:2 (like products – domestic products): The Appellate Body upheld the Panel’s finding that the Japanese Liquor Tax Law (Shuzeiho), Law No:6 of 1953 as amended (the Liquor Law) did not constitute “subsequent practice” as the term is used in Art. 31 of the Vienna Convention.",
+   "rouge_trunc512": {
+    "r1": 0.34545454545454546,
+    "r2": 0.12962962962962962,
+    "rl": 0.2727272727272727
+   }
+  },
+  {
+   "id": "WTO-0003",
+   "case": "DS18 Australia – Salmon",
+   "module": "MEASURE",
+   "target": "• Measure at issue: Australia's import prohibition of certain salmon from Canada. • Product at issue: Fresh, chilled or frozen ocean-caught Canadian salmon and certain other Canadian salmon.",
+   "pred_no_tag": "• Product at issue: Fresh , chilled and frozen salmon product destined for human consumption that has not been subject to heat treatment according to certain prescribed durations and temperatures, prior to importation into Australia (paragraph 1). • Industry at issue : Fresh, chilled, frozen salmon.",
+   "rouge_no_tag": {
+    "r1": 0.4,
+    "r2": 0.14705882352941174,
+    "rl": 0.2857142857142857
+   },
+   "pred_trunc512": "• Measure at issue: Canadian salmon imports under the Ha rmonized System of Tariffs. • Product at issue : Fresh, chilled and frozen salmon product destined for human consumption that has not been subject to heat treatment according to certain prescribed durations and temperatures, prior to importation into Australia.",
+   "rouge_trunc512": {
+    "r1": 0.45945945945945943,
+    "r2": 0.19444444444444445,
+    "rl": 0.35135135135135126
+   }
+  },
+  {
+   "id": "WTO-0003",
+   "case": "DS18 Australia – Salmon",
+   "module": "FINDING",
+   "target": "SPS Art. 5.1 (risk assessment): The Appellate Body, although reversing the Panel's finding because the Panel had examined the wrong measures (i.e. heat-treatment requirement), still found that the correct measure at issue – Australia's import prohibition – violated Art. 5.1 (and, by implication, Art. 2.2) because it was not based on a “risk assessment” requirement under Art. 5.1.",
+   "pred_no_tag": "SPS Art. 5.1 (risk assessment): The Appellate Body reversed the Panel's finding that the SPS measure, as it applies to ocean-caught Pacific salmon, is not based on a risk assessment, and that Australia has acted inconsistently with Art. 1.",
+   "rouge_no_tag": {
+    "r1": 0.5283018867924528,
+    "r2": 0.34615384615384615,
+    "rl": 0.49056603773584906
+   },
+   "pred_trunc512": "SPS Art. 5.1 (risk assessment): The Appellate Body reversed the Panel's finding that the import prohibition on fresh, chilled or frozen salmon was not based on a risk assessment, because the SPS Agreement does not require that risk assessment be done quantitatively.",
+   "rouge_trunc512": {
+    "r1": 0.5185185185185185,
+    "r2": 0.39622641509433965,
+    "rl": 0.4814814814814815
+   }
+  },
+  {
+   "id": "WTO-0003",
+   "case": "DS18 Australia – Salmon",
+   "module": "FINDING",
+   "target": "SPS Art. 5.5 (prohibition on discrimination and disguised restriction on international trade): The Appellate Body upheld the Panel's finding that the import prohibition violated Art. 5.5 (and, by implication Art. 2.3) as “arbitrary or unjustifiable” levels of protection were applied to several different yet comparable situations so as to result in “discrimination or a disguised restriction” (i.e. more strict restriction) on imports of salmon, compared to imports of other fish and fish products such as herring and finfish.",
+   "pred_no_tag": "GATT Art. 5.5 (disguised restrictions on international trade): The Appellate Body upheld the Panel’s finding that the SPS measures at issue were “substantially different” from those imposed by Australia in respect of salmon, on the one hand, and he rring used as bait and live ornamental finfish on the other. The Panel considered that the first “additional factor” considered by the Panel was the fact that the two substantially different measures that Australia applied (import prohibition versus import tolerance) lead to discrimination between salmon on one hand and the herring and live ornamental finfish (imports of which were allowed) on the the other hand.",
+   "rouge_no_tag": {
+    "r1": 0.45502645502645506,
+    "r2": 0.213903743315508,
+    "rl": 0.29629629629629634
+   },
+   "pred_trunc512": "SPS Art. 5.5 (disguised restriction on international trade): The Appellate Body upheld the Panel’s finding that the SPS measures at issue were inconsistent with Art. 1.1 because they discriminated between salmon, on the one hand, and herring used as bait and live ornamental finfish on the other.",
+   "rouge_trunc512": {
+    "r1": 0.46616541353383456,
+    "r2": 0.2595419847328244,
+    "rl": 0.39097744360902253
+   }
+  },
+  {
+   "id": "WTO-0003",
+   "case": "DS18 Australia – Salmon",
+   "module": "FINDING",
+   "target": "SPS Art. 5.6 (appropriate level of protection): The Appellate Body reversed the Panel's finding that the heat-treatment violated Art. 5.6 by being “more trade-restrictive than required”, because heat treatment was the wrong measure. The Appellate Body, however, could not complete the Panel's analysis of this issue under Art. 5.6 due to insufficient facts on the record. (In this regard, the Appellate Body said that it would complete the Panel's analysis in a situation like this “to the extent possible on the basis of the factual findings of the Panel and/or of undisputed facts in the Panel record”.)",
+   "pred_no_tag": "SPS Art. 5.6 (sanitary protection): The Appellate Body upheld the Panel’s finding that Australia had acted inconsistently by maintaining a sanitary measure (with respect to those salmon products at issue from adult, wild, ocean-caught Pacific salmon) which was more trade-restrictive than required to achieve its appropriate level of sanitary protection.",
+   "rouge_no_tag": {
+    "r1": 0.3499999999999999,
+    "r2": 0.20253164556962025,
+    "rl": 0.2625
+   },
+   "pred_trunc512": "• The Panel found that Australia acted inconsistently with the requirements contained in Art. 5.6 of the Agreement on the Application of Sanitary and Phytosanitary Measures by maintaining a sanitary measure (with respect to those salmon products at issue from adult, wild, ocean-caught Pacific salmon) which is more trade-restrictive than required to achieve its appropriate level of sanitary protection.",
+   "rouge_trunc512": {
+    "r1": 0.3473053892215569,
+    "r2": 0.13333333333333333,
+    "rl": 0.17964071856287422
+   }
+  },
+  {
+   "id": "WTO-0004",
+   "case": "Australia – Salmon (Article 21.5 – Canada)",
+   "module": "MEASURE",
+   "target": "• Australia published the “1999 Import Risk Analysis” which included additional analyses that considered the health risks associated with the importation into Australia of fresh, chilled and frozen salmon. Australia also modified its legislation on the quarantine of imports by allowing, pursuant to permits, non-heated salmon to be imported and released from Australian quarantine facilities in cases where the salmon was in a “consumer-ready” form. Similar regulations were adopted, around the same time, regarding imports of herring and finfish.",
+   "pred_no_tag": "• Product at issue: Fresh chilled and frozen salmon from Canada destined for human consumption. • Disease agents of concern: The Panel upheld the Panel's finding that the importation of Canadian salmon could result in the introduction of exotic disease agents into Australia, with negative consequences for the health of fish in Australia.",
+   "rouge_no_tag": {
+    "r1": 0.3636363636363637,
+    "r2": 0.12307692307692307,
+    "rl": 0.18181818181818185
+   },
+   "pred_trunc512": "• Measure at issue: Restrictions imposed by Australia on the importation of fresh chilled and frozen salmon from Canada. • Product at issue : Fresh salmon destined for human consumption from Canada, destined for importation for consumption. • Products at issue include fresh salmon from five sources for export: wild, ocean-caught Pacific salmon, wild, freshwater salmon, Pacific salmon cultured in seawater on the Pacific coast, Atlantic salmon cultured on the Atlantic coast, and wild Atlantic salmon for export.",
+   "rouge_trunc512": {
+    "r1": 0.2580645161290323,
+    "r2": 0.10457516339869281,
+    "rl": 0.21935483870967742
+   }
+  },
+  {
+   "id": "WTO-0004",
+   "case": "Australia – Salmon (Article 21.5 – Canada)",
+   "module": "FINDING",
+   "target": "SPS Art. 5.1 (risk assessment): The Panel found that Australia was in violation of Art. 5.1 and by implication, therefore, of the general obligations of Art. 2.2. Reiterating the three requirements laid down previously by the Appellate Body that are essential to constitute a “risk assessment”, the Panel noted that for a measure to be “based on” a risk assessment there needs to be a “rational relationship” between the measure and the risk assessment, and that none of the experts consulted by the Panel could find any justification in Australia's risk assessment measure for the requirement that salmon be “consumer-ready”. Based on the same rationale, the Panel found that the ban on the imports of salmon enacted by the Tasmanian government was also in violation of Arts. 5.1 and 2.2.",
+   "pred_no_tag": "SPS Art. 21.5.5 (measure taken to comply with DSB recommendations and rulings): The Panel found that the Tasmanian measure, as published on 20 October 1999, was a measure taken by Australia to impose a ban on the importation of fresh chilled and frozen salmon from Canada, destined for human consumption. The Panel also found that Australia failed to bring its measure into compliance with the DSB recommendation, in the sense referred to in Art. 22.6 of the DSU.",
+   "rouge_no_tag": {
+    "r1": 0.40366972477064217,
+    "r2": 0.1388888888888889,
+    "rl": 0.22018348623853212
+   },
+   "pred_trunc512": "SPS Art. 21.5.5 (prohibition on import restrictions): The Panel found that the Tasmanian measure, as published on 20 October 1999, was a “measure taken to comply with [DSB] recommendations and rulings” in the sense that it was a measure taken to impose a ban on the importation of fresh chilled and frozen salmon from Canada, destined for human consumption.",
+   "rouge_trunc512": {
+    "r1": 0.3434343434343434,
+    "r2": 0.11224489795918367,
+    "rl": 0.22222222222222224
+   }
+  },
+  {
+   "id": "WTO-0004",
+   "case": "Australia – Salmon (Article 21.5 – Canada)",
+   "module": "FINDING",
+   "target": "SPS Art. 5.5 (prohibition on discrimination and disguised restriction on international trade): The Panel concluded that Australia was not in violation of Art. 5.5, as it found that although Australia was employing different levels of protection to different, but sufficiently comparable, situations, the different treatment was scientifically justified, and not arbitrary or unjustifiable and the different treatment was thus not a disguised restriction on international trade.",
+   "pred_no_tag": "DSU Art. 21.5 and Art. 5.5 (discriminatory treatment): The Appellate Body upheld the Panel's finding that all comparisons made by Canada in its first round of submissions to this Panel in relation to the Tasmanian import ban on salmon in 1999 fall within its terms of reference. The Panel also found that Australia failed to bring its measure into compliance with the SPS Agreement as called for in the DSB recommendation, in the sense referred to in Art. 22.6.",
+   "rouge_no_tag": {
+    "r1": 0.2913907284768212,
+    "r2": 0.06711409395973153,
+    "rl": 0.18543046357615894
+   },
+   "pred_trunc512": "DSU Art. 21.5 and Art. 5.5 (discriminatory treatment): The Panel found that the Tasmanian import ban on salmonids was inconsistent with the terms of reference because it did not take measures to comply with the SPS Agreement during the periods specified in the Panel’s first round of submissions.",
+   "rouge_trunc512": {
+    "r1": 0.3697478991596639,
+    "r2": 0.06837606837606838,
+    "rl": 0.21848739495798317
+   }
+  },
+  {
+   "id": "WTO-0004",
+   "case": "Australia – Salmon (Article 21.5 – Canada)",
+   "module": "FINDING",
+   "target": "SPS Art 5.6 (appropriate level of protection – alternative measures): Upon examining the Australian measure in light of the three elements needed to demonstrate an inconsistency with Art. 5.6, the Panel found that Australia had acted inconsistently with Art. 5.6. The Panel found that, taking into account the technical and economic feasibility of alternative measures (first element), there were other less-trade restrictive measures available to Australia that would provide the appropriate level of protection (second element), and these alternative measures (i.e. requirement for “special packaging” as an alternative to the current “consumer-ready” requirement) would lead to significantly more imported salmon in the Australian market (third element).",
+   "pred_no_tag": "SPS Art. 21.5.5 (measure taken to comply with DSB recommendations and rulings): The Panel found that the Tasmanian measure, as published on 20 October 1999, was a measure taken by Australia to impose a ban on the importation of fresh chilled and frozen salmon from Canada, destined for human consumption. The Panel also found that Australia failed to bring its measure into compliance with the DSB recommendation, in the sense referred to in Art. 22.6 of the DSU.",
+   "rouge_no_tag": {
+    "r1": 0.4375,
+    "r2": 0.09473684210526315,
+    "rl": 0.23958333333333334
+   },
+   "pred_trunc512": "SPS Art. 21.5.5 (prohibition on import restrictions): The Panel found that the Tasmanian measure, as published on 20 October 1999, was a “measure taken to comply with [DSB] recommendations and rulings” in the sense that it was a measure taken to impose a ban on the importation of fresh chilled and frozen salmon from Canada, destined for human consumption.",
+   "rouge_trunc512": {
+    "r1": 0.313953488372093,
+    "r2": 0.05882352941176471,
+    "rl": 0.20930232558139536
+   }
+  },
+  {
+   "id": "WTO-0023",
+   "case": "DS50 India – Patents (US)",
+   "module": "MEASURE",
+   "target": "• Measure at issue: (i) India's “mailbox rule” – under which patent applications for pharmaceutical and agricultural chemical products could be filed; and (ii) the mechanism for granting exclusive marketing rights to such products. • Intellectual property at issue : Patent protection for pharmaceutical and agricultural chemical products, as provided under TRIPS Art. 27.",
+   "pred_no_tag": "TRIPS Art. 70.8 and 70.9 (transitional provisions): The Panel found that the Patents (Amendment) Ordinance 1994 (Patents Act 1970) was inconsistent with the TRIPS provisions as it did not provide a means in the Act for the filing and handling of patent applications for pharmaceutical or agricultural chemical products and for the grant of exclusive marketing rights with respect to the products that are the subject of such applications.",
+   "rouge_no_tag": {
+    "r1": 0.42622950819672134,
+    "r2": 0.15,
+    "rl": 0.24590163934426232
+   },
+   "pred_trunc512": "TRIPS Art. 70.8 and 70.9 (transitional provisions): The Panel found that the Patents (Amendment) Ordinance 1994 (Patents Act 1970) was inconsistent with the TRIPS provisions as it did not provide a means in the Act for the filing and handling of patent applications for pharmaceutical or agricultural chemical products and for the grant of exclusive marketing rights with respect to the products that are the subject of such applications.",
+   "rouge_trunc512": {
+    "r1": 0.42622950819672134,
+    "r2": 0.15,
+    "rl": 0.24590163934426232
+   }
+  },
+  {
+   "id": "WTO-0023",
+   "case": "DS50 India – Patents (US)",
+   "module": "FINDING",
+   "target": "TRIPS Art. 70.8 (filing of patent application): The Appellate Body upheld the Panel's finding that India's filing system based on “administrative practice” for patent applications for pharmaceutical and agricultural chemical products was inconsistent with Art. 70.8. The Appellate Body found that the system did not provide the “means” by which applications for patents for such inventions could be securely filed within the meaning of Art. 70.8(a), because, in theory, a patent application filed under the administrative instructions could be rejected by the court under the contradictory mandatory provisions of the existing Indian laws: the Patents Act of 1970.",
+   "pred_no_tag": "TRIPS Art. 70.8(a) (prohibition on patent applications): The Appellate Body upheld the Panel's finding that India had failed to take the action necessary to implement its obligations under the TRIPS Agreement because of the lack of legal security regarding the 100AppellateBody Report on “United States - Measure Affecting Imports of Woven Wool Shirts and Blouses from India”, adopted on 23 May 1997.",
+   "rouge_no_tag": {
+    "r1": 0.34523809523809523,
+    "r2": 0.20481927710843376,
+    "rl": 0.27380952380952384
+   },
+   "pred_trunc512": "TRIPS Art. 70.8(a) (prohibition on patent applications): The Panel found that the United States failed to show that India's administrative practice of receiving patent applications without legislative changes was not a “means” for implementing the TRIPS obligations under Art. 1.1.1, which requires that a Member must allow the filing of applications for patents for pharmaceutical and agricultural chemical products from 1 January 1995 and preserve the dates of filing and priority of those applications, so that the criteria for patentability may be applied as of those dates.",
+   "rouge_trunc512": {
+    "r1": 0.520408163265306,
+    "r2": 0.23711340206185566,
+    "rl": 0.30612244897959184
+   }
+  },
+  {
+   "id": "WTO-0023",
+   "case": "DS50 India – Patents (US)",
+   "module": "FINDING",
+   "target": "TRIPS Art. 70.9 (exclusive marketing rights): The Appellate Body agreed with the Panel that there was no mechanism in place in India for the grant of exclusive marketing rights for the products covered by Art. 70.8(a) and thus Art. 70.9 was violated.",
+   "pred_no_tag": "TRIPS Arts. 70.8 and 70.9 (transitional provisions): The Appellate Body upheld the Panel's finding that India had failed to establish a system for the grant of exclusive marketing rights in respect of patent applications for pharmaceutical and agricultural chemical inventions during the transitional period to which it is entitled under Art. 65 of the TRIPS Agreement. The Appellees' Panel found that India failed to implement its obligation to establish such a system and to publish and notify adequately information about such a mechanism.",
+   "rouge_no_tag": {
+    "r1": 0.40909090909090906,
+    "r2": 0.2,
+    "rl": 0.34848484848484845
+   },
+   "pred_trunc512": "TRIPS Arts. 70.8 and 70.9 (transitional provisions): The Panel found that India had failed to establish a system that adequately preserved novelty and priority in respect of patent applications for pharmaceutical and agricultural chemical inventions during the transitional period to which it was entitled under Art. 65 of the TRIPS Agreement, and to publish and notify adequately information about such a mechanism.",
+   "rouge_trunc512": {
+    "r1": 0.36363636363636365,
+    "r2": 0.09259259259259259,
+    "rl": 0.23636363636363636
+   }
+  },
+  {
+   "id": "WTO-0025",
+   "case": "DS56 Argentina – Textiles and Apparel",
+   "module": "MEASURE",
+   "target": "• Measure at issue: (i) Argentina's system of minimum specific import duties, known as “DIEM”, on textiles and apparel (under which textiles and apparel were subject to either a 35 per cent ad valorem duty or a minimum specific duty, whichever was higher); and (ii) statistical services tax imposed on imports to finance “statistical services to importers, exporters and the general public”. • Product at issue: Imported textiles and apparel.",
+   "pred_no_tag": "• The Appellate Body upheld the Panel's finding that Argentina's minimum specific import duties regime for textiles, apparel and footwear, as well as the statistical services tax, were inconsistent with Argentina's import regulations. • The Panel found that Argentina’s minimum specific imports regime was inconsistent with its import regulations, as it was not consistent with the requirements of the Harmonized System (HS) Chapter 64.",
+   "rouge_no_tag": {
+    "r1": 0.34074074074074073,
+    "r2": 0.10526315789473685,
+    "rl": 0.22222222222222224
+   },
+   "pred_trunc512": "• Measure at issue: Argentina's minimum specific import duties for textiles, clothing and footwear. • Product at issue : Textiles, apparel and footwear imported into Argentina from 1993 to 1997. The Panel found that Argentina maintained a minimum specific tariff regime for the importation of these products.",
+   "rouge_trunc512": {
+    "r1": 0.43859649122807015,
+    "r2": 0.17857142857142858,
+    "rl": 0.33333333333333337
+   }
+  },
+  {
+   "id": "WTO-0025",
+   "case": "DS56 Argentina – Textiles and Apparel",
+   "module": "FINDING",
+   "target": "GATT Art. II (schedules of concessions): The Appellate Body found Argentina's measure was, in fact, inconsistent with Art. II:1(b). It held that “the application of a type of duty different from the type provided for in a Member's Schedule is inconsistent with GATT Art. II:1(b), first sentence, to the extent that it results in ordinary customs duties being levied in excess of those provided for in that Member's Schedule.” In this case, the Appellate Body concluded that “the structure and design of the Argentine system is such that for any DIEM ... the possibility remains that there is a ‘break-even’ price below which the ad valorem equivalent of the customs duty collected is in excess of the bound ad valorem rate of 35 per cent.”",
+   "pred_no_tag": "GATT Art. II:1(b), first sentence (duties imposed): The Appellate Body upheld the Panel's finding that Argentina's minimum specific import duties regime, by its structure and design, resulted, with respect to a certain range of import prices inany relevant tariff category to which it applies, in the levying of customs duties in excess of the bound rate of 35 per cent ad valorem in Argentina’s Schedule.",
+   "rouge_no_tag": {
+    "r1": 0.4851485148514851,
+    "r2": 0.22,
+    "rl": 0.31683168316831684
+   },
+   "pred_trunc512": "GATT Art. II:1(b) (duties – minimum specific import duties): The Appellate Body upheld the Panel's finding that Argentina’s minimum specific duty regime for textiles, clothing and footwear was inconsistent with Art. 2(b), first sentence, as it was applied in violation of Art. I.",
+   "rouge_trunc512": {
+    "r1": 0.3240223463687151,
+    "r2": 0.12429378531073447,
+    "rl": 0.2122905027932961
+   }
+  },
+  {
+   "id": "WTO-0025",
+   "case": "DS56 Argentina – Textiles and Apparel",
+   "module": "FINDING",
+   "target": "GATT Art. VIII (fees and formalities): The Appellate Body upheld the Panel's findings that the statistical tax on imports violated Argentina's obligations under Art. VIII:1(a) “to the extent it results in charges being levied in excess of the approximate costs of the services rendered as well as being a measure designated for fiscal purposes”. The Appellate Body also rejected Argentina's argument that the Panel had violated DSU Arts. 1 1 and 12.7 based on the Panel's failure to consider Argentina's IMF obligations as set forth in a “Memorandum of Understanding” between Argentina and the IMF. The Appellate Body held, inter alia , that Argentina failed to show “an irreconcilable conflict” between the Understanding and GATT Art. VIII, and that no other international agreements or understandings regarding the WTO and IMF justified a conclusion that a Member's IMF commitments prevail over its GATT Art. VIII obligations.",
+   "pred_no_tag": "GATT Art. VIII:1(a) (statistical tax): The Appellate Body upheld the Panel's finding that Argentina’s statistical tax of three per cent ad valorem, in its present form, was in violation of Art. 8:1 (a) to the extent it resulted in charges being levied in excess of the approximate costs of the services rendered as well as being a measure designated for fiscal purposes.",
+   "rouge_no_tag": {
+    "r1": 0.49090909090909096,
+    "r2": 0.40366972477064217,
+    "rl": 0.4272727272727273
+   },
+   "pred_trunc512": "GATT Art. VIII:1(a) (statistical tax): The Appellate Body upheld the Panel's finding that Argentina’s statistical tax of three per cent ad valorem, in its present form, is in violation of Art. 8(a), to the extent it results in charges being levied in excess of the approximate costs of the services rendered as well as being a measure designated for fiscal purposes.",
+   "rouge_trunc512": {
+    "r1": 0.48401826484018273,
+    "r2": 0.4055299539170507,
+    "rl": 0.42009132420091316
+   }
+  },
+  {
+   "id": "WTO-0037",
+   "case": "DS90 India – Quantitative Restrictions",
+   "module": "MEASURE",
+   "target": "• Measure at issue: India's import restrictions that India claimed were maintained to protect its balance-of-payments (BOP) situation under GATT Art. XVIII: import licensing system, imports canalization through government agencies and actual user requirement for import licences. • Product at issue: Imported products subject to India's import restrictions: 2,714 tariff lines within the eight-digit level of the HS (710 of which were agricultural products).",
+   "pred_no_tag": "• Measure at issue: India's quantitative restrictions on imports of products falling in 2,714 tariff lines at the eight-digit level of HS96 for which it claimed balance-of- payments justification. • Product at issue : Products falling in products at the 8 digit level.",
+   "rouge_no_tag": {
+    "r1": 0.5178571428571429,
+    "r2": 0.27272727272727276,
+    "rl": 0.33928571428571436
+   },
+   "pred_trunc512": "• Measure at issue: India's quantitative restrictions on imports of products falling in 2,714 tariff lines at the eight-digit level of HS96 for which it claimed balance-of- payments justification. • Product at issue : Products in the range of products within the scope of the measure.",
+   "rouge_trunc512": {
+    "r1": 0.5217391304347826,
+    "r2": 0.3008849557522124,
+    "rl": 0.34782608695652173
+   }
+  },
+  {
+   "id": "WTO-0037",
+   "case": "DS90 India – Quantitative Restrictions",
+   "module": "FINDING",
+   "target": "GATT Art. XI:1 (prohibition on quantitative restrictions): The Panel found, based on the broad scope of a general ban on import restrictions embodied in Art. XI:1, that India's measures, including its discretionary import licensing system, were quantitative restrictions inconsistent with Art. XI:1.",
+   "pred_no_tag": "GATT Art. XI:1 (prohibition on non-automatic import licensing requirements): The Appellate Body upheld the Panel's finding that a discretionary or non- automatic import licensing requirement is a restriction prohibited by Art. XVIII:B. The Panel found that the time schedule for submitting and approval of a time schedule incorporated in the 1994 Understanding does not give WTO Members a “right” to a phase-out period which a panel would have to protect in the absence of balance-of-payments difficulties in the sense of Art. XVI:B, as the procedure for submission and approval, which is specific to the Committee consultations, is consistent with the ordinary meaning of the term “application” and “applied”. In these provisions, the words clearly refer to the practice of “using, “employing” or “imposing” measures.",
+   "rouge_no_tag": {
+    "r1": 0.2696629213483146,
+    "r2": 0.10227272727272728,
+    "rl": 0.17977528089887643
+   },
+   "pred_trunc512": "GATT Art. XI:1 (prohibition on quantitative restrictions): The Appellate Body upheld the Panel's finding that India's quantitative restrictions on imports of products falling in 2,714 tariff lines at the eight-digit level of HS96 for which it claimed balance-of- payments justification were non-automatic and inconsistent with Art. 1:1.",
+   "rouge_trunc512": {
+    "r1": 0.5148514851485148,
+    "r2": 0.303030303030303,
+    "rl": 0.37623762376237624
+   }
+  },
+  {
+   "id": "WTO-0037",
+   "case": "DS90 India – Quantitative Restrictions",
+   "module": "FINDING",
+   "target": "GATT Art. XVIII:11 (BOP measures): The Panel found that as India's monetary reserves were adequate, and, thus, India's BOP measures were not necessary to forestall the threat of, or to stop, a serious decline in its monetary reserves within the meaning of Art. XVIII:9, India had violated Art. XVIII:1 1, second sentence, which provides that measures may only be maintained to the extent necessary under Art. XVIII:9.",
+   "pred_no_tag": "GATT Art. XVIII:9 (a) or (b): The Panel found that India’s measures were not necessary to forestall the threat of, or to stop, a serious decline in its monetary reserves and that its reserves were not inadequate, and therefore “exceeded those necessary” under the terms of Art. XVI:9.",
+   "rouge_no_tag": {
+    "r1": 0.6290322580645161,
+    "r2": 0.45901639344262296,
+    "rl": 0.5322580645161291
+   },
+   "pred_trunc512": "GATT Art. XVIII:9 (a) or (b): The Panel found that India’s balance-of-payments measures were not necessary to forestall the threat of, or to stop, a serious decline in its monetary reserves and that its reserves were not inadequate.",
+   "rouge_trunc512": {
+    "r1": 0.591304347826087,
+    "r2": 0.46017699115044247,
+    "rl": 0.5043478260869564
+   }
+  },
+  {
+   "id": "WTO-0037",
+   "case": "DS90 India – Quantitative Restrictions",
+   "module": "FINDING",
+   "target": "Justifications under GATT Art. XVIII:11 (Ad Note and Proviso): Since a removal of India's BOP measures would not immediately produce the conditions contemplated in Art. XVIII:9 justifying the maintenance of import restrictions, the Appellate Body upheld the Panel's finding that India's measures were not justified under Note Ad Art. XVIII:1 1. Also, the Appellate Body upheld the Panel in finding that since India was not being required to change its development policy, it was not entitled to maintain its BOP measures on the basis of proviso to Art. XVIII:1 1.",
+   "pred_no_tag": "GATT Art. XVIII:9 (a) or (b): The Panel found that India’s measures were not necessary to forestall the threat of, or to stop, a serious decline in its monetary reserves and that its reserves were not inadequate, and therefore “exceeded those necessary” under the terms of Art. XVI:9.",
+   "rouge_no_tag": {
+    "r1": 0.36486486486486486,
+    "r2": 0.12328767123287672,
+    "rl": 0.27027027027027023
+   },
+   "pred_trunc512": "GATT Art. XVIII:9 (a) or (b): The Panel found that India’s balance-of-payments measures were not necessary to forestall the threat of, or to stop, a serious decline in its monetary reserves and that its reserves were not inadequate.",
+   "rouge_trunc512": {
+    "r1": 0.34532374100719426,
+    "r2": 0.11678832116788321,
+    "rl": 0.2446043165467626
+   }
+  },
+  {
+   "id": "WTO-0037",
+   "case": "DS90 India – Quantitative Restrictions",
+   "module": "FINDING",
+   "target": "AA Art. 4.2 (tariffication): The Panel found that the measures violated the obligation under Art. 4.2 not to maintain measures of the kind required to be converted into ordinary customs duties and that they could not be justified under footnote 1 to Art. 4.2 either since the measures were not “measures maintained under balance-of-payments provisions”.",
+   "pred_no_tag": "ADA Arts. 4.2 and XVIII:B (national treatment): The Appellate Body upheld the Panel's finding that the measures at issue were not justified under Art. XVIII.B because they were not “measures maintained under balance-of-payments provisions” within the meaning of footnote 1 to Art. 1 of the BOP Understanding.",
+   "rouge_no_tag": {
+    "r1": 0.5486725663716815,
+    "r2": 0.34234234234234234,
+    "rl": 0.3716814159292035
+   },
+   "pred_trunc512": "GATT Art. 4.2 (balance-of-payments provisions): The Appellate Body upheld the Panel's finding that the measures at issue were not justified under Art. XVIII:B and violated Art. XI:1 because they were not “measures maintained under balance of payments provisions” within the meaning of “footnote 1” of Art. 1.2.",
+   "rouge_trunc512": {
+    "r1": 0.543859649122807,
+    "r2": 0.2857142857142857,
+    "rl": 0.36842105263157887
+   }
+  },
+  {
+   "id": "WTO-0051",
+   "case": "DS132 Mexico – Corn Syrup",
+   "module": "MEASURE",
+   "target": "• Measure at issue: Mexico's definitive anti-dumping duty measure. • Product at issue: High-fructose corn syrup (HFCS) from the United States.",
+   "pred_no_tag": "• Measure at issue: The imposition of definitive anti-dumping duties by SECOFI on imports of high-fructose corn syrup, grades 42 and 55, originating in the United States. • Product at issue : Imports of HFCS, grade 42, and grade 55.",
+   "rouge_no_tag": {
+    "r1": 0.5901639344262295,
+    "r2": 0.4067796610169492,
+    "rl": 0.459016393442623
+   },
+   "pred_trunc512": "• Measure at issue: The imposition of definitive anti-dumping duties by SECOFI on imports of high-fructose corn syrup, grades 42 and 55, originating in the United States, on imports from 1 January 1996 to 31 December 1996 as the period of investigation.",
+   "rouge_trunc512": {
+    "r1": 0.4615384615384615,
+    "r2": 0.3174603174603175,
+    "rl": 0.4307692307692308
+   }
+  },
+  {
+   "id": "WTO-0051",
+   "case": "DS132 Mexico – Corn Syrup",
+   "module": "FINDING",
+   "target": "ADA Art. 5.2 (initiation of investigation – application): The Panel rejected the US claim that the anti-dumping application in this case was inconsistent with Art. 5.2 due to insufficient evidence of threat of material injury. The applicant need provide only such information as is reasonably available to it.",
+   "pred_no_tag": "ADA Art. 17.6(i) (initiative review): The Appellate Body upheld the Panel's finding that the evidence relied on by SECOFI at the time of initiation of the investigation was insufficient to justify initiation of a countervailing duty investigation. The Panel found that the quantum and quality of evidence required at initiation is less than that required for a preliminary, or final, determination of dumping, injury, and causation, made after investigation.",
+   "rouge_no_tag": {
+    "r1": 0.3278688524590164,
+    "r2": 0.06666666666666667,
+    "rl": 0.19672131147540983
+   },
+   "pred_trunc512": "ADA Art. 17.6(i) (initiative determination of dumping, injury, and causation): The Panel found that the evidence relied on by SECOFI at initiation was not sufficient to justify initiation of the investigation. The Panel also found that, contrary to the Panel’s findings in Softwood Lumber, the investigation authority was not required to set out its resolution of questions of fact relating to the exclusion of some producers from consideration as the domestic industry the investigating authority deems relevant in determining whether dumping and injury existed.",
+   "rouge_trunc512": {
+    "r1": 0.30656934306569344,
+    "r2": 0.059259259259259255,
+    "rl": 0.2335766423357664
+   }
+  },
+  {
+   "id": "WTO-0051",
+   "case": "DS132 Mexico – Corn Syrup",
+   "module": "FINDING",
+   "target": "ADA Art. 12.1 (notice of initiation): The Panel rejected the US claim that Art. 12.1 requires the investing authority to address, in the notice of initiation, the definition of the relevant domestic industry.",
+   "pred_no_tag": "ASIA Art. 12.1.1(iv) (injury determination): The Panel found that the notice of initiation did not require that the investigating authority set out its resolution of questions of fact relating to the exclusion of some producers from consideration as the relevant domestic industry in determining whether there was sufficient evidence of injury to justify initiation.",
+   "rouge_no_tag": {
+    "r1": 0.5217391304347826,
+    "r2": 0.19999999999999998,
+    "rl": 0.3478260869565218
+   },
+   "pred_trunc512": "• Art. 12.1.1(iv) (initiative notice of initiation): The Appellate Body upheld the Panel's finding that the United States failed to show that the notice contained an explanation of the factors underlying, or the investigating authority’s conclusion regarding, the definition of the relevant domestic industry, and the bases on which that conclusion was reached.",
+   "rouge_trunc512": {
+    "r1": 0.5434782608695652,
+    "r2": 0.28888888888888886,
+    "rl": 0.4565217391304348
+   }
+  },
+  {
+   "id": "WTO-0051",
+   "case": "DS132 Mexico – Corn Syrup",
+   "module": "FINDING",
+   "target": "ADA Arts. 5.3 (initiation of investigation), 5.8 (termination of investigation) and 6.4 (evidence): The Panel rejected the United States' claims: (i) that Mexico did not have enough evidence of a threat of injury or of a causal link between the dumped imports and injury to justify initiation of the investigation under Art. 5; and (ii) that Mexico had acted improperly under Art. 5.8 when it did not reject the domestic industry's application. Neither Art. 5.3 nor Art. 6.4 requires an authority to resolve all questions of fact prior to initiation.",
+   "pred_no_tag": "ADA Art. 5.3 (initiative – evidence to justify initiation): The Appellate Body upheld the Panel's finding that SECOFI’s notice of initiation was consistent with Art. 12.1, as it contained information on domestic production capacity of Mexican producers of HFCS provided in the annexes to the Sugar Chamber's application. The Panel also found that MEXICO-13 was relevant to a particular question of fact at issue – the existence of domestic production of high-fructose corn syrup (HFCS) – the resolution of which permitted the exclusion of two Mexican producers from consideration as the relevant domestic industry.",
+   "rouge_no_tag": {
+    "r1": 0.37948717948717947,
+    "r2": 0.12435233160621761,
+    "rl": 0.21538461538461537
+   },
+   "pred_trunc512": "ADA Art. 12.1 (evidence – evidence to justify initiation): The Panel found that SECOFI's notice of initiation was inconsistent with Art. 1.1 because it did not provide sufficient evidence regarding the impact on the domestic industry of allegedly dumped HFCS imports and the causal link between the allegedly dumped imports and an alleged threat of injury to the Mexican sugar industry.",
+   "rouge_trunc512": {
+    "r1": 0.45,
+    "r2": 0.20253164556962025,
+    "rl": 0.26249999999999996
+   }
+  },
+  {
+   "id": "WTO-0051",
+   "case": "DS132 Mexico – Corn Syrup",
+   "module": "FINDING",
+   "target": "ADA Art. 3 (injury determination – threat of injury): The Panel found that Mexico violated Arts. 3.1, 3.4 and 3.7 by failing to consider all the factors governing injury under Art. 3, because an investigation of threat of material injury requires a consideration of not only the factors pertaining to threat of material injury, but also factors relating to the impact of imports on the domestic industry (Art. 3.4). The Panel found that Mexico failed to consider the domestic industry “as a whole” in its threat of material injury analysis, as required by Art. 3.4, when it considered only a portion of the industry's production, and thus violated Arts. 3.1, 3.2, 3.4 and 3.7. The Panel found that Mexico violated Art. 3.7(i) because it failed to consider a certain fact relevant to the context of its threat determination and the likelihood of substantially increased imports.",
+   "pred_no_tag": "ADA Art. 3.7(i) (threat determination): The Appellate Body upheld the Panel's finding that the Korean authorities' determination of injury, including threat of injury and injury, involved an examination of the impact of dumped imports on the domestic industry in accordance with Art. 1.1 and Art. 4.2, but found that the Panel had erred by failing to consider the potential effects of the alleged restraint agreement in its final determination.",
+   "rouge_no_tag": {
+    "r1": 0.4521739130434782,
+    "r2": 0.19298245614035087,
+    "rl": 0.30434782608695654
+   },
+   "pred_trunc512": "ADA Art. 3.4 (serious injury determination – threat of injury): The Appellate Body upheld the Panel’s finding that the Korean authorities had failed to consider the impact of dumped imports on the domestic industry in accordance with the requirements of Art. 4.2 of the AD Agreement.",
+   "rouge_trunc512": {
+    "r1": 0.3431372549019608,
+    "r2": 0.1881188118811881,
+    "rl": 0.2843137254901961
+   }
+  },
+  {
+   "id": "WTO-0051",
+   "case": "DS132 Mexico – Corn Syrup",
+   "module": "FINDING",
+   "target": "ADA Art. 7.4 (provisional measure): The Panel found Mexico's application of the provisional anti-dumping measure beyond six months to be inconsistent with Art. 7.4.",
+   "pred_no_tag": "ADA Art. 17.4 and DSU Art. 6.2 (prohibition on anti-dumping investigations): The Appellate Body reversed the Panel's finding that the Panel erred in concluding that the complaining Member did not need to identify the specific measure at issue as part of the matter referred to the DSB pursuant to Art. 7.4.",
+   "rouge_no_tag": {
+    "r1": 0.3571428571428571,
+    "r2": 0.14634146341463414,
+    "rl": 0.2857142857142857
+   },
+   "pred_trunc512": "ADA Art. 17.4 and DSU Art. 6.2 (provisional anti-dumping measures): The Appellate Body reversed the Panel's finding that the Panel had erred in concluding that the complaining Member did not need to identify the specific measure at issue as part of the matter referred to the DSB pursuant to Art. 7.4 of the AD Agreement.",
+   "rouge_trunc512": {
+    "r1": 0.3863636363636363,
+    "r2": 0.2093023255813954,
+    "rl": 0.3181818181818182
+   }
+  },
+  {
+   "id": "WTO-0051",
+   "case": "DS132 Mexico – Corn Syrup",
+   "module": "FINDING",
+   "target": "ADA Arts. 10 (retroactivity) and 12 (explanation of determination): The Panel concluded that Mexico's retroactive levying of final anti-dumping duties was inconsistent with Art. 10.2, because such retroactive application for the period of provisional measures requires an authority to make a specific finding that, in the absence of provisional measures, the effect of the dumped imports would have led to a determination of injury to the domestic industry. The Panel also found a violation of Art. 12, which sets out the requirements for a public notice of an affirmative final determination, because Mexico's determination contained no explanation of the facts and conclusions underlying Mexico's decision to retroactively apply anti-dumping duties. The Panel also found that Mexico's failure to release bonds collected under the provisional measure was inconsistent with Art. 10.4. context of the ADA); sufficiency of panel request (ADA Art. 17.5(i)); evidence not on record (ADA Art. 17.5(ii)); evidentiary issues (reference to NAFTA proceedings and to alleged statements made during consultations).",
+   "pred_no_tag": "ADA Art. 3.7(i) (threat determination): The Appellate Body upheld the Panel's finding that the Korean authorities' determination of injury, including threat of injury and injury, involved an examination of the impact of dumped imports on the domestic industry in accordance with Art. 1.1 and Art. 4.2, but found that the Panel had erred by failing to consider the potential effects of the alleged restraint agreement in its final determination.",
+   "rouge_no_tag": {
+    "r1": 0.3724696356275304,
+    "r2": 0.1306122448979592,
+    "rl": 0.2105263157894737
+   },
+   "pred_trunc512": "ADA Art. 3.4 (serious injury determination – threat of injury): The Appellate Body upheld the Panel’s finding that the Korean authorities had failed to consider the impact of dumped imports on the domestic industry in accordance with the requirements of Art. 4.2 of the AD Agreement.",
+   "rouge_trunc512": {
+    "r1": 0.28959276018099545,
+    "r2": 0.091324200913242,
+    "rl": 0.2081447963800905
+   }
+  },
+  {
+   "id": "WTO-0052",
+   "case": "Mexico – Corn Syrup (Article 21.5 – US)",
+   "module": "FINDING",
+   "target": "ADA Art. 3.7 (injury determination – likelihood of increased imports): The Appellate Body upheld the Panel's finding that the Mexican authority's redetermination on “likelihood of increased imports” was inconsistent with Art. 3.7(i), as it did not provide a reasoned explanation for its conclusion that there was a likelihood of substantially increased imports. The Appellate Body rejected Mexico's argument that the Panel incorrectly applied the standard of review under Arts. 17.5 and 17.6 by relying on the existence of an alleged agreement entered into by soft-drink bottlers promising restraint in their use of HFCS, even though the existence of this restraint agreement was never found as a matter of fact in the domestic investigation. The Appellate Body found that the “establishment” of facts by investigating authorities that panels are to assess under the standards set out in ADA Arts. 17.5 and 17.6(i) and DSU Art. 1 1 includes both “affirmative findings” of events as well as “assumptions” relating to such events made by those authorities in the course of their analyses. Since the Mexican authority made an assumption about the existence of the restraint agreement, it was logical for the Panel to examine Mexican authority's conclusions based on the same assumption. The Appellate Body also found that any assumption that the Panel made about the restraint agreement was not, in any event, the basis for its finding of inconsistency under Art. 3.7(i).",
+   "pred_no_tag": "ADA Arts. 3.1, 3.4, and 3.7 (dumping determination): The Panel found that SECOFI’s redetermination with respect to the likely impact of dumped imports of HFCS from the United States on the domestic industry underlies the determination of threat of material injury to the Mexican sugar industry was not consistent with Art. 1.1. The Panel also found that the Panel failed to provide a reasoned explanation of how that information supports the conclusion that there was a significant likelihood of increased imports.",
+   "rouge_no_tag": {
+    "r1": 0.36858006042296076,
+    "r2": 0.1762917933130699,
+    "rl": 0.21148036253776434
+   },
+   "pred_trunc512": "ADA Art. 3.7(i) (determined likelihood of increased imports): The Panel found that SECOFI failed to provide a reasoned explanation of how it had reached its conclusion that there was a “significant likelihood” of increased imported HFCS.",
+   "rouge_trunc512": {
+    "r1": 0.22614840989399296,
+    "r2": 0.15658362989323843,
+    "rl": 0.19081272084805653
+   }
+  },
+  {
+   "id": "WTO-0052",
+   "case": "Mexico – Corn Syrup (Article 21.5 – US)",
+   "module": "FINDING",
+   "target": "DSU Art. 6.2 (requirements of panel request): The Appellate Body rejected Mexico's request that the Appellate Body reverse the Panel's substantive findings because the Panel had failed to address and consider (i) the lack of consultations between Mexico and the United States before the measure was referred to the original panel and (ii) the US failure to indicate in their panel request whether consultations had been held. Since Mexico had failed to indicate to the Panel that it was raising an objection based on these issues, the Panel in this case did not have a duty to address the issues referred to by Mexico. Nor was the Panel required to consider, on it own motion, these issues, as the lack of prior consultations or the absence, in the panel request, of an indication “whether consultations were held” is not a defect that a panel must examine even if both parties to the dispute remain silent on it.",
+   "pred_no_tag": "ADA Art. 3.1, 3.4, and 3.7 (threat of material injury): The Appellate Body upheld the Panel's finding that SECOFI's redetermination with respect to the likely impact of dumped imports of HFCS from the United States on the domestic industry underlies the determination of threat of threat to the Mexican sugar industry.",
+   "rouge_no_tag": {
+    "r1": 0.2314814814814815,
+    "r2": 0.07476635514018692,
+    "rl": 0.20370370370370372
+   },
+   "pred_trunc512": "• The Panel found that the United States failed to provide an explanation of the reasons for its redetermination of the likelihood of substantially increased imports of HFCS. • The Panel concluded that Mexico had not provided such an explanation, as there was no discussion in the final determination of the share of imports and domestic production c onsumed by soft-drink bottlers, other beverage manufacturers, and other industrial users, and the degree of substitutability in their products.",
+   "rouge_trunc512": {
+    "r1": 0.288135593220339,
+    "r2": 0.08547008547008547,
+    "rl": 0.16101694915254236
+   }
+  },
+  {
+   "id": "WTO-0052",
+   "case": "Mexico – Corn Syrup (Article 21.5 – US)",
+   "module": "FINDING",
+   "target": "DSU Art. 12.7 (basic rationale for panel's findings): The Appellate Body held that the Panel satisfied its duty under Art. 12.7 to provide a “basic rationale” for its findings. The Appellate Body stated that Art. 12.7 obliges panels to set forth explanations and reasons sufficient to disclose the essential, or fundamental, justification for its findings and recommendations. Whether Art. 12.7 is satisfied must be determined on a case-by-case basis, and in some situations a panel's “basic rationale” might be found in other documents, such as the original panel report in the case of the Art. 21.5 proceedings, provided that such reasoning is quoted or incorporated by reference. United States review (ADA Art. 17.6(i)).",
+   "pred_no_tag": "ADA Art. 3.7(i) (dumping determination – likelihood of increased imports): The Appellate Body upheld the Panel’s finding that SECOFI had failed to determine that there was a significant likelihood of a significant increase in imports of HFCS from the United States, and that the redetermination of the likely impact of dumped imports on the domestic industry was inconsistent with Art. 1.1, 1.4, and 1.7.",
+   "rouge_no_tag": {
+    "r1": 0.32124352331606215,
+    "r2": 0.09424083769633508,
+    "rl": 0.19689119170984457
+   },
+   "pred_trunc512": "ADA Art. 3.7(i) (dumping determination – likelihood of increased imports): The Appellate Body upheld the Panel’s finding that SECOFI did not determine that there was a significant likelihood of a significant increase in imported HFCS, and that it had failed to provide a reasoned explanation of how that information supports the conclusion that there is a “significant likelihood” of increased importation.",
+   "rouge_trunc512": {
+    "r1": 0.2887700534759359,
+    "r2": 0.08648648648648648,
+    "rl": 0.1818181818181818
+   }
+  },
+  {
+   "id": "WTO-0053",
+   "case": "DS135 EC – Asbestos",
+   "module": "MEASURE",
+   "target": "• Measure at issue: France's ban on asbestos (Decree No. 96-1 133). • Product at issue: Imported asbestos (and products containing asbestos) vs certain domestic substitutes such as PVA, cellulose and glass (PCG) fibres (and products containing such substitutes).",
+   "pred_no_tag": "• Measure at issue: The French Government’s ban on asbestos (Décret no. 96-1133) on asbestos, issued pursuant to the Labour Code and the Consumer Code on 24 December 1996. • Product at issue : Asbestos fibres.",
+   "rouge_no_tag": {
+    "r1": 0.42666666666666664,
+    "r2": 0.21917808219178084,
+    "rl": 0.3733333333333333
+   },
+   "pred_trunc512": "• Measure at issue: French Government’s ban on asbestos (Degree No. 96-1133) • Product at issue : Asbestos fibres (fibrous mineral of hydrated silicates). • Product under consideration: Products containing asbestos fibres.",
+   "rouge_trunc512": {
+    "r1": 0.5217391304347826,
+    "r2": 0.2985074626865672,
+    "rl": 0.4927536231884058
+   }
+  },
+  {
+   "id": "WTO-0053",
+   "case": "DS135 EC – Asbestos",
+   "module": "FINDING",
+   "target": "TBT Annex 1.1 (technical regulation): The Appellate Body, having rejected the Panel's approach of separating the measure into the ban and the exceptions, reversed the Panel and concluded that the ban as an “integrated whole” was a “technical regulation” as defined in Annex 1.1 and thus covered by the TBT Agreement, as (i) the products subject to the ban were identifiable (i.e. any products containing asbestos); (ii) the measure was a whole laid down product characteristics; and (iii) compliance with the measure was mandatory. However, the Appellate Body did not complete the legal analysis of Canada's TBT claims as it did not have an “adequate basis” upon which to examine them.",
+   "pred_no_tag": "TBT Art. 6.2 (technical regulation): The Appellate Body upheld the Panel's finding that the part of the Decree containing the prohibition on the marketing of asbestos and asbestos-containing products was not a “technical regulation” and therefore, therefore, the TBT Agreement did not apply to this part of it. The Panel also found that the exceptions to the prohibition were not a technical regulation, and that the Panel did not have to consider the exceptions as supplements to the general ban.",
+   "rouge_no_tag": {
+    "r1": 0.492462311557789,
+    "r2": 0.17258883248730966,
+    "rl": 0.3417085427135678
+   },
+   "pred_trunc512": "TBT Annex 1 (technical regulation): The Appellate body upheld the Panel's finding that the TBT Agreement does not apply to the part of the Decree containing the exceptions to the prohibition on the marketing of asbestos and asbestos-containing products, because the Panel did not consider that these exceptions constituted a “technical regulation” within the meaning of Annex 1.",
+   "rouge_trunc512": {
+    "r1": 0.4545454545454545,
+    "r2": 0.21839080459770113,
+    "rl": 0.28409090909090906
+   }
+  },
+  {
+   "id": "WTO-0053",
+   "case": "DS135 EC – Asbestos",
+   "module": "FINDING",
+   "target": "GATT Art. III:4 (national treatment – domestic laws and regulations): As the Appellate Body found the Panel's likeness analysis between asbestos and PCG fibres and between cement-based products containing asbestos and those containing PCG fibres insufficient, it reversed the Panel's findings that the products at issue were like and that the measure was inconsistent with Art. III:4. (The Appellate Body emphasized a competitive relationship between products as an important factor in determining likeness in the context of Art. III:4 (c.f. separate concurring opinion by one Appellate Body Member.) Then, having completed the like product analysis, the Appellate Body concluded that Canada had failed to demonstrate the likeness between either set of products, and, thus, to prove that the measure was inconsistent with Art. III:4.",
+   "pred_no_tag": "GATT Art. III:4 (technical regulation): The Appellate Body upheld the Panel's finding that the part of the Decree containing the prohibition on the marketing of asbestos and asbestos-containing products was not a “technical regulation” because it did not specify the technical characteristics of the product(s) which allow it to be marketed in the Member that took the measure. The Appellees found that the TBT Agreement does not apply to the part containing the prohibitions because the Panel found that a measure constitutes a technical regulation if: (a) the measure affects one or more given products; (b) it specifies the technical qualities of the products; and (c) it is not a disguised restriction on international trade.",
+   "rouge_no_tag": {
+    "r1": 0.40800000000000003,
+    "r2": 0.14516129032258068,
+    "rl": 0.24800000000000003
+   },
+   "pred_trunc512": "GATT Art. III:4 (exceptions): The Appellate Body upheld the Panel's finding that the measure was inconsistent with Art. 3:4 because it prohibited the marketing of products containing asbestos and asbestos-containing fibres. The Panel also found that Canada had failed to show that the potential export interest by the United States could not be excluded even though at the time of the enactment of the Decree, the US did not export bananas from its territory to the EC.",
+   "rouge_trunc512": {
+    "r1": 0.4528301886792453,
+    "r2": 0.2380952380952381,
+    "rl": 0.3018867924528302
+   }
+  },
+  {
+   "id": "WTO-0053",
+   "case": "DS135 EC – Asbestos",
+   "module": "FINDING",
+   "target": "GATT Art. XX(b) (general exceptions – necessary to protect human life or health): Having agreed with the Panel that the measure “protects human life or health” and that “no reasonably available alternative measure” existed, the Appellate Body upheld the Panel's finding that the ban was justified as an exception under Art. XX(b). The Panel also found that the measure satisfied the conditions of the Art. XX chapeau, as the measure neither led to arbitrary or unjustifiable discrimination, nor constituted a disguised restriction on international trade.",
+   "pred_no_tag": "GATT Art. XX(b) (introduction): The Appellate Body upheld the Panel's finding that the part of the Decree containing the “exceptions” was not a “technical regulation” and therefore did not constitute discrimination within the meaning of the first condition of the introductory clause of GATT Arts. XX.",
+   "rouge_no_tag": {
+    "r1": 0.4296296296296296,
+    "r2": 0.22556390977443613,
+    "rl": 0.3259259259259259
+   },
+   "pred_trunc512": "GATT Art. XX.1(a) (discriminatory treatment): The Appellate Body upheld the Panel's finding that the TBT Agreement did not apply to the part of the Decree containing the exceptions to the prohibition on the marketing of asbestos and asbestos-containing products.",
+   "rouge_trunc512": {
+    "r1": 0.38461538461538464,
+    "r2": 0.18749999999999997,
+    "rl": 0.2923076923076924
+   }
+  },
+  {
+   "id": "WTO-0054",
+   "case": "DS136, 162 US – 1916 Act",
+   "module": "MEASURE",
+   "target": "• Measure at issue: United States' Anti-Dumping Act of 1916, which provided for, inter alia, a private right of action, the remedy of treble damages for private complaints and the possibility of criminal penalties in respect of anti-dumping practices.",
+   "pred_no_tag": "• US 1916 Act (Unfair Competition): The United States Congress enacted the 1916 Act under Title VIII of the Revenue Act of 1916, which provided that it was unlawful “commonly and systematically to import, sell or cause to be imported or sold such articles within the United States at a price substantially less than the actual market value or wholesale price of such articles, at the time of exportation” (15 U.S.C. § 72).",
+   "rouge_no_tag": {
+    "r1": 0.26548672566371684,
+    "r2": 0.0900900900900901,
+    "rl": 0.21238938053097345
+   },
+   "pred_trunc512": "• Measure at issue: US 1916 Act (Unfair competition measure): The United States Congress enacted the 1916 Act under Title VIII of the Revenue Act of 1916, which prohibited the importation of foreign-produced products at a price “substantially less” than the price at which the same product is sold in the country of the producer.",
+   "rouge_trunc512": {
+    "r1": 0.3368421052631579,
+    "r2": 0.12903225806451615,
+    "rl": 0.29473684210526313
+   }
+  },
+  {
+   "id": "WTO-0054",
+   "case": "DS136, 162 US – 1916 Act",
+   "module": "FINDING",
+   "target": "GATT Art. VI and ADA (applicability): The Appellate Body upheld the Panel's finding that GATT Art. VI and the ADA applied to the 1916 Act. Art. VI applies to action taken in response to situations involving dumping and the 1916 Act provided for specific action to be taken in situations that present the constituent elements of dumping within the meaning of that provision.",
+   "pred_no_tag": "GATT Art. VI:1 (dumping determination): The Appellate Body upheld the Panel’s finding that the 1916 Act did not fall within the scope of Art. V:1 because it did not “specifically target” dumping, but rather predatory pricing.",
+   "rouge_no_tag": {
+    "r1": 0.4271844660194175,
+    "r2": 0.25742574257425743,
+    "rl": 0.34951456310679613
+   },
+   "pred_trunc512": "GATT Art. VI:1 (anti-dumping measures): The Appellate Body upheld the Panel's finding that the US 1916 Act at issue in the dispute did not fall within the scope of Art. V:1 because it did not restrict the use of anti-dumped measures to the situations expressly foreseen in Art. VIII of the Revenue Act of 1916, which provides that dumping “is to be condemned if it causes or threatens” to cause certain effects listed under Art. VII:1.",
+   "rouge_trunc512": {
+    "r1": 0.5068493150684932,
+    "r2": 0.19444444444444445,
+    "rl": 0.31506849315068497
+   }
+  },
+  {
+   "id": "WTO-0054",
+   "case": "DS136, 162 US – 1916 Act",
+   "module": "FINDING",
+   "target": "GATT Art. VI and ADA (substantive violations): 2 The Appellate Body upheld the Panel's findings on the following claims: the 1916 Act was inconsistent with: (i) GATT Art. VI (anti-dumping duties) which, read in conjunction with the ADA, limits the permissible responses to dumping to definitive anti -dumping duties, provisional measures and price undertakings; (ii) GATT Art. VI:1 (anti-dumping duties – conditions) because it did not require a finding of “material injury”; (iii) ADA Art. 4 (and 5 as well in case of Japan): (definition of domestic industry) because the Act did not require that a complaint be made “on behalf of the domestic industry”; (iv) ADA Art. 5.2 (Japan): (initiation of investigation – application) because the Act failed to require the type of evidence (i.e. dumping, injury and causation and a de minimis threshold for the level of dumping) to be included in an anti-dumping application under Art. 5.2; (v) ADA Art. 5.5 (European Communities) (initiation of investigation – notification) because the Act failed to provide for notification to the governments concerned before a case was initiated; and finally, in conclusion, (vi) ADA Art. 1 (and 18.1 as well for Japan) (general principles) because the 1916 Act failed to meet the requirements of imposing anti-dumping measures in conformity with the provisions of GATT Art. VI and the ADA and to take specific action against dumping of exports only in accordance with the provisions of the GATT, as interpreted by the ADA.",
+   "pred_no_tag": "GATT Art. VI:1 and VI:2 (price discrimination – transnational price discrimination): The Appellate Body upheld the Panel's finding that the 1916 Act nullifies or impairs benefits accruing to the European Communities under the WTO Agreement.",
+   "rouge_no_tag": {
+    "r1": 0.18118466898954702,
+    "r2": 0.10526315789473684,
+    "rl": 0.14634146341463417
+   },
+   "pred_trunc512": "GATT Art. VI:1 and VI:2 (price discrimination): The Appellate Body upheld the Panel's finding that the 1916 Act nullifies or impairs benefits accruing to the European Communities under the WTO Agreement. The Panel also found that the United States violated Art. XVI:4 of the Agreement Establishing the WTO by failing to ensure the conformity of the Act with its obligations under Art. 1, 4 and 5.5 of the Anti-Dumping Agreement.",
+   "rouge_trunc512": {
+    "r1": 0.31901840490797545,
+    "r2": 0.154320987654321,
+    "rl": 0.22699386503067484
+   }
+  },
+  {
+   "id": "WTO-0054",
+   "case": "DS136, 162 US – 1916 Act",
+   "module": "FINDING",
+   "target": "GATT Art. VI:2 (anti-dumping duty): The Appellate Body upheld the Panel's finding that the 1916 Act, by providing for non- anti-dumping measures (i.e. the imposition of fines, imprisonment or treble damages as a response to dumping), violates the requirement of Art. VI:2 that actions taken against dumping be limited to anti-dumping duties.",
+   "pred_no_tag": "GATT Art. VI:2 (prohibition on anti-dumping duties): The Appellate Body upheld the Panel's finding that the 1916 Act violated Art. V:2, read in conjunction with Art. 9 of the Anti-Dumping Agreement, by providing for the imposition of fines or imprisonment or for the recovery of treble damages.",
+   "rouge_no_tag": {
+    "r1": 0.6666666666666666,
+    "r2": 0.45871559633027525,
+    "rl": 0.5405405405405405
+   },
+   "pred_trunc512": "GATT Art. VI:2 (prohibition on anti-dumping duties): The Appellate Body upheld the Panel's finding that the 1916 Act was inconsistent with the GATT 1994 because it provided for the imposition of fines or imprisonment or for the recovery of treble damages.",
+   "rouge_trunc512": {
+    "r1": 0.6019417475728156,
+    "r2": 0.45544554455445546,
+    "rl": 0.5631067961165048
+   }
+  },
+  {
+   "id": "WTO-0069",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "MEASURE",
+   "target": "• Measure at issue: EC Regulation related to the protection of geographical indications and designations of origin (GIs). • Product at issue: Agricultural products and foodstuffs affected by the EC Regulation.",
+   "pred_no_tag": "DSU Art. 6.2 (appellate determination): The Appellate Body upheld the Panel's preliminary ruling that the United States' and Australia's respective requests for establishment of a panel were inconsistent with the requirements of DSU Art. 2.2.",
+   "rouge_no_tag": {
+    "r1": 0.14705882352941177,
+    "r2": 0.0,
+    "rl": 0.11764705882352941
+   },
+   "pred_trunc512": "• Measure at issue: United States’ and Australia’s respective requests for establishment of a panel for the protection of geographical indications and d esignations of origin for agricultu ral products and foodstuffs, as amended, and its related implementing and enforcement measures.",
+   "rouge_trunc512": {
+    "r1": 0.42857142857142855,
+    "r2": 0.2941176470588235,
+    "rl": 0.4000000000000001
+   }
+  },
+  {
+   "id": "WTO-0069",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "Availability of protection : The Panel found that the equivalence and reciprocity conditions in respect of GI protection under the EC Regulation 3 violated the national treatment obligations under TRIPS Art. 3.1 and GATT Art. III:4 by according less favourable treatment to non-EC nationals and products, than to EC nationals and products. By providing, “formally identical”, but in fact different procedures based on the location of a GI, the European Communities in fact modified the “effective equality of opportunities” between different nationals and products to the detriment of non-EC nationals and products.",
+   "pred_no_tag": "GATT Art. III:4 (national treatment obligation): The Appellate Body upheld the Panel's finding that, with respect to the labelling requirement, the United States had not made a prima facie case in support of its claim under Art. 3:4.",
+   "rouge_no_tag": {
+    "r1": 0.30882352941176466,
+    "r2": 0.11940298507462686,
+    "rl": 0.14705882352941177
+   },
+   "pred_trunc512": "GATT Art. III:4 (national protection): The Appellate Body upheld the Panel's finding that, with respect to the labelling requirement, the United States had not made a prima facie case in support of its claim under Art. 3:4.",
+   "rouge_trunc512": {
+    "r1": 0.2962962962962963,
+    "r2": 0.10526315789473685,
+    "rl": 0.16296296296296295
+   }
+  },
+  {
+   "id": "WTO-0069",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "Application and objection procedures : The Panel found that the Regulation's procedures requiring non-EC nationals, or persons resident or established in non-EC countries, to file an application or objection in the European Communities through their own government (but not directly with EC member states) provided formally less favourable treatment to other nationals and products in violation of TRIPS Art. 3.1 and GATT Art. III:4, and that the GATT violation was not justified by Art. XX(d).",
+   "pred_no_tag": "GATT Art. III:4 (national treatment obligation): The Appellate Body upheld the Panel's finding that, with respect to the labelling requirement, the United States had not made a prima facie case in support of its claim under Art. 3:4.",
+   "rouge_no_tag": {
+    "r1": 0.36363636363636365,
+    "r2": 0.08403361344537816,
+    "rl": 0.19834710743801653
+   },
+   "pred_trunc512": "GATT Art. III:4 (national protection): The Appellate Body upheld the Panel's finding that, with respect to the labelling requirement, the United States had not made a prima facie case in support of its claim under Art. 3:4.",
+   "rouge_trunc512": {
+    "r1": 0.35,
+    "r2": 0.0847457627118644,
+    "rl": 0.2
+   }
+  },
+  {
+   "id": "WTO-0069",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "Inspection structures : In the US Report, the Panel found that the Regulation's requirement that third-country governments provide a declaration that structures to inspect compliance with GI registration were established on its territory violated TRIPS Art. 3.1 and GATT Art. III:4 by providing an “extra hurdle” to applicants for GIs in third countries and their products, and that the GATT violation was not justified by Art. XX(d). In the Australian report, the Panel found that these inspection structures did not constitute a “technical regulation” within the meaning of the TBT Agreement. Relationship between GIs and (prior) trademarks",
+   "pred_no_tag": "GATT Art. XX(d) (national treatment): The Appellate Body upheld the Panel's finding that the Regulation accords less favourable treatment to imported products, inconsistently with Art. III:4 of GATT 1994, and these requirements are not justified by Art.XX(d). The Panel found that, with respect to the labelling requirement, the United States had not made a prima facie case in support of its claim.",
+   "rouge_no_tag": {
+    "r1": 0.4404761904761905,
+    "r2": 0.1686746987951807,
+    "rl": 0.29761904761904767
+   },
+   "pred_trunc512": "GATT Art. XX(d) and Art. 12(2) (national labelling requirement): The Appellate Body upheld the Panel's finding that the European Communities had failed to establish that the United States had not made a prima facie case in support of its claim under Art. III:4 of GATT 1994.",
+   "rouge_trunc512": {
+    "r1": 0.3443708609271523,
+    "r2": 0.10738255033557047,
+    "rl": 0.15894039735099336
+   }
+  },
+  {
+   "id": "WTO-0069",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "TRIPS Arts. 16.1, 17, 24.3 and 24.5 : The Panel found that Art. 16.1 obliges Members to make available to trademark owners a right against certain uses, including uses as a GI. Art. 24.5 provided no defence, as it creates an exception to GI rights, not trademark rights. Art. 24.3 only grandfathers individual GIs, not systems of GI protection. Therefore, the Panel initially concluded that the EC Regulation was inconsistent with Art. 16.1 as it limited the availability of trademark rights where the trademark was used as a GI. However, the Panel ultimately found that the Regulation, on the basis of the evidence presented, was justified under Art. 17, which permits Members to provide exceptions to trademark rights. reports; request for information from WIPO; preliminary ruling; requirements of panel request (DSU Art. 6.2); terms of reference; evidence; specific suggestions for implementation (DSU 19); order of analysis (GATT and TRIPS). that in the European Communities and provide reciprocal protection to products from the European Communities.",
+   "pred_no_tag": "GATT Art. III:4 (national treatment obligation): The Appellate Body upheld the Panel's finding that, with respect to the labelling requirement, the United States had not made a prima facie case in support of its claim under Art. 3:4.",
+   "rouge_no_tag": {
+    "r1": 0.17924528301886794,
+    "r2": 0.01904761904761905,
+    "rl": 0.11320754716981132
+   },
+   "pred_trunc512": "TRIPS Art. 12(1) (protection of geographical indications): The Appellate Body upheld the Panel's finding that the United States had not made a prima facie case in support of its claim under Art. III:4 of GATT 1994.",
+   "rouge_trunc512": {
+    "r1": 0.17142857142857143,
+    "r2": 0.03846153846153846,
+    "rl": 0.14285714285714285
+   }
+  },
+  {
+   "id": "WTO-0070",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "MEASURE",
+   "target": "• Measure at issue: EC Regulation related to the protection of geographical indications and designations of origin (GIs). • Product at issue: Agricultural products and foodstuffs affected by the EC Regulation.",
+   "pred_no_tag": "• Measure at issue: The Panel's preliminary ruling that the United States and Australia’s respective requests for establishment of a panel were inconsistent with the requirements of Art. 6.2 of the DSU. • Product at issue : The measure at issue in this dispute is identified as Council Regulation (EEC) No. 2081/92 on the protection of geographical indications and designations of origin for agricu ltural products and foodstuffs.",
+   "rouge_no_tag": {
+    "r1": 0.40816326530612246,
+    "r2": 0.2916666666666667,
+    "rl": 0.32653061224489793
+   },
+   "pred_trunc512": "• Measure at issue: United States' and Australia's respective requests for establishment of a panel for the protection of geographical indications and designations of origin for agricu ltural products and foodstuffs, and related implementing and enforcement measures. • Product at issue : Agricultural products.",
+   "rouge_trunc512": {
+    "r1": 0.5633802816901408,
+    "r2": 0.463768115942029,
+    "rl": 0.4788732394366197
+   }
+  },
+  {
+   "id": "WTO-0070",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "Availability of protection : The Panel found that the equivalence and reciprocity conditions in respect of GI protection under the EC Regulation 3 violated the national treatment obligations under TRIPS Art. 3.1 and GATT Art. III:4 by according less favourable treatment to non-EC nationals and products, than to EC nationals and products. By providing, “formally identical”, but in fact different procedures based on the location of a GI, the European Communities in fact modified the “effective equality of opportunities” between different nationals and products to the detriment of non-EC nationals and products.",
+   "pred_no_tag": "TRIPS Art. 3.1 (technical regulation – technical regulation): The Appellate Body upheld the Panel's finding that the Regulation did not constitute a technical regulation within the meaning of Annex 1.1 of the TBT Agreement because it did not set out a “course of action, a procedure” within the ordinary meaning set out at Art. 1.",
+   "rouge_no_tag": {
+    "r1": 0.25,
+    "r2": 0.06666666666666667,
+    "rl": 0.14473684210526316
+   },
+   "pred_trunc512": "TRIPS Art. 3.1 (equity of opportunities): The Appellate Body upheld the Panel’s finding that the European Council Regulation (EEC) No. 2081/92 on the protection of geographical indications and designations of origin (GIS) did not constitute less favourable treatment for the purposes of GATT Art. III:4 because it did not set out “a continuous series of actions, events or changes” or a “course of action, a procedure” within the ordinary meaning set out at Art. 1.",
+   "rouge_trunc512": {
+    "r1": 0.367816091954023,
+    "r2": 0.1511627906976744,
+    "rl": 0.1839080459770115
+   }
+  },
+  {
+   "id": "WTO-0070",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "Application and objection procedures : The Panel found that the Regulation's procedures requiring non-EC nationals, or persons resident or established in non-EC countries, to file an application or objection in the European Communities through their own government (but not directly with EC member states) provided formally less favourable treatment to other nationals and products in violation of TRIPS Art. 3.1 and GATT Art. III:4, and that the GATT violation was not justified by Art. XX(d).",
+   "pred_no_tag": "TRIPS Art. 3.1 (equivalence and reciprocity): The Appellate Body upheld the Panel’s finding that the Regulation did not impose a requirement of domicile or establishment requirements that were inconsistent with Art. 2(2) of the Paris Convention (1967) as incorporated by Art 2.1 of the TRIPS Agreement.",
+   "rouge_no_tag": {
+    "r1": 0.35384615384615387,
+    "r2": 0.125,
+    "rl": 0.2153846153846154
+   },
+   "pred_trunc512": "TRIPS Art. 3.1 (prohibition on discriminatory treatment): The Panel found that the Regulation accords the nationals of other Members less favourable treatment than the European Communities’ own nationals inconsistently with Art. 2(1) of the Paris Convention (1967) as incorporated by Art 2.1 of the TRIPS Agreement. The Panel also found that Australia had not made a prima facie case in support of its claims with respect to the equivalence and reciprocity conditions, as allegedly applicable to the objection procedures.",
+   "rouge_trunc512": {
+    "r1": 0.4444444444444445,
+    "r2": 0.175,
+    "rl": 0.20987654320987653
+   }
+  },
+  {
+   "id": "WTO-0070",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "Inspection structures : In the US Report, the Panel found that the Regulation's requirement that third-country governments provide a declaration that structures to inspect compliance with GI registration were established on its territory violated TRIPS Art. 3.1 and GATT Art. III:4 by providing an “extra hurdle” to applicants for GIs in third countries and their products, and that the GATT violation was not justified by Art. XX(d). In the Australian report, the Panel found that these inspection structures did not constitute a “technical regulation” within the meaning of the TBT Agreement. Relationship between GIs and (prior) trademarks",
+   "pred_no_tag": "TBT Art. 2.1 (technical regulation): The Appellate Body upheld the Panel’s finding that the measure at issue was inconsistent with Art. 1.1 of the TBT Agreement because it was not a “technical regulation” within the definition of that term in Annex 1 of the Agreement. The Panel also found that the requirement in Art. 12(2) of the Regulation was a technical regulation within the meaning of Annex 1, as it did not set out “a continuous series of actions, events or changes” or “course of action, a procedure”, within the ordinary meaning set out at paragraph 7.510 above.",
+   "rouge_no_tag": {
+    "r1": 0.36274509803921573,
+    "r2": 0.16831683168316833,
+    "rl": 0.2450980392156863
+   },
+   "pred_trunc512": "TBT Art. 2.1 (technical regulation): The Appellate Body upheld the Panel’s finding that the measure at issue was inconsistent with Art. 1.1 of the TBT Agreement because it was not a “technical regulation” within the meaning of Art. 12(2) of the Regulation “as such”.",
+   "rouge_trunc512": {
+    "r1": 0.33557046979865773,
+    "r2": 0.17687074829931973,
+    "rl": 0.25503355704697983
+   }
+  },
+  {
+   "id": "WTO-0070",
+   "case": "DS174, 290 EC – Trademarks and Geographical Indications",
+   "module": "FINDING",
+   "target": "TRIPS Arts. 16.1, 17, 24.3 and 24.5 : The Panel found that Art. 16.1 obliges Members to make available to trademark owners a right against certain uses, including uses as a GI. Art. 24.5 provided no defence, as it creates an exception to GI rights, not trademark rights. Art. 24.3 only grandfathers individual GIs, not systems of GI protection. Therefore, the Panel initially concluded that the EC Regulation was inconsistent with Art. 16.1 as it limited the availability of trademark rights where the trademark was used as a GI. However, the Panel ultimately found that the Regulation, on the basis of the evidence presented, was justified under Art. 17, which permits Members to provide exceptions to trademark rights. reports; request for information from WIPO; preliminary ruling; requirements of panel request (DSU Art. 6.2); terms of reference; evidence; specific suggestions for implementation (DSU 19); order of analysis (GATT and TRIPS). that in the European Communities and provide reciprocal protection to products from the European Communities.",
+   "pred_no_tag": "TRIPS Art. 24.5 (protection of geographical indications and designations of origin): The Appellate Body upheld the Panel’s finding that the European Communities had not complied with Art. 1.1, 2.1 and 65.1 of the TRIPS Agreement by failing to provide for the conferral of new rights on trademark owners or GI holders, but providing that the specifically mentioned rights shall not be affected by the measures that are the subject of the provision.",
+   "rouge_no_tag": {
+    "r1": 0.3790322580645162,
+    "r2": 0.09756097560975609,
+    "rl": 0.1854838709677419
+   },
+   "pred_trunc512": "TRIPS Art. 24.5 (protection of geographical indications and designations of origin): The Appellate Body upheld the Panel's finding that the European Communities had not complied with Art. XVI:4 of the WTO Agreement by failing to provide for the conferral of a “right to use a trademark” under TRIPS Art. 14(2) of the Regulation, which was adopted prior to the end of the TRIPS negotiations, expressly provides that “a trademark ... may continue to be used”.",
+   "rouge_trunc512": {
+    "r1": 0.40160642570281124,
+    "r2": 0.097165991902834,
+    "rl": 0.20080321285140562
+   }
+  },
+  {
+   "id": "WTO-0071",
+   "case": "DS176 US – Section 211 Appropriations Act",
+   "module": "MEASURE",
+   "target": "• Measure at issue: Section 21 1 of the US Omnibus Appropriations Act of 1998, prohibiting those having an interest in trademarks/trade names related to certain businesses or assets confiscated by the Cuban government from registering/ renewing such trademarks/names without the original owner's consent. • Intellectual property at issue : Trademarks or trade names related to such confiscated goods.",
+   "pred_no_tag": "• Measure at issue: Section 211 of the OAA, which provides that no transaction or payment shall be authorized or approved pursuant to section 515.527 of title 31, Code of Federal Regulations, as in effect on September 9, 1998, with respect to a mark, trade name, or commercial name that is the same as or substantially similar to one that was used in connection with a business or assets that were confiscated by the Cuban Government on or after 1 January 1959.",
+   "rouge_no_tag": {
+    "r1": 0.35460992907801414,
+    "r2": 0.15827338129496402,
+    "rl": 0.2836879432624113
+   },
+   "pred_trunc512": "• Measure at issue: Section 211 of the OAA, signed into law on 21 October 1998. • Product at issue : Trademarks, trade names, and commercial names that were used in connection with businesses or assets that were confiscated by the Cuban Government on or after 1 January 1959.",
+   "rouge_trunc512": {
+    "r1": 0.47619047619047616,
+    "r2": 0.27184466019417475,
+    "rl": 0.3619047619047619
+   }
+  },
+  {
+   "id": "WTO-0071",
+   "case": "DS176 US – Section 211 Appropriations Act",
+   "module": "FINDING",
+   "target": "TRIPS Art. 15 (trademarks – protectable subject matter) and Art. 2.1 (Paris Convention Art. 6quinquies A(1): As Art. 15.1 embodies a definition of a trademark and sets forth only the eligibility criteria for registration as trademarks (but not an obligation to register “all” eligible trademarks), the Appellate Body found that Section 21 1(a)(1) was not inconsistent with Art. 15.1, as the regulation concerned “ownership” of a trademark. The Appellate Body also agreed with the Panel that Section 21 1(a)(1) was not inconsistent with Paris Convention Art. 6quinquies A(1), which addressees only the “form” of a trademark, not ownership. Sections 211(a)(2) and (b)",
+   "pred_no_tag": "TRIPS Art. 15.1 (protection of trademarks – other grounds): The Appellate Body upheld the Panel's finding that Section 211(a)(1) of the OAA was inconsistent with Art. 16.1 because the term “other grounds” as used in the TRIPS Agreement may include a measure that denies trademark registration on the basis that the applicant is not the owner under national, in this case, US law.",
+   "rouge_no_tag": {
+    "r1": 0.36871508379888274,
+    "r2": 0.13559322033898308,
+    "rl": 0.29050279329608936
+   },
+   "pred_trunc512": "TRIPS Art. 15.1 (protection – other grounds): The Appellate Body upheld the Panel's finding that Section 211(a)(1) of the OAA was inconsistent with Art. 1.1 because the term “other grounds” as used in the TRIPS Agreement may include a measure that denies trademark registration on the basis that the applicant is not the owner under national, in this case, US law.",
+   "rouge_trunc512": {
+    "r1": 0.3615819209039548,
+    "r2": 0.13714285714285715,
+    "rl": 0.27118644067796605
+   }
+  },
+  {
+   "id": "WTO-0071",
+   "case": "DS176 US – Section 211 Appropriations Act",
+   "module": "FINDING",
+   "target": "TRIPS Arts. 16.1 (trademarks – exclusive rights of the owners and limited exceptions) and 42 (civil and administrative procedures and remedies): As there are no rules determining the “owner” of a trademark (i.e. discretion left to individual countries), the Appellate Body found that Section 21 1(a)(2) and (b) were not inconsistent with Art. 16.1. The Appellate Body, reversing the Panel, found that Section 21 1(a)(2) on its face was not inconsistent with Art. 42, as it gave right holders access to civil judicial procedures, as required under Art. 42, which is a provision on procedural obligations, while Section 21 1 affects substantive rights.",
+   "pred_no_tag": "TRIPS Art. 15.1 (other grounds – other grounds): The Appellate Body upheld the Panel’s finding that Section 211(a)(1) was inconsistent with Art. 16.1 of the TRIPS Agreement because the term “other grounds” as used in Art. 2.1.1 and Art. 6 quinquies A(1) of the Paris Convention (1967) is incorporated into TRIPS Art. 1.1 by means of a reference in its Art. 3.1 reference.",
+   "rouge_no_tag": {
+    "r1": 0.3756906077348066,
+    "r2": 0.12290502793296089,
+    "rl": 0.23204419889502764
+   },
+   "pred_trunc512": "TRIPS Art. 15.1 (protection of trademarks and trade names): The Panel found that Section 211(a)(1) was inconsistent with Art. 6 quinquies A(1) of the Paris Convention (1967) as incorporated into the TRIPS Agreement by means of a reference in its Art. 2.1.",
+   "rouge_trunc512": {
+    "r1": 0.358974358974359,
+    "r2": 0.11688311688311687,
+    "rl": 0.25641025641025644
+   }
+  },
+  {
+   "id": "WTO-0071",
+   "case": "DS176 US – Section 211 Appropriations Act",
+   "module": "FINDING",
+   "target": "Paris Convention Art. 2(1) (TRIPS Art. 3.1 (national treatment)): As to the effect on “successors-in-interest”, the Appellate Body found that Section 21 1(a)(2) violated the national treatment obligation, because it imposed an extra procedural hurdle on Cuban nationals. As for the effect on original owners, the Appellate Body reversed the Panel and found that Section 21 1(a) (2) and (b) violate the national treatment obligations as they applied to original owners who were Cuban nationals, but not to “original owners” who were US nationals.",
+   "pred_no_tag": "TRIPS Art. 2.1 (protection of intellectual property – trade names): The Appellate Body upheld the Panel's finding that Section 211(a)(1) of the OAA was not inconsistent with Art. 15.1 of the TRIPS Agreement because the term “other grounds” as used in the Panel’s interpretation of the term may include a measure that denies trademark registration on the basis that the applicant is not the owner under national, in this case, US law.",
+   "rouge_no_tag": {
+    "r1": 0.35714285714285715,
+    "r2": 0.08433734939759036,
+    "rl": 0.23809523809523808
+   },
+   "pred_trunc512": "TRIPS Art. 2.1 (protection of intellectual property – trade names): The Appellate Body upheld the Panel's finding that Section 211(a)(2) of the OAA was inconsistent with TRIPS Art. 15.1 because the term “other grounds” as used in the TRIPS Agreement may include a measure that denies trademark registration on the basis that the applicant is not the owner under national, in this case, US law.",
+   "rouge_trunc512": {
+    "r1": 0.375,
+    "r2": 0.10126582278481014,
+    "rl": 0.2625
+   }
+  },
+  {
+   "id": "WTO-0071",
+   "case": "DS176 US – Section 211 Appropriations Act",
+   "module": "FINDING",
+   "target": "TRIPS Art. 4 (most-favoured-nation treatment): Reversing the Panel, the Appellate Body found that Section 21 1(a)(2) and (b) violated the most-favoured-nation obligation, because only an “original owner” who was a Cuban national was subject to the measure at issue, whereas a non-Cuban “original owner” was not. Trade names",
+   "pred_no_tag": "TRIPS Art. 15.2 (other grounds): The Appellate Body upheld the Panel’s finding that Section 211(a)(1) was inconsistent with Art. 16.1 of the TRIPS Agreement because the term “other grounds” as used in Art. 1.2 is not limited to “national laws”, but includes measures that deny trademark registration on the basis that the applicant is not the owner under national, in this case, US law and Section 211 is a measure that deals with the ownership of trademarks used in connection with confiscated assets.",
+   "rouge_no_tag": {
+    "r1": 0.33333333333333337,
+    "r2": 0.0704225352112676,
+    "rl": 0.18055555555555555
+   },
+   "pred_trunc512": "• The Panel found that Section 211(a)(1) of the OAA was inconsistent with Art. 15.1 of the TRIPS Agreement with the European Communities (Art. 6(1)): The Panel held that the requirement that the applicant must be the original owner of a trademark or have its consent or be a successor-in-interest as a condition for filing and registration falls within the purview of “other grounds” as set out in Art. 1.2.",
+   "rouge_trunc512": {
+    "r1": 0.2900763358778626,
+    "r2": 0.06201550387596899,
+    "rl": 0.16793893129770993
+   }
+  },
+  {
+   "id": "WTO-0071",
+   "case": "DS176 US – Section 211 Appropriations Act",
+   "module": "FINDING",
+   "target": "Scope of the TRIPS Agreement : Reversing the Panel, the Appellate Body concluded that trade names are covered under the TRIPS Agreement, because, inter alia , Paris Convention, Art. 8 covering trade names is explicitly incorporated into TRIPS Art. 2.1 (MFN treatment).",
+   "pred_no_tag": "TRIPS Art. 1.2 (intellectual property – protection of trademarks): The Appellate Body upheld the Panel's finding that Section 211(a)(1) was not inconsistent with Art. 2.1 of the TRIPS Agreement in conjunction with Art 6quinquies A(1) of the Paris Convention (1967) because it was a measure dealing, in the particular circumstances in which it applies, with the ownership of a defined category of trademarks.",
+   "rouge_no_tag": {
+    "r1": 0.34862385321100914,
+    "r2": 0.18691588785046728,
+    "rl": 0.18348623853211007
+   },
+   "pred_trunc512": "TRIPS Art. 1.2 (intellectual property – trade names): The Appellate Body upheld the Panel's finding that Section 211(a)(2) and (b) of the OAA was inconsistent with Art. 2.1 of the TRIPS Agreement.",
+   "rouge_trunc512": {
+    "r1": 0.4675324675324676,
+    "r2": 0.26666666666666666,
+    "rl": 0.2337662337662338
+   }
+  },
+  {
+   "id": "WTO-0071",
+   "case": "DS176 US – Section 211 Appropriations Act",
+   "module": "FINDING",
+   "target": "TRIPS Arts. 3.1, 4 and 42 and Paris Convention : The Appellate Body completed the Panel's analysis on trade names and reached the same conclusions as in the context of trademarks above, because Sections 21 1(a)(2) and (b) operated in the same manner for both trademarks and trade names. characterization of the measure (ownership); information from WIPO.",
+   "pred_no_tag": "TRIPS Art. 1.2 (intellectual property – trade names): The Appellate Body upheld the Panel’s finding that Section 211(a)(1) of the OAA was inconsistent with Art. 15.1 of the TRIPS Agreement because it covered a measure that denied trademark registration on the basis that the applicant was not the owner under national, in this case, US law.",
+   "rouge_no_tag": {
+    "r1": 0.43333333333333335,
+    "r2": 0.11864406779661017,
+    "rl": 0.25
+   },
+   "pred_trunc512": "TRIPS Art. 1.2 (intellectual property – trade names): The Panel found that Section 211(a)(1) of the OAA was not inconsistent with Art. 15.1 of the TRIPS Agreement because the term “other” in Section 211 was not defined as “trade name”.",
+   "rouge_trunc512": {
+    "r1": 0.4077669902912621,
+    "r2": 0.09900990099009901,
+    "rl": 0.23300970873786406
+   }
+  },
+  {
+   "id": "WTO-0075",
+   "case": "DS189 Argentina – Ceramic Tiles",
+   "module": "MEASURE",
+   "target": "• Measure at issue: Argentina's definitive anti-dumping duties on certain imports. • Product at issue: Imports of ceramic floors tiles from Italy.",
+   "pred_no_tag": "• Measure at issue: The imposition of definitive anti-dumping measures by the Argentine Ministry of the Economy on imports of ceramic floor tiles from Italy. • Product at issue : Ceramic floor tiles imported from Italy for a period of three years from January 1998 to November 1999.",
+   "rouge_no_tag": {
+    "r1": 0.5294117647058824,
+    "r2": 0.36363636363636365,
+    "rl": 0.4705882352941176
+   },
+   "pred_trunc512": "• Measure at issue: Argentina’s definitive anti-dumping measures imposed on imports of ceramic floor tiles from Italy. • Product at issue : Ceramic floor tiles imported from Italy and exported to Argentina at dumped prices. • Dumping margin: Determined by the Argentine Ministry of the Economy on the basis of the information available on the record.",
+   "rouge_trunc512": {
+    "r1": 0.5263157894736842,
+    "r2": 0.4054054054054054,
+    "rl": 0.4736842105263157
+   }
+  },
+  {
+   "id": "WTO-0075",
+   "case": "DS189 Argentina – Ceramic Tiles",
+   "module": "FINDING",
+   "target": "ADA Art. 6.8 and Annex II (evidence – facts available): The Panel found that Art. 6.8, in conjunction with Annex II(6), requires an investigating authority to inform the party supplying information on the reasons why evidence or information is not accepted, to provide an opportunity to provide further explanation within a reasonable period, and to give, in any published determinations, the reasons for the rejection of evidence of information. The Panel then concluded that the Argentine investigating authority (DCD) acted inconsistently with these requirements under Art. 6.8 by failing to explain its evaluation of the information that led it to disregard in large part the information provided by exporters, resorting instead to the use of facts available. The Panel also rejected Argentina's various justifications for relying on facts available.",
+   "pred_no_tag": "ADA Art. 6.8 (prohibition on anti-dumping investigations): The Appellate Body upheld the Panel's finding that the DCD acted inconsistently with Art. 8.8 read in conjunction with paragraph 6 of Annex II by failing to inform the parties supplying information of the reasons why evidence or information is not accepted, to provide an opportunity to provide further explanations within a reasonable period, and to give, in any published determinations, the reasons for the rejection of evidence and information.",
+   "rouge_no_tag": {
+    "r1": 0.6728971962616822,
+    "r2": 0.5,
+    "rl": 0.5233644859813084
+   },
+   "pred_trunc512": "ADA Art. 6.8 (prohibition on anti-dumping investigations): The Appellate Body upheld the Panel’s finding that the DCD acted inconsistently with Art. 8.8 by failing to inform the exporters of the reasons why evidence or information was rejected, and failing to provide them with an opportunity to provide further explanations within a reasonable period. The Panel also found that Argentina failed to provide an opportunity for exporters to explain the reasons for the rejection of evidence and information in any published determinations.",
+   "rouge_trunc512": {
+    "r1": 0.6605504587155963,
+    "r2": 0.39814814814814814,
+    "rl": 0.3761467889908257
+   }
+  },
+  {
+   "id": "WTO-0075",
+   "case": "DS189 Argentina – Ceramic Tiles",
+   "module": "FINDING",
+   "target": "ADA Art. 6.10 (evidence – individual dumping margins): The Panel found that the DCD acted inconsistently with Art. 6.10 by imposing the same duty rate on all imports and thus by failing to calculate individual margins for each of the four exporters in the sample and failing to provide, in its final determination, explanations on why it could not calculate individual dumping margins.",
+   "pred_no_tag": "ADA Art. 6.8 and Annex II (dumping determination – facts available): The Panel found that the DCD acted inconsistently with Art. 8.8 because it disregarded completely the exporters’ information concerning export price and disregarded in large part the exporter’s normal value information by mixing the primary source exporter information with information from secondary sources such as the petitioner, importers and official statistics.",
+   "rouge_no_tag": {
+    "r1": 0.390625,
+    "r2": 0.19047619047619047,
+    "rl": 0.328125
+   },
+   "pred_trunc512": "ADA Art. 6.8 and Annex II (prohibition on anti-dumping measures): The Appellate Body upheld the Panel’s finding that the Argentine authorities had failed to provide an adequate explanation of the reasons why evidence or information was not accepted under Art. 12.2 of the AD Agreement.",
+   "rouge_trunc512": {
+    "r1": 0.38938053097345127,
+    "r2": 0.12612612612612614,
+    "rl": 0.24778761061946902
+   }
+  },
+  {
+   "id": "WTO-0075",
+   "case": "DS189 Argentina – Ceramic Tiles",
+   "module": "FINDING",
+   "target": "ADA Art. 2.4 (dumping determination – adjustments for differences affecting price comparability): The Panel first noted that Art. 2.4 requires the investigating authority to make due allowance for differences [ inter alia , in physical characteristics] which affect price comparability and to indicate to the parties what information is necessary to ensure a fair comparison between normal value and export prices. The Panel then found that the DCD acted inconsistently with Art. 2.4 by collecting data for only one quality type and one polish type of tiles and thus by failing to make additional adjustments for other physical differences affecting price comparability.",
+   "pred_no_tag": "ADA Art. 2.4 (dumping determination – need to make adjustments): The Panel found that the DCD acted inconsistently with ADA Art. 6.4 by failing to adjust for physical differences affecting price comparability. The Panel also found that it failed to inform the interested parties of the essential facts under consideration which form the basis for the decision whether to apply definitive measures.",
+   "rouge_no_tag": {
+    "r1": 0.509090909090909,
+    "r2": 0.2822085889570552,
+    "rl": 0.3515151515151515
+   },
+   "pred_trunc512": "DSU Art. 2.4 (due allowance): The Appellate Body upheld the Panel’s finding that the DCD failed to make due allowance for three physical differences affecting price comparability. However, the Panel found that, in light of the facts on the record, there were other factors significantly affecting price comparisons.",
+   "rouge_trunc512": {
+    "r1": 0.40789473684210525,
+    "r2": 0.22666666666666668,
+    "rl": 0.3157894736842105
+   }
+  },
+  {
+   "id": "WTO-0075",
+   "case": "DS189 Argentina – Ceramic Tiles",
+   "module": "FINDING",
+   "target": "ADA Art. 6.9 (evidence – essential facts): The Panel found that the DCD violated Art. 6.9 by failing to inform the exporters of the “essential facts under consideration which formed the basis for the decision whether to apply definitive measures”. In light of the “state of the record” in this case (which contained a great deal of information collected from the exporters, the petitioner, importers and official registers), the exporters could not have been aware, simply by reviewing the complete record, that evidence submitted by petitioners, rather than that submitted by the exporters, would form the primary basis of the DCD's determination. In this regard, the Panel interpreted Art. 6.9 to mean that essential facts must be disclosed so that parties can defend their interests, for example by commenting on the completeness of the essential facts under consideration.",
+   "pred_no_tag": "ADA Art. 6.9 (dumping determination – essential facts under consideration): The Appellate Body upheld the Panel’s finding that the DCD had failed to inform the interested parties of the “essential facts” under which the determination of the existence and extent of dumping was to be made. The Panel found that the exporters were not informed of the fact that evidence submitted by petitioners and derived from secondary sources, rather than facts submitted by exporters, would form the primary basis for the determination.",
+   "rouge_no_tag": {
+    "r1": 0.5803571428571428,
+    "r2": 0.3153153153153153,
+    "rl": 0.41964285714285715
+   },
+   "pred_trunc512": "DSU Art. 6.9 (essential facts under consideration): The Appellate Body upheld the Panel’s finding that the DCD failed to inform the exporters of the “essential fact under consideration” by referring them to the complete file of the investigation and failing to inform them of the fact that evidence submitted by petitioners and derived from secondary sources, rather than facts submitted by exporters, would form the primary basis for the determination of the existence and extent of dumping.",
+   "rouge_trunc512": {
+    "r1": 0.5454545454545455,
+    "r2": 0.3211009174311927,
+    "rl": 0.4181818181818182
+   }
+  },
+  {
+   "id": "WTO-0081",
+   "case": "DS207 Chile – Price Band System",
+   "module": "MEASURE",
+   "target": "• Measure at issue: Chile's Price Band System, governed by Rules on the Importation of Goods, through which the tariff rate for products at issue could be adjusted to international price developments if the price fell below a lower price band or rose beyond an upper price band. • Product at issue: Wheat, wheat flour, sugar and edible vegetable oils from Argentina.",
+   "pred_no_tag": "• Measure at issue: Chile's Price Band System (PBS) and provisional and definitive safeguards measures on imports of wheat, wheat flour and edible vegetable oils, as well as the extension of those measures. • Product at issue : Domestic wheat, oil-seeds, edible vegetable oil and sugar.",
+   "rouge_no_tag": {
+    "r1": 0.43396226415094336,
+    "r2": 0.2884615384615385,
+    "rl": 0.35849056603773594
+   },
+   "pred_trunc512": "• Measure at issue: Chile’s Price Band System (PBS) and provisional and definitive safeguards measures on imports of wheat, wheat flour and edible vegetable oils, as well as the extension of those measures. • Product at issue : Domestic wheat and wheat flour imports.",
+   "rouge_trunc512": {
+    "r1": 0.42718446601941745,
+    "r2": 0.297029702970297,
+    "rl": 0.3495145631067962
+   }
+  },
+  {
+   "id": "WTO-0081",
+   "case": "DS207 Chile – Price Band System",
+   "module": "FINDING",
+   "target": "DSU Art. 11 (standard of review): The Appellate Body reversed the Panels findings under GATT Art. II:1(b), second sentence, on the grounds that it was a claim that had not been raised by Argentina in its panel request or any subsequent submissions, and the Panel, by assessing a provision that was not part of the matter before it, acted ultra petita and in violation of DSU Art. 1 1. The Appellate Body also stated that consideration by a panel of claims not raised by the complainant deprived Chile of its due process rights under the DSU.",
+   "pred_no_tag": "• The Appellate Body upheld the Panel's finding that the Chilean PBS was inconsistent with the WTO-consistency of Chile's price band system because Chile had not yet issued the regulations necessary to implement the new measure. • The Panel found that Chile had failed to establish that the PBS was consistent with the GATT/WTO Agreement because it had changed the legal form of the original definitive measure, which remains in force in substance and which is the subject of the complaint.",
+   "rouge_no_tag": {
+    "r1": 0.32044198895027626,
+    "r2": 0.0670391061452514,
+    "rl": 0.23204419889502761
+   },
+   "pred_trunc512": "• The Panel found that Chile's Price Band System (PBS) and provisional and definitive safeguards measures on imports of wheat, wheat flour and edible vegetable oils, as well as the extension of those measures, were inconsistent with the WTO-consistency of Chile's PBS.",
+   "rouge_trunc512": {
+    "r1": 0.16901408450704225,
+    "r2": 0.014285714285714287,
+    "rl": 0.1408450704225352
+   }
+  },
+  {
+   "id": "WTO-0081",
+   "case": "DS207 Chile – Price Band System",
+   "module": "FINDING",
+   "target": "AA Art. 4.2, footnote 1 (market access): The Appellate Body reversed the Panel's findings that the term “ordinary customs duty” was to be understood as referring to “a customs duty which is not applied to factors of an exogenous nature” and Chile's price brand system was not an “ordinary customs duty”, as it was assessed on the basis of exogenous price factors. The Appellate Body however upheld the Panel's finding that Chile's price band system was designed and operated as a border measure sufficiently similar to “variable import levies” and “minimum import prices” within the meaning of footnote 1 and therefore prohibited by Art. 4.2. Thus, the Appellate Body concluded that Chile's price band system was inconsistent with Art. 4.2.",
+   "pred_no_tag": "ADA Art. 4.2 and GATT Art. II:1(b) (non-violation): The Appellate Body upheld the Panel’s finding that the Panel erred in deciding to address Argentina”s claims under Art. 1.2 of the Agreement on Agriculture before addressing Argentina's claims under Arts. 2:1 and 2:2.",
+   "rouge_no_tag": {
+    "r1": 0.3111111111111111,
+    "r2": 0.1348314606741573,
+    "rl": 0.24444444444444444
+   },
+   "pred_trunc512": "ADA Art. 31: The Appellate Body upheld the Panel's finding that Chile's arguments regarding the order of analysis chosen by the Panel amount to a separate “allegation of error” that Chile should have—or could have—included in its Notice of Appeal.",
+   "rouge_trunc512": {
+    "r1": 0.26744186046511625,
+    "r2": 0.1411764705882353,
+    "rl": 0.2209302325581395
+   }
+  },
+  {
+   "id": "WTO-0082",
+   "case": "Chile – Price Band System (Article 21.5 – Argentina)",
+   "module": "MEASURE",
+   "target": "• The amended price band system applied by Chile, under which the total amount of duties imposed on imports of wheat, wheat flour and sugar would vary, through the imposition of additional specific duties or through the concession of rebates on the amounts payable. When the reference price determined by the Chilean authorities fell below the lower threshold of a price band, a specific duty was added to the the ad valorem most-favoured-nation tariff. Conversely, when the reference price was higher than the upper threshold of the price band, imports would benefit from a duty rebate.",
+   "pred_no_tag": "• Measure at issue: Chile's provisional and de finitive safeguard measures on imports of wheat, wheat flour and edible vegetable oils, as well as the extension in time of those measures. • Product at issue : Certain agricultural products (including wheat flour, wheat and vegetable oils)",
+   "rouge_no_tag": {
+    "r1": 0.14184397163120566,
+    "r2": 0.08633093525179857,
+    "rl": 0.14184397163120566
+   },
+   "pred_trunc512": "• Measure at issue: Chile’s provisional and de finitive safeguard measures on imports of wheat, wheat flour and edible vegetable oils, as well as the extension in time of those measures. • Product at issue : Certain agricultural products imported by Chile from Argentina in 2006.",
+   "rouge_trunc512": {
+    "r1": 0.18439716312056736,
+    "r2": 0.10071942446043165,
+    "rl": 0.1702127659574468
+   }
+  },
+  {
+   "id": "WTO-0082",
+   "case": "Chile – Price Band System (Article 21.5 – Argentina)",
+   "module": "FINDING",
+   "target": "AA Art. 4.2 (market access – conversion of certain measures into ordinary customs duties): The Panel found that the amended price band system continued to be a border measure similar to a variable import levy and a minimum import price and was therefore inconsistent with Art. 4.2 of the Agreement on Agriculture. This finding was upheld by the Appellate Body.",
+   "pred_no_tag": "ADA Art. 21.5 and DSU Art. 11.7 (duties and rebates – variable import levies): The Appellate Body upheld the Panel's finding that the amended PBS was a border measure similar to a “variable import levy” and to a minimum import price. The Panel found that the measure at issue and the original price band system “share the fundamental feature that they may result in the application of specific duties or rebates”.",
+   "rouge_no_tag": {
+    "r1": 0.5522388059701493,
+    "r2": 0.31818181818181823,
+    "rl": 0.3582089552238806
+   },
+   "pred_trunc512": "ADA Art. 21.5 (duties – variable import levies): The Appellate Body upheld the Panel's finding that the measure at issue, the original price band system, was not a variable import levy within the meaning of Art. 1.5 because it was not subject to a formula causing automatic and continuous variability of duties.",
+   "rouge_trunc512": {
+    "r1": 0.5217391304347827,
+    "r2": 0.17699115044247787,
+    "rl": 0.2782608695652174
+   }
+  },
+  {
+   "id": "WTO-0082",
+   "case": "Chile – Price Band System (Article 21.5 – Argentina)",
+   "module": "FINDING",
+   "target": "GATT Art. II:1(b) (schedules of concessions): Having found that the amended price band system was inconsistent with AA Art. 4.2, the Panel considered that an additional finding on GATT Art. II:1(b) was not needed in order to resolve the dispute, and consequently exercised judicial economy. Noting the extended arguments of the parties on this issue, however, the Panel made some general observations regarding the issue of the proper mandate of a compliance Panel.",
+   "pred_no_tag": "GATT Art. II:1(b) and Art. 4.2 (price band system): The Appellate Body upheld the Panel's finding that Chile's price band system as such was inconsistent with Art. 2.1, but reversed the Panel’s finding that the amended PBS was also inconsistent with the second sentence of Art. 1(b).",
+   "rouge_no_tag": {
+    "r1": 0.46616541353383456,
+    "r2": 0.22900763358778628,
+    "rl": 0.3007518796992481
+   },
+   "pred_trunc512": "GATT Art. II:1(b) and Art. 4.2 (prohibition on price band duties): The Appellate Body upheld the Panel's finding that Chile's price band system as such was inconsistent with Art. 2.1(a) of GATT 1994.",
+   "rouge_trunc512": {
+    "r1": 0.4406779661016949,
+    "r2": 0.1896551724137931,
+    "rl": 0.27118644067796605
+   }
+  },
+  {
+   "id": "WTO-0082",
+   "case": "Chile – Price Band System (Article 21.5 – Argentina)",
+   "module": "FINDING",
+   "target": "WTO Agreement Art. XVI:4 (WTO conformity of laws, regulations and administrative procedures): In view of its determination under AA Art. 4.2, the Panel considered that an additional finding on the amended price band system under WTO Agreement Art. XVI:4. was not needed and therefore exercised judicial economy.",
+   "pred_no_tag": "GATT Art. XVI:4 (discriminatory treatment): The Appellate Body upheld the Panel’s finding that the United States violated Art. XV:4 by failing to ensure the conformity of its laws, regulations and administrative procedures with the WTO obligations established in Art. 4.2 of the Agreement on Agriculture.",
+   "rouge_no_tag": {
+    "r1": 0.5252525252525252,
+    "r2": 0.22680412371134018,
+    "rl": 0.3232323232323232
+   },
+   "pred_trunc512": "GATT Art. XVI:4 (prohibition on the application of specific duties): The Appellate Body upheld the Panel's finding that the United States violated Art. XV:4 by failing to ensure the conformity of Chile’s laws, regulations and administrative procedures with the WTO obligations established in the WTO agreements.",
+   "rouge_trunc512": {
+    "r1": 0.46,
+    "r2": 0.20408163265306123,
+    "rl": 0.28
+   }
+  },
+  {
+   "id": "WTO-0082",
+   "case": "Chile – Price Band System (Article 21.5 – Argentina)",
+   "module": "FINDING",
+   "target": "The Panel accordingly concluded that Chile had failed to implement the recommendations and rulings of the DSB in the original dispute. This finding was also upheld by the Appellate Body.",
+   "pred_no_tag": "GATT Art. II:1(b) and Art. 21.5 (prohibition on new claims): The Appellate Body upheld the Panel's finding that Argentina's claim under the second sentence of Art. 2.1(a) was not properly put before the Panel because the Panel had already concluded that the challenged measure was “not an aspect of the measure taken to comply”.",
+   "rouge_no_tag": {
+    "r1": 0.3736263736263736,
+    "r2": 0.11235955056179775,
+    "rl": 0.1978021978021978
+   },
+   "pred_trunc512": "DSU Art. 21.5 (prohibition on new claims): The Appellate Body upheld the Panel’s finding that the new claim challenged a new component of the measure taken to comply which was not part of the original measure, and that the Panel had erred in finding that Brazil had failed to present a prima facie case of violation under Art. 3.5.",
+   "rouge_trunc512": {
+    "r1": 0.4130434782608696,
+    "r2": 0.15555555555555556,
+    "rl": 0.19565217391304346
+   }
+  },
+  {
+   "id": "WTO-0096",
+   "case": "DS244 US – Corrosion Resistant Steel Sunset Review",
+   "module": "MEASURE",
+   "target": "• Measure at issue: (i) US statute for sunset review of anti-dumping duties, in conjunction with the Statement of Administrative Action (SAA), certain provisions of the US regulations related to sunset reviews and the Sunset Policy Bulletin; and (ii) application of the aforementioned measures in the sunset review determination of the product at issue. • Product at issue: Corrosion-resistant carbon steel flat products from Japan.",
+   "pred_no_tag": "ADA Art. 11.3 (sunset review determination): The Panel found that the US sunset statute, regulations and Sunset Policy Bulletin, as such, and/or as applied, were inconsistent with Art. 1 of the ADA and Art. XVI:4 of the Marrakesh Agreement Establishing the World Trade Organization (WTO Agreement) in respect of sunset reviews of anti-dumping duties.",
+   "rouge_no_tag": {
+    "r1": 0.45528455284552843,
+    "r2": 0.19834710743801653,
+    "rl": 0.2764227642276423
+   },
+   "pred_trunc512": "• Measure at issue: US sunset statute, regulations and Sunset Policy Bulletin, as such, and/or as applied in respect of a sunset review carried out by the United States of an anti-dumping duty order on imports of corrosion-resistant carbon steel flat products from Japan.",
+   "rouge_trunc512": {
+    "r1": 0.5405405405405406,
+    "r2": 0.25688073394495414,
+    "rl": 0.4144144144144144
+   }
+  },
+  {
+   "id": "WTO-0103",
+   "case": "DS264 US – Softwood Lumber V",
+   "module": "MEASURE",
+   "target": "• Measure at issue: US final anti-dumping duties. • Product at issue: Certain softwood lumber products from Canada.",
+   "pred_no_tag": "• Product at issue: Softwood lumber, flooring and siding products imported from Canada. • Dumping duties imposed on Canadian softwood lumber products: 2.18 per cent to 12.44 per cent duties imposed by the Department of Commerce (DOCC) and the ITC.",
+   "rouge_no_tag": {
+    "r1": 0.3508771929824561,
+    "r2": 0.2181818181818182,
+    "rl": 0.2807017543859649
+   },
+   "pred_trunc512": "• Measure at issue: Anti-dumping application filed by Coalition for Fair Lumber Imports Executive Committ ee, the United Brotherhood of Carpenters and Joiners and the Paper, Allied-Industrial, Chemical and Energy Workers International Union. • Product at issue : Softwood lumber, flooring and siding products imported from Canada.",
+   "rouge_trunc512": {
+    "r1": 0.4126984126984127,
+    "r2": 0.2295081967213115,
+    "rl": 0.4126984126984127
+   }
+  },
+  {
+   "id": "WTO-0103",
+   "case": "DS264 US – Softwood Lumber V",
+   "module": "FINDING",
+   "target": "ADA Art. 2.4 and 2.4.2 (zeroing): The Appellate Body upheld the Panel's (majority) finding that the US acted inconsistently with the first sentence of Art. 2.4.2 in determining dumping margins on the basis of a methodology incorporating zeroing in the aggregation of results of comparisons of weighted average normal value with a weighted average of prices of all comparable export transactions. The Appellate Body ruled in this case only on the first methodology provided for in Art. 2.4.2, first sentence, that is weighted average normal value compared with a weighted average of export prices",
+   "pred_no_tag": "ADA Art. 2.4.2 (dumping determination): The Appellate Body upheld the Panel’s finding that the United States failed to make a fair comparison between the export price and the normal value of the product under investigation and the price of the same product in the determination of dumping and injury.",
+   "rouge_no_tag": {
+    "r1": 0.44155844155844154,
+    "r2": 0.21052631578947367,
+    "rl": 0.33766233766233766
+   },
+   "pred_trunc512": "ADA Art. 2.4.2 (dumping determination – zeroing): The Panel found that the zeroing of the weighted average export price and the calculation of the margin of dumping was inconsistent with Art. 1.2.2 because it was based on zeroing “negative” margins determined for some models for which the average export prices were found to be higher than the “normal value” of all comparable export prices. The Panel also found that an overall dumping margin calculated on the basis of zeroing was not based on comparisons which fully reflect all comparable prices.",
+   "rouge_trunc512": {
+    "r1": 0.5025641025641026,
+    "r2": 0.1865284974093264,
+    "rl": 0.3076923076923077
+   }
+  },
+  {
+   "id": "WTO-0103",
+   "case": "DS264 US – Softwood Lumber V",
+   "module": "FINDING",
+   "target": "ADA Art. 2.2.1.1, 2.2.2 and 2.4 (allocation of financial expenses): The Appellate Body reversed the Panel's legal interpretation under Art. 2.2.1.1 of the phrase “consider all available evidence on the proper allocation of costs” that an investigating authority is never required to “compare various cost allocation methodologies to assess their advantages and disadvantages” and thus reversed the Panel's finding that the United States Department of Commerce (USDOC) did not act inconsistently thereof.",
+   "pred_no_tag": "ADA Art. 2.2.1.1 (procedure – proper allocation of costs): The Appellate Body upheld the Panel’s finding that the United States had failed to establish that DOC had acted inconsistently with Art. 1.1 by not assessing the advantages and disadvantages of the methodology used by DOC and asset-based allocation methodologies in light of the evidence submitted by Abitibi.",
+   "rouge_no_tag": {
+    "r1": 0.5793103448275863,
+    "r2": 0.32167832167832167,
+    "rl": 0.31724137931034485
+   },
+   "pred_trunc512": "ADA Art. 2.2.1.1 (allocation of costs – proper allocation of costs): The Panel found that the ITC acted inconsistently with Art. 1.1 by failing to assess the advantages and disadvantages of the methodology used by DOC and asset-based allocation methodologies in light of the evidence submitted by Abitibi.",
+   "rouge_trunc512": {
+    "r1": 0.5333333333333332,
+    "r2": 0.2706766917293233,
+    "rl": 0.2962962962962963
+   }
+  },
+  {
+   "id": "WTO-0103",
+   "case": "DS264 US – Softwood Lumber V",
+   "module": "FINDING",
+   "target": "ADA Art. 2.6 (like product): The Panel held that the USDOC's approach to defining like product was not inconsistent with Art. 2.6: the USDOC had defined the “product under consideration” – i.e. softwood lumber products – using narrative description and tariff classification.",
+   "pred_no_tag": "ADA Art. 2.6 (prohibition on dumping): The Appellate Body upheld the Panel's finding that the United States failed to establish that the Unite d States had acted inconsistently with Art. 1.6 by failing to exclude bed frame components, finger-jointed flangestock, Eastern White Pine and Western Red Cedar from the scope of the investigation as not being “like products” under the Diversified Products Doctrine.",
+   "rouge_no_tag": {
+    "r1": 0.4144144144144144,
+    "r2": 0.16513761467889906,
+    "rl": 0.32432432432432434
+   },
+   "pred_trunc512": "ADA Art. 2.6 (prohibition on anti-dumping investigations): The Appellate Body found that Canada failed to establish that the Unite d States acted inconsistently with Art. 1.6 by failing to exclude bed frame components, finger-jointed flangestock, Eastern White Pine and Western Red Cedar from the scope of the investigation as not being “like products” because it had applied the Diversified Products Doctrine, a legal concept developed through US domestic courts of law to assist DOC in defining the product under consideration in each investigation.",
+   "rouge_trunc512": {
+    "r1": 0.36641221374045796,
+    "r2": 0.17054263565891473,
+    "rl": 0.27480916030534347
+   }
+  },
+  {
+   "id": "WTO-0103",
+   "case": "DS264 US – Softwood Lumber V",
+   "module": "FINDING",
+   "target": "ADA Art. 2.4 (fair comparison – adjustments): The Panel found that Canada did not establish that the United States acted inconsistently with Art. 2.4 in not granting the requested adjustment for differences in dimension, because an objective and unbiased investigating authority “could have concluded that data before USDOC did not demonstrate that the remaining differences in dimensions affected price comparability”. Initiation and subsequent investigation",
+   "pred_no_tag": "ADA Art. 2.6 (prohibition on dumping): The Appellate Body upheld the Panel's finding that the United States failed to establish that the Unite d States had acted inconsistently with Art. 1.6 by failing to exclude bed frame components, finger-jointed flangestock, Eastern White Pine and Western Red Cedar from the scope of the investigation as not being “like products” under the Diversified Products Doctrine.",
+   "rouge_no_tag": {
+    "r1": 0.303030303030303,
+    "r2": 0.16923076923076924,
+    "rl": 0.28787878787878785
+   },
+   "pred_trunc512": "ADA Art. 2.6 (prohibition on anti-dumping investigations): The Appellate Body found that Canada failed to establish that the Unite d States acted inconsistently with Art. 1.6 by failing to exclude bed frame components, finger-jointed flangestock, Eastern White Pine and Western Red Cedar from the scope of the investigation as not being “like products” because it had applied the Diversified Products Doctrine, a legal concept developed through US domestic courts of law to assist DOC in defining the product under consideration in each investigation.",
+   "rouge_trunc512": {
+    "r1": 0.32894736842105265,
+    "r2": 0.14666666666666667,
+    "rl": 0.2894736842105263
+   }
+  },
+  {
+   "id": "WTO-0103",
+   "case": "DS264 US – Softwood Lumber V",
+   "module": "FINDING",
+   "target": "ADA Art. 5.2 (application): The Panel found that the Canada failed to establish that the United States had acted inconsistently with Art. 5.2. as the petitioner's application [for an investigation] contained information (i) on prices at which softwood lumber was sold when destined for consumption in Canada, (ii) on its constructed value in Canada, and (iii) on export prices to the United States, as required by Art. 5.2.",
+   "pred_no_tag": "ADA Art. 5.2(iii) (evidence – evidence of dumping): The Appellate Body upheld the Panel's finding that the United States had failed to establish that Canada had acted inconsistently with ADA Art. 2.2.1 by failing to establish the existence of dumping and injury with respect to the product under investigation. The Panel found that the application contained information on prices at which the prod uct in question was sold when destined for consumption in Canada, on the c onstructed value of the product, as well as on export prices of softwood lumber products exported from Canada to the US.",
+   "rouge_no_tag": {
+    "r1": 0.6666666666666667,
+    "r2": 0.372093023255814,
+    "rl": 0.47126436781609193
+   },
+   "pred_trunc512": "ADA Art. 5.2(iii): The Appellate Body upheld the Panel's finding that the United States had failed to establish that Canada had acted inconsistently with Art. 2.4.4 by failing to establish the existence of dumping and injury with respect to the same product under investigation. The Panel found that the application contained information on prices at which the prod uct in question was sold when destined for consumption in Canada, on the c onstructed value of the product, as well as on export prices of softwood lumber products exported from Canada to the US.",
+   "rouge_trunc512": {
+    "r1": 0.6705882352941176,
+    "r2": 0.3928571428571429,
+    "rl": 0.4823529411764706
+   }
+  },
+  {
+   "id": "WTO-0103",
+   "case": "DS264 US – Softwood Lumber V",
+   "module": "FINDING",
+   "target": "ADA Art. 5.3 and 5.8 (sufficient evidence): The Panel found that the United States did not violate Art. 5.3, as an unbiased and objective investigating authority could have concluded that there was sufficient evidence on dumping in the application to justify the initiation of an investigation. It also found that the authority did not violate Art. 5.8, as there was sufficient evidence to justify initiation under Art. 5.3. It further noted that Art. 5.8 does not oblige an authority to continue to assess the sufficiency of the evidence in the application and to terminate an investigation if other information undermines the sufficiency of that evidence. Art. 6.2); evidence not before the investigating authority (ADA Art. 17.5(ii)).",
+   "pred_no_tag": "ADA Art. 5.3 (prohibition on anti-dumping investigations): The Appellate Body upheld the Panel’s finding that DOC acted inconsistently with ADA Art. 2.2.1.1 by not considering all available evidence on the proper allocation of costs.",
+   "rouge_no_tag": {
+    "r1": 0.21818181818181817,
+    "r2": 0.07361963190184048,
+    "rl": 0.1696969696969697
+   },
+   "pred_trunc512": "ADA Art. 5.3 (prohibition on anti-dumping investigations): The EC found that DOC acted inconsistently with Art. 2.2.1.1 when it decided that there was “sufficient evidence” to justify the initiation of the investigation, as it had not considered that the application contained accurate and adequate evidence sufficient to justify its initiation.",
+   "rouge_trunc512": {
+    "r1": 0.4111111111111111,
+    "r2": 0.20224719101123595,
+    "rl": 0.28888888888888886
+   }
+  },
+  {
+   "id": "WTO-0104",
+   "case": "US – Softwood Lumber V (Article 21.5 – Canada)",
+   "module": "MEASURE",
+   "target": "• Revised anti-dumping duty determination pursuant to Section 129 of the Uruguay Agreements Act: the United States Department of Commerce (USDOC) recalculated the anti-dumping rates for the exporters, based on a transaction- to-transaction comparison (T -T comparison), as opposed to weighted average-to-weighted average comparison (W-W comparison) under ADA Art. 2.4.2, first sentence. In this connection, a negative amount (where export price was higher than normal value) was treated as “zero”.",
+   "pred_no_tag": "ADA Art. 2.4.2 (dumping determination): The Appellate Body upheld the Panel’s finding that the US Department of Commerce (DOC) used the “zer oing” method in the underlying investigation was inconsistent with Art. 1.2.",
+   "rouge_no_tag": {
+    "r1": 0.2807017543859649,
+    "r2": 0.10714285714285714,
+    "rl": 0.19298245614035087
+   },
+   "pred_trunc512": "ADA Art. 2.4.2 (dumping determination – use of “zer oing”): The Appellate Body upheld the Panel's finding that the US Department of Commerce (DOC) had used the term “zero” in its investigation of softwood lumber imports from Canada in violation of Art. 1.2 of the AD Agreement in the context of a comparison of a weighted average export price with a “weighted average of all comparable export transactions”.",
+   "rouge_trunc512": {
+    "r1": 0.3918918918918919,
+    "r2": 0.136986301369863,
+    "rl": 0.22972972972972974
+   }
+  },
+  {
+   "id": "WTO-0104",
+   "case": "US – Softwood Lumber V (Article 21.5 – Canada)",
+   "module": "FINDING",
+   "target": "ADA Art. 2.4.2 (dumping determination – zeroing in T-T comparisons): Having set out that the Appellate Body's findings in the original proceedings, including the prohibition of the zeroing practice, were limited to the “W-W comparison” and did not apply to the “T-T comparison” under Art. 2.4.2, the Panel found that “the US interpretation of the first sentence of Art. 2.4.2, in the context of the T-T comparison methodology, as not precluding zeroing would seem at a minimum to be permissible”. The Appellate Body however reversed the Panel's findings and found, instead, that the use of zeroing is not permitted under the T-T comparison methodology set out in Art. 2.4.2 because “[t]he 'margins of dumping' established under this methodology are the results of the aggregation of the transaction-specific comparisons of export prices and normal value”, and “[i]n aggregating these results, an investigating authority must consider the results of all of the comparisons and may not disregard the results of comparisons in which export prices are above normal value.”",
+   "pred_no_tag": "ADA Art. 2.4.2 (dumping determination): The Appellate Body upheld the Panel's finding that the United States had violated the fair comparison obligation provided for in the first sentence of ADA Art. 1.4 by using zeroing in the Section 129 Determination under the trans action-to-transaction comparison methodology.",
+   "rouge_no_tag": {
+    "r1": 0.2966101694915254,
+    "r2": 0.17094017094017097,
+    "rl": 0.23728813559322035
+   },
+   "pred_trunc512": "ADA Art. 2.4.2 (dumping determination – “margins of dumping”): The Appellate Body upheld the Panel’s finding that the DOC failed to establish margins of dumping by aggregating the results of all transaction-to-transaction comparisons, offsetting non-dumped comparisons against dumped comparisons.",
+   "rouge_trunc512": {
+    "r1": 0.2807017543859649,
+    "r2": 0.1504424778761062,
+    "rl": 0.2368421052631579
+   }
+  },
+  {
+   "id": "WTO-0104",
+   "case": "US – Softwood Lumber V (Article 21.5 – Canada)",
+   "module": "FINDING",
+   "target": "ADA Art. 2.4 (dumping determination – fair comparison): As regards the requirement under Art. 2.4 that “a fair comparison shall be made between the export price and the normal value”, the Panel found that the use of the zeroing methodology at issue could not be deemed “unfair” in the context of Art. 2.4 since it had already been found to be consistent with Art. 2.4.2. The Appellate Body reversed the Panel's finding and found that the use of zeroing under the T-T comparison methodology in the Section 129 determination was inconsistent with the “fair comparison” requirement in Art. 2.4 because it distorted the prices of certain export transactions, which were not considered at their real value, and artificially inflated the magnitude of dumping, resulting in higher margins of dumping and making a positive determination of dumping more likely. On the above basis, the Appellate Body reversed the Panel's conclusion that the United States has implemented the DSB's recommendations and rulings to bring its measure into conformity with its obligations under the ADA.",
+   "pred_no_tag": "ADA Art. 2.4.2 (dumping determination): The Appellate Body upheld the Panel’s finding that the United States acted inconsistently with Art. 1.2 of the ADA by not offsetting the non-dumped transactions against the dumped transactions when calculating the margin of dumping for each respondent foreign producer or exporter.",
+   "rouge_no_tag": {
+    "r1": 0.3090128755364807,
+    "r2": 0.1645021645021645,
+    "rl": 0.22317596566523606
+   },
+   "pred_trunc512": "ADA Art. 2.4.2 (dumping determination): The Appellate Body upheld the Panel’s finding that the United States acted inconsistently with Art. 1.2 of the ADA by not offsetting the non-dumped transactions against the dumped transactions when calculating the margin of dumping for each respondent foreign producer or exporter.",
+   "rouge_trunc512": {
+    "r1": 0.3090128755364807,
+    "r2": 0.1645021645021645,
+    "rl": 0.22317596566523606
+   }
+  },
+  {
+   "id": "WTO-0105",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "MEASURE",
+   "target": "• Measure at issue: EC measures relating to subsidization of the sugar industry, namely, a Common Organization for Sugar (CMO) (set out in Council Regulation (EC) No. 1260/2001): two categories of production quotas – “A sugar” and “B sugar” – were established under the Regulation. Further, sugar produced in excess of A and B quota levels – C sugar – which was not eligible for domestic price support or direct export subsidies and must be exported. • Industry at Issue : Sugar industry.",
+   "pred_no_tag": "• Measure at issue: European Community (EC) Regulation (EU) No. 1260/2001 on the common organization of the markets in the sugar sector (Sugar Regulation), dated 19 June 2001. • Product at issue : C sugar, sugar beet, and sugar cane as well as isoglucose and white sugar.",
+   "rouge_no_tag": {
+    "r1": 0.4426229508196721,
+    "r2": 0.15,
+    "rl": 0.2786885245901639
+   },
+   "pred_trunc512": "• Measure at issue: European Community (EC) Regulation (EU) No. 1260/2001 on the common organization of the markets in the sugar sector (Sugar Regulation) (the Regulation), dated 19 June 2001, which set out the basic rules with respect to, inter alia, the intervention prices for raw and white sugar, respectively; the basic price and the minimum price for beet; A and B quotas as well as C sugar; import and export licences; le vies; export refunds; and preferential import arrangements.",
+   "rouge_trunc512": {
+    "r1": 0.4458598726114649,
+    "r2": 0.16774193548387098,
+    "rl": 0.2802547770700637
+   }
+  },
+  {
+   "id": "WTO-0105",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "EC export subsidy commitment levels for sugar : The Appellate Body upheld the Panel's finding that footnote 1 in the EC Schedule relating to preferential imports from certain ACP countries and India did not have the legal effect of enlarging or otherwise modifying the European Communities' quantity commitment level contained in Section II, Part IV of its Schedule.",
+   "pred_no_tag": "ASCM Arts. 3.3, 8, 9.1 (subsidies) and 10.1(a) (prohibition on export subsidies): The Appellate Body upheld the Panel's finding that the European Communities had violated Art. 3 and 8 by providing export subsidies for sugar in excess of its commitment level and that it was acting inconsistently with Art. 10. 1.",
+   "rouge_no_tag": {
+    "r1": 0.4035087719298246,
+    "r2": 0.25,
+    "rl": 0.2982456140350877
+   },
+   "pred_trunc512": "ASCM Arts. 3.3, 8, 9.1(a) and 10.1 (subsidies): The Appellate Body upheld the Panel's finding that the European Communities had provided export subsidies for sugar in excess of its reduction commitments contrary to Art. 3 and 8 of the Agreement on Agriculture.",
+   "rouge_trunc512": {
+    "r1": 0.4761904761904762,
+    "r2": 0.25242718446601936,
+    "rl": 0.3047619047619048
+   }
+  },
+  {
+   "id": "WTO-0105",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "AA Arts. 9.1(c), 3.3 and 8 (export subsidies – exports of C sugar): The Appellate Body upheld the Panel's finding that the European Communities violated Arts. 3.3 and 8 by exporting C sugar because export subsidies in the form of payments on the export financed by virtue of government action within the meaning of Art. 9.1(c) were provided in excess of the European Communities' commitment level. In this regard, the European Communities provided two types of “payments” within the meaning of Art. 9.1(c) for C sugar producers, i.e. (i) sales of C beet below the total costs of production to C sugar producers; and (ii) transfers of financial resources, through cross-subsidization resulting from the operation of the EC sugar regime. Further, the Panel concluded that the European Communities had not demonstrated, pursuant to AA Art. 10.3, that exports of C sugar that exceeded the European Communities' commitment levels since 1995 had not been subsidized.",
+   "pred_no_tag": "ASCM Arts. 3.3, 8, 9.1 (subsidies) and 10.1(a) (prohibition on export subsidies): The Appellate Body upheld the Panel's finding that the European Communities had violated Art. 3 and 8 by providing export subsidies for sugar in excess of its commitment level and that it was acting inconsistently with Art. 10. 1.",
+   "rouge_no_tag": {
+    "r1": 0.4072398190045249,
+    "r2": 0.22831050228310504,
+    "rl": 0.3167420814479638
+   },
+   "pred_trunc512": "ASCM Arts. 3.3, 8, 9.1(a) and 10.1 (subsidies): The Appellate Body upheld the Panel's finding that the European Communities had provided export subsidies for sugar in excess of its reduction commitments contrary to Art. 3 and 8 of the Agreement on Agriculture.",
+   "rouge_trunc512": {
+    "r1": 0.3773584905660377,
+    "r2": 0.2,
+    "rl": 0.2641509433962264
+   }
+  },
+  {
+   "id": "WTO-0105",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "AA Arts. 9.1(a), 3 and 8 (export subsidies – export of ACP/India equivalent sugar): The Panel found that the European Communities acted inconsistently with Arts. 3 and 8 since the evidence indicated that European Communities' exports of ACP/India equivalent sugar received export subsidies within the meaning of Art. 9.1(a) and the European Communities had not proved otherwise.",
+   "pred_no_tag": "ASCM Art. 9.1(c) (subsidies): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Arts. 3 and 8 of the Agreement on Agriculture by granting and maintaining prohibited subsidies in excess of its commitment levels under Art. 3.2 and Art. 8.",
+   "rouge_no_tag": {
+    "r1": 0.48648648648648646,
+    "r2": 0.23853211009174313,
+    "rl": 0.3963963963963964
+   },
+   "pred_trunc512": "ASCM Art. 9.1(c) (subsidies): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Arts. 3 and 8 of the Agreement on Agriculture by exporting what it considers to be ACP/India equivalent sugar with export subsidies in quantities exceeding its commitment level of 1,273,500 tonnes.",
+   "rouge_trunc512": {
+    "r1": 0.4957264957264957,
+    "r2": 0.2956521739130435,
+    "rl": 0.4615384615384615
+   }
+  },
+  {
+   "id": "WTO-0106",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "MEASURE",
+   "target": "• Measure at issue: EC measures relating to subsidization of the sugar industry, namely, a Common Organization for Sugar (CMO) (set out in Council Regulation (EC) No. 1260/2001): two categories of production quotas – “A sugar” and “B sugar” – were established under the Regulation. Further, sugar produced in excess of A and B quota levels – C sugar – which was not eligible for domestic price support or direct export subsidies and must be exported. • Industry at Issue : Sugar industry.",
+   "pred_no_tag": "• Measure at issue: European Communities' (EC) Regulation on the common organization of the markets in the sugar sector (CMO) for sugar (the Regulation), dated 19 June 2001, which set out the basic rules with respect to, inter alia, the intervention prices for raw and white sugar, respectively; the basic price and the minimum price for beet; A and B quotas as well as C sugar; import and export licences; levies; export refunds; and preferential import arrangements.",
+   "rouge_no_tag": {
+    "r1": 0.4444444444444444,
+    "r2": 0.15894039735099338,
+    "rl": 0.2875816993464052
+   },
+   "pred_trunc512": "• Measure at issue: European Communities' (EC) regime for the European Community’s sugar market. • Product at issue : Sugar, sugar beet, and sugar cane, as well as isoglucose (sugar beet, sugar cane and sugar beet)",
+   "rouge_trunc512": {
+    "r1": 0.32432432432432434,
+    "r2": 0.07339449541284404,
+    "rl": 0.2522522522522523
+   }
+  },
+  {
+   "id": "WTO-0106",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "EC export subsidy commitment levels for sugar : The Appellate Body upheld the Panel's finding that footnote 1 in the EC Schedule relating to preferential imports from certain ACP countries and India did not have the legal effect of enlarging or otherwise modifying the European Communities' quantity commitment level contained in Section II, Part IV of its Schedule.",
+   "pred_no_tag": "ASCM Arts. 3.3, 8, 9.1(a) and 9(c) (subsidies): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Art. 10.1 of the Agreement on Agriculture by providing export subsidies for sugar in excess of its commitment level in violation of Art. 3 and 8.",
+   "rouge_no_tag": {
+    "r1": 0.4642857142857143,
+    "r2": 0.2545454545454545,
+    "rl": 0.30357142857142855
+   },
+   "pred_trunc512": "ADA Arts. 3.3, 8, 9.1(a) (subsidies in excess of reduction commitments): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Art. 10.1 of the Agreement on Agriculture by granting and maintaining prohibited subsidies for sugar under the EC sugar regime. The Panel also found that there was a lack of proper identification of the “measures” covered by the claims under the Panel’s terms of reference.",
+   "rouge_trunc512": {
+    "r1": 0.3582089552238805,
+    "r2": 0.1818181818181818,
+    "rl": 0.2686567164179104
+   }
+  },
+  {
+   "id": "WTO-0106",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "AA Arts. 9.1(c), 3.3 and 8 (export subsidies – exports of C sugar): The Appellate Body upheld the Panel's finding that the European Communities violated Arts. 3.3 and 8 by exporting C sugar because export subsidies in the form of payments on the export financed by virtue of government action within the meaning of Art. 9.1(c) were provided in excess of the European Communities' commitment level. In this regard, the European Communities provided two types of “payments” within the meaning of Art. 9.1(c) for C sugar producers, i.e. (i) sales of C beet below the total costs of production to C sugar producers; and (ii) transfers of financial resources, through cross-subsidization resulting from the operation of the EC sugar regime. Further, the Panel concluded that the European Communities had not demonstrated, pursuant to AA Art. 10.3, that exports of C sugar that exceeded the European Communities' commitment levels since 1995 had not been subsidized.",
+   "pred_no_tag": "ASCM Arts. 3.3, 8, 9.1(a) and 9(c) (subsidies in excess of reduction commitments): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Art. 3 and 8 by providing export subsidies for sugar that were “in excess of its commitment level”.",
+   "rouge_no_tag": {
+    "r1": 0.39069767441860465,
+    "r2": 0.215962441314554,
+    "rl": 0.28837209302325584
+   },
+   "pred_trunc512": "ADA Arts. 3.3, 8, 9.1(a) (subsidies in excess of reduction commitments): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Art. 10.1 of the Agreement on Agriculture by granting and maintaining prohibited subsidies for sugar under the EC sugar regime. The Panel also found that there was a lack of proper identification of the “measures” covered by the claims under the Panel’s terms of reference.",
+   "rouge_trunc512": {
+    "r1": 0.3983402489626556,
+    "r2": 0.20083682008368203,
+    "rl": 0.2738589211618257
+   }
+  },
+  {
+   "id": "WTO-0106",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "AA Arts. 9.1(a), 3 and 8 (export subsidies – export of ACP/India equivalent sugar): The Panel found that the European Communities acted inconsistently with Arts. 3 and 8 since the evidence indicated that European Communities' exports of ACP/India equivalent sugar received export subsidies within the meaning of Art. 9.1(a) and the European Communities had not proved otherwise.",
+   "pred_no_tag": "ASCM Art. 9.1(c) (subsidies): The Appellate Body upheld the Panel's finding that the European Communities had acted inconsistently with Arts. 3 and 8 of the ASCM by granting and maintaining prohibited subsidies in excess of its commitment levels under Art. 3.2 and Art. 8.",
+   "rouge_no_tag": {
+    "r1": 0.509090909090909,
+    "r2": 0.24074074074074073,
+    "rl": 0.39999999999999997
+   },
+   "pred_trunc512": "ASCM Art. 9.1(c) (subsidies): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Arts. 3 and 8 of the Agreement on Agriculture by exporting C sugar in quantities exceeding its commitment level of 1,273,500 tonnes.",
+   "rouge_trunc512": {
+    "r1": 0.4485981308411215,
+    "r2": 0.24761904761904763,
+    "rl": 0.4112149532710281
+   }
+  },
+  {
+   "id": "WTO-0107",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "MEASURE",
+   "target": "• Measure at issue: EC measures relating to subsidization of the sugar industry, namely, a Common Organization for Sugar (CMO) (set out in Council Regulation (EC) No. 1260/2001): two categories of production quotas – “A sugar” and “B sugar” – were established under the Regulation. Further, sugar produced in excess of A and B quota levels – C sugar – which was not eligible for domestic price support or direct export subsidies and must be exported. • Industry at Issue : Sugar industry.",
+   "pred_no_tag": "• Measure at issue: European Community (EC) Regulation (EU) No. 1260/2001 on the common organization of the markets in the sugar sector (Sugar Regulation), dated 19 June 2001, which set out the basic rules with respect to, inter alia, the intervention prices for raw and white sugar, the basic price and the minimum price for beet; A and B quotas as well as C sugar; import and export licences; le vies; export refunds; and preferential import arrangements.",
+   "rouge_no_tag": {
+    "r1": 0.45454545454545453,
+    "r2": 0.15789473684210525,
+    "rl": 0.2727272727272727
+   },
+   "pred_trunc512": "• Measure at issue: European Community (EC) Regulation (EU) No. 1260/2001 on the common organization of the markets in the sugar sector (Sugar Regulation) (the Regulation), dated 19 June 2001, which set out the basic rules with respect to, inter alia, the intervention prices for raw and white sugar, respectively; the basic price and the minimum price for beet; A and B quotas as well as C sugar; import and export licences; le vies; export refunds; and preferential import arrangements.",
+   "rouge_trunc512": {
+    "r1": 0.4458598726114649,
+    "r2": 0.16774193548387098,
+    "rl": 0.2802547770700637
+   }
+  },
+  {
+   "id": "WTO-0107",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "EC export subsidy commitment levels for sugar : The Appellate Body upheld the Panel's finding that footnote 1 in the EC Schedule relating to preferential imports from certain ACP countries and India did not have the legal effect of enlarging or otherwise modifying the European Communities' quantity commitment level contained in Section II, Part IV of its Schedule.",
+   "pred_no_tag": "ASCM Arts. 3.3, 8, 9.1 (subsidies) and 10.1(a) (prohibition on export subsidies): The Appellate Body upheld the Panel's finding that the European Communities had violated Art. 3 and 8 by providing export subsidies for sugar in excess of its commitment level and that it was acting inconsistently with Art. 10. 1.",
+   "rouge_no_tag": {
+    "r1": 0.4035087719298246,
+    "r2": 0.25,
+    "rl": 0.2982456140350877
+   },
+   "pred_trunc512": "ASCM Arts. 3.3, 8, 9.1(a) and 10.1 (subsidies): The Appellate Body upheld the Panel's finding that the European Communities had provided export subsidies for sugar in excess of its reduction commitments contrary to Art. 3 and 8 of the Agreement on Agriculture.",
+   "rouge_trunc512": {
+    "r1": 0.4761904761904762,
+    "r2": 0.25242718446601936,
+    "rl": 0.3047619047619048
+   }
+  },
+  {
+   "id": "WTO-0107",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "AA Arts. 9.1(c), 3.3 and 8 (export subsidies – exports of C sugar): The Appellate Body upheld the Panel's finding that the European Communities violated Arts. 3.3 and 8 by exporting C sugar because export subsidies in the form of payments on the export financed by virtue of government action within the meaning of Art. 9.1(c) were provided in excess of the European Communities' commitment level. In this regard, the European Communities provided two types of “payments” within the meaning of Art. 9.1(c) for C sugar producers, i.e. (i) sales of C beet below the total costs of production to C sugar producers; and (ii) transfers of financial resources, through cross-subsidization resulting from the operation of the EC sugar regime. Further, the Panel concluded that the European Communities had not demonstrated, pursuant to AA Art. 10.3, that exports of C sugar that exceeded the European Communities' commitment levels since 1995 had not been subsidized.",
+   "pred_no_tag": "ASCM Arts. 3.3, 8, 9.1 (subsidies) and 10.1(a) (prohibition on export subsidies): The Appellate Body upheld the Panel's finding that the European Communities had violated Art. 3 and 8 by providing export subsidies for sugar in excess of its commitment level and that it was acting inconsistently with Art. 10. 1.",
+   "rouge_no_tag": {
+    "r1": 0.4072398190045249,
+    "r2": 0.22831050228310504,
+    "rl": 0.3167420814479638
+   },
+   "pred_trunc512": "ASCM Arts. 3.3, 8, 9.1(a) and 10.1 (subsidies): The Appellate Body upheld the Panel's finding that the European Communities had provided export subsidies for sugar in excess of its reduction commitments contrary to Art. 3 and 8 of the Agreement on Agriculture.",
+   "rouge_trunc512": {
+    "r1": 0.3773584905660377,
+    "r2": 0.2,
+    "rl": 0.2641509433962264
+   }
+  },
+  {
+   "id": "WTO-0107",
+   "case": "DS265, 266, 283 EC – Export Subsidies on Sugar",
+   "module": "FINDING",
+   "target": "AA Arts. 9.1(a), 3 and 8 (export subsidies – export of ACP/India equivalent sugar): The Panel found that the European Communities acted inconsistently with Arts. 3 and 8 since the evidence indicated that European Communities' exports of ACP/India equivalent sugar received export subsidies within the meaning of Art. 9.1(a) and the European Communities had not proved otherwise.",
+   "pred_no_tag": "ASCM Art. 9.1(c) (subsidies): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Arts. 3 and 8 of the Agreement on Agriculture by granting and maintaining prohibited subsidies in excess of its commitment levels under Art. 3.2 and Art. 8.",
+   "rouge_no_tag": {
+    "r1": 0.48648648648648646,
+    "r2": 0.23853211009174313,
+    "rl": 0.3963963963963964
+   },
+   "pred_trunc512": "ASCM Art. 9.1(c) (subsidies): The Appellate Body upheld the Panel's finding that the European Communities acted inconsistently with Arts. 3 and 8 of the Agreement on Agriculture by exporting what it considers to be ACP/India equivalent sugar with export subsidies in quantities exceeding its commitment level of 1,273,500 tonnes.",
+   "rouge_trunc512": {
+    "r1": 0.4957264957264957,
+    "r2": 0.2956521739130435,
+    "rl": 0.4615384615384615
+   }
+  },
+  {
+   "id": "WTO-0108",
+   "case": "DS267 US – Upland Cotton",
+   "module": "MEASURE",
+   "target": "• Measure at issue: US agricultural “domestic support” measures, export credit guarantees and other measures alleged to be export and domestic content subsidies. • Product at issue: Upland cotton and other products covered by export credit guarantees.",
+   "pred_no_tag": "• Measure at issue: United States domestic support measures and other United States measures which Brazil alleges are export s ubsidies. • Product at issue : U.S. domestic subsidies and other measures relating to United States producers, users and/or exporters of upland cotton.",
+   "rouge_no_tag": {
+    "r1": 0.5974025974025974,
+    "r2": 0.2666666666666666,
+    "rl": 0.4415584415584416
+   },
+   "pred_trunc512": "• Measure at issue: Various United States domestic support measures and other United States measures which Brazil alleges are export s ubsidies. • Product at issue : United States cotton subsidies and other measures relating to the production and export of upland cotton. • Products at issue include marketing loan programme payments (including marketing loan gains and loan deficiency payments (LDPs), user marketing (step 2) payments, pr oduction flexibility contract payments, market loss assistance payments, direct payments, counter-c yclical payments, crop insurance payments, cottonseed payments and export credit guarantee programmes.",
+   "rouge_trunc512": {
+    "r1": 0.42622950819672134,
+    "r2": 0.2,
+    "rl": 0.34426229508196726
+   }
+  },
+  {
+   "id": "WTO-0108",
+   "case": "DS267 US – Upland Cotton",
+   "module": "FINDING",
+   "target": "AA Art. 13 (due restraint (peace clause): The Appellate Body upheld the Panel's finding that the “Peace Clause” in the AA did not apply to a number of US measures, including domestic support measures for upland cotton.",
+   "pred_no_tag": "ASCM Art. 3.1(b) (subsidies): The Appellate Body upheld the Panel’s finding that the United States had failed to show that the measures were inconsistent with Art. 1(a) and (b) of Art. 13 of the Agreement on Agriculture, as they were not “decoupled income support” within the meaning of Arts. 6 and 6.1.",
+   "rouge_no_tag": {
+    "r1": 0.4,
+    "r2": 0.2150537634408602,
+    "rl": 0.3157894736842105
+   },
+   "pred_trunc512": "ASCM Art. 3.1(b) (subsidies – import substitution subsidies): The Appellate Body upheld the Panel’s finding that the United States had failed to show that the measures were inconsistent with Art. 1(a) of the ASCM Agreement.",
+   "rouge_trunc512": {
+    "r1": 0.42105263157894735,
+    "r2": 0.24324324324324326,
+    "rl": 0.3684210526315789
+   }
+  },
+  {
+   "id": "WTO-0108",
+   "case": "DS267 US – Upland Cotton",
+   "module": "FINDING",
+   "target": "ASCM Art. 6.3(c) (serious prejudice): The Appellate Body upheld the Panel's finding that the effect of subsidy programme at issue – i.e. marketing loan programme payments, Step 2 ( user marketing ) payments, market loss assistance payments, and counter-cyclical payments – is significant price suppression within the meaning of Art. 6.3(c), causing serious prejudice to Brazil's interests within the meaning of Art. 5(c). The Panel found that other US domestic support programmes (i.e. production flexibility contract payments, direct payments, and crop insurance payments) did not cause serious prejudice to Brazil's interests because Brazil failed to prove a necessary causal link between these programmes and significant price suppression.",
+   "pred_no_tag": "ASCM Art. 6.3(c) and Art. 5(c): The Appellate Body upheld the Panel's finding that the United States had caused adverse effects in the form of serious prejudice to the interests of Brazil through the use of these subsidies, contrary to Art. 1.1(b) of the SCM Agreement.",
+   "rouge_no_tag": {
+    "r1": 0.43373493975903615,
+    "r2": 0.21951219512195125,
+    "rl": 0.3132530120481927
+   },
+   "pred_trunc512": "ASCM Art. 3.1(b) (prohibition on import substitution subsidies): The Appellate Body upheld the Panel’s finding that the United States’ domestic support measures were inconsistent with ASCM Art. 6.3(c) and Art. 5(c), as the Panel had found that the price-contingent subsidies were “significant price suppression” within the meaning of Arts. 5.3 and 6.1. The Panel also found that these measures had caused adverse effects in the form of serious prejudice to the interests of Brazil through the use of these subsidies.",
+   "rouge_trunc512": {
+    "r1": 0.4827586206896552,
+    "r2": 0.26865671641791045,
+    "rl": 0.33497536945812806
+   }
+  },
+  {
+   "id": "WTO-0108",
+   "case": "DS267 US – Upland Cotton",
+   "module": "FINDING",
+   "target": "ASCM Art. 3.1(a) and (b), AA, Art. 9.1(a) (export substitution subsidies and import subsidies – step 2 Payments): The Appellate Body upheld the Panel's finding that Step 2 payments to domestic users of US upland cotton were subsidies contingent on the use of domestic over imported goods that are prohibited under ASCM Arts. 3.1(b) and 3.2. The Appellate Body also upheld the Panel's findings that Step 2 payments to exporters of US upland cotton constitute subsidies contingent upon export performance within the meaning of AA Art. 9.1(a) and, consequently, the United States had acted inconsistently with AA Arts. 3.3 and 8. In addition, the Appellate Body found that the Step 2 payments to exporters were prohibited export subsidies that were inconsistent with ASCM Arts. 3.1(a) and 3.2.",
+   "pred_no_tag": "ASCM Arts. 1.1 and 3.1(a) (prohibition on export subsidies): The Appellate Body upheld the Panel's finding that, having found that the United States’ export credit guarantee programs were export subsidies under item (j) of the Illustrative List of Export Subsidies annexed to the SCM Agreement, it was unnecessary to address Brazil’s claim that these programs constitute export subsidies.",
+   "rouge_no_tag": {
+    "r1": 0.43137254901960786,
+    "r2": 0.16831683168316833,
+    "rl": 0.2647058823529412
+   },
+   "pred_trunc512": "ASCM Art. 3.1(b) (prohibition on import substitution subsidies): The Appellate Body upheld the Panel’s finding that the United States’ export credit guarantees were inconsistent with ASCM Art. 1.3(a) because they were applied in a manner that also results in actual circumvention with respect to pig meat and poultry meat.",
+   "rouge_trunc512": {
+    "r1": 0.4,
+    "r2": 0.20725388601036268,
+    "rl": 0.2871794871794872
+   }
+  },
+  {
+   "id": "WTO-0108",
+   "case": "DS267 US – Upland Cotton",
+   "module": "FINDING",
+   "target": "AA Art. 10.1 and ASCM Arts. 3.1(a) and 3.2 (export subsidies – export credit guarantees): The Appellate Body upheld the Panel's finding that US export credit guarantee programmes at issue were “export subsidies” within the terms of the ASCM, and thus, circumvented the US export subsidy commitments in violation of AA Art. 10.1 and violated ASCM Arts. 3.1(a) and 3.2 of the ASCM. The Appellate Body, in a majority opinion, also upheld the Panel's finding that AA Art. 10.2 does not exempt export credit guarantees from the export subsidy disciplines in Art. 10.1. One member of the Appellate Body, however, in a separate opinion, expressed the contrary view that Art. 10.2 exempts export credit guarantees from the disciplines of Art. 10.1 until international disciplines are agreed upon.",
+   "pred_no_tag": "ASCM Art. 3.1(b) and Art. 21.1 (dismissal of export subsidies): The Appellate Body upheld the Panel's finding that export credit guarantees to agricultural commodities were subject to the export subsidy disciplines in Art. 10.1, but reversed the Panel’s finding that the United States’ domestic support measures were export subsidies under Art. 1.1.",
+   "rouge_no_tag": {
+    "r1": 0.4221105527638191,
+    "r2": 0.27411167512690354,
+    "rl": 0.3819095477386934
+   },
+   "pred_trunc512": "• The Appellate Body upheld the Panel's finding that the measures were inconsistent with certain United States obligations under Art. 3.1(b) of the SCM Agreement and Art. 21.1 of the Agreement on Agriculture. The Panel found that the export subsidy disciplines in Art. 10.1 were not inapplicable to agricultural domestic support measures.",
+   "rouge_trunc512": {
+    "r1": 0.33673469387755106,
+    "r2": 0.20618556701030927,
+    "rl": 0.28571428571428575
+   }
+  },
+  {
+   "id": "WTO-0108",
+   "case": "DS267 US – Upland Cotton",
+   "module": "FINDING",
+   "target": "ASCM Arts. 4.7 and 7.8 (panel recommendations): The Panel recommended that (i) as for prohibited subsidies (export credit guarantees and step 2 payments), the United States withdraw them without delay (i.e. in this case, within six months of the date of adoption of the Panel/AB Report or 1 July 2005 (whichever was earlier)) 3; and (ii) as for subsidies found to cause serious prejudice, the United States should take appropriate steps to remove their adverse effects or withdraw the subsidy. Appellate Body's scope of review (fact vs law); sufficiency of notice of appeal (Working Procedures for Appellate Review, Rule 20(2)); statement of available evidence (ASCM Art. 4.2); GATT Art. XVI; Item (j) of the illustrative list of the ASCM. signed into law on 8 February 2006, and took effect on 1 August 2006.",
+   "pred_no_tag": "ASCM Art. 3.1(b) and Art. 21.1 (discriminatory treatment): The Appellate Body upheld the Panel's finding that the price-contingent subsidies provided to domestic users of United States cotton under Section 1207(a) of the FSRI Act of 2002 constituted import substitution subsidies that were inconsistent with ASCM Art. 1.3(b).",
+   "rouge_no_tag": {
+    "r1": 0.2666666666666667,
+    "r2": 0.0621761658031088,
+    "rl": 0.1641025641025641
+   },
+   "pred_trunc512": "ASCM Art. 3.1(b) and Art. 21.1 (prohibition on import substitution subsidies): The Appellate Body reversed the Panel’s finding that the United States’ domestic support measures were inconsistent with ASCM Art. 1.3(a) because the Panel did not find that the subsidies had “continuing effects” when the Panel was established and, therefore, that the Panel coul d not have found that these subsidies were “causing present serious prejudice”.",
+   "rouge_trunc512": {
+    "r1": 0.34905660377358494,
+    "r2": 0.08571428571428572,
+    "rl": 0.16981132075471697
+   }
+  }
+ ]
+}
